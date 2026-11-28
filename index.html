@@ -71,7 +71,9 @@
   /* ヘッダーは全幅（参考サイト調査より）。コンテンツ本体のみ幅を絞る */
   .topbar-inner{padding:10px 20px 0}
   .brandrow{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
-  .brand{font-weight:900;font-size:22px;color:var(--ink);font-family:var(--head-font)}
+  /* サイト名はどの画面からもホームへ戻るリンク（見た目は文字のまま。キーボード操作の時だけ枠を出す） */
+  .brand{font-weight:900;font-size:22px;color:var(--ink);font-family:var(--head-font);text-decoration:none}
+  .brand:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
   .brand small{color:var(--ink);opacity:.88;font-weight:700;font-size:13.5px;margin-left:10px}
   /* ヘッダー右側の天気チップ＋ハンバーガー。PCでは常に非表示（≤720pxの@mediaで出す） */
   .topbar-actions{display:none}
@@ -1037,7 +1039,7 @@
   <div class="topbar">
     <div class="topbar-inner">
       <div class="brandrow">
-        <div class="brand" id="hTitle">ことひらいふ <small>香川県琴平町の"今"をお届け</small></div>
+        <a class="brand" id="hTitle" href="#home" aria-label="ことひらいふ ホームへ">ことひらいふ <small>香川県琴平町の"今"をお届け</small></a>
         <form class="site-search" id="siteSearch" role="search" autocomplete="off">
           <input type="search" id="siteSearchInput" placeholder="サイト内をさがす" aria-label="サイト内検索">
           <button type="submit">検索</button>
@@ -1299,6 +1301,10 @@ function init(){
   if(window.SiteNav) window.SiteNav.bindAccordionToggles(document.getElementById("drawerNav"));
   document.getElementById("weatherChip").addEventListener("click", toggleWeatherChipPanel);
   document.getElementById("damChip").addEventListener("click", toggleDamChipPanel);
+  /* サイト名＝ホームへ。すでにホームにいる時は hash が変わらず何も起きないので、一番上へ戻す */
+  document.getElementById("hTitle").addEventListener("click", () => {
+    if(parseHash().view === "home") window.scrollTo(0, 0);
+  });
   document.addEventListener("click", function(e){
     const panel = document.getElementById("weatherChipPanel");
     if(panel && panel.classList.contains("show")
