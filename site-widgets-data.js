@@ -20,7 +20,7 @@
    placements は "sidebar"（PCサイドバー）または
    "mobile-inline"（スマートフォン本文内）を配列で指定する。 */
 window.SITE_WIDGETS_DATA = {
-  updated: "2026-10-15",
+  updated: "2026-11-29",
 
   /* 気象庁の香川県短期予報をブラウザで自動取得する。
      dataUrl は気象庁サイト内部で利用される公開JSONのため、画面側では構造検証・
@@ -133,6 +133,22 @@ window.SITE_WIDGETS_DATA = {
       url: "https://www.instagram.com/p/DdDKu6ahjmA/",
       startDate: "",
       endDate: "2026-10-24",
+      order: 1
+    },
+    {
+      id: "cls-kotohira-2026",
+      /* 2026-11-29 本人指示で掲載。日時・会場・参加費はNotionイベントDBと申込ページ（Peatix）の公開内容。
+         開催日の翌日（12/6）から自動で消える */
+      enabled: true,
+      title: "第1回 CLS琴平（コミュニティリーダーズサミット in 琴平）",
+      dateLabel: "2026年12月5日(土) 13:00〜（開場12:00）",
+      place: "HAKOBUNEビル 2階（琴平町）",
+      note: "本編 一般3,000円／申込はPeatix",
+      image: "assets/thumbs/3ef0b4e5ff5b8189aaa3fc69d9b48512.webp",
+      imageAlt: "CLS琴平（コミュニティリーダーズサミット in 琴平）2026年12月5日開催の告知画像。「偶然の出会いから、一歩未来へ。」",
+      url: "https://clskotohira01.peatix.com/",
+      startDate: "",
+      endDate: "2026-12-05",
       order: 1
     }
   ],
