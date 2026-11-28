@@ -1,55 +1,53 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""早明浦ダムの貯水状況を「川の防災情報」（国交省）から取得し、dam-data.js を生成するスクリプト。
+"""早明浦ダムの貯水率を香川県「かがわの水」のページから取得し、dam-data.js を生成するスクリプト。
 
 - 標準ライブラリのみで動く（pip依存なし。fetch_notion.py と同じ流儀）。
-- アクセス先は www1.river.go.jp のみに限定する（guard_url。他ドメインへは一切アクセスしない）。
-- リアルタイム性は不要という判断（あっきーさん明示）のため、GitHub Actionsで1日2回のみ実行する
-  （.github/workflows/update-dam-data.yml）。表示側は必ず「○月○日○時時点（速報値）」を明示し、
-  リアルタイム値であるかのような誤解を避ける。
+- アクセス先は www.pref.kagawa.lg.jp のみに限定する（guard_url。他ドメインへは一切アクセスしない）。
+- 取得は GitHub Actions で1日1回（.github/workflows/update-dam-data.yml）。県のページは平日に
+  「○月○日（0時現在）」の値へ更新される。表示側は必ず「○月○日 0時時点」を併記し、
+  今この瞬間の値であるかのような誤解を避ける。
 
-## ページ構成（2026-09-04調査。旧来のCGIシステムのため独特の作りになっている）
-1. `https://www1.river.go.jp/cgi-bin/DspDamData.exe?ID=<観測所ID>&KIND=3&PAGE=0`
-   （観測所ページ。文字コードは EUC-JP）。ここに以下の2つが載っている:
-   - 「テキストデータ」ダウンロードリンク（`/dat/dload/download/....dat`。文字コードは
-     Shift_JIS。CSV風のプレーンテキストで直近日数ぶんの10分値が並ぶ。**これを最優先で解析する**）
-   - `<IFRAME>` 内に同じ期間のHTML表（文字コードは EUC-JP。最新時刻が先頭行）。
-     .dat が取得できない時だけこちらをフォールバック解析する
-   どちらのURLも観測ページを取得するたびに変わる動的パスなので、毎回まず観測ページ本体を
-   取得してリンクを再取得する必要がある（固定URLとしてハードコードできない）。
-2. .dat の列は
-   `年月日,時刻,流域平均雨量,流域平均雨量属性,貯水量,貯水量属性,流入量,流入量属性,放流量,放流量属性,貯水率,貯水率属性`
-   の12列。属性列は `$`=欠測 `-`=未受信（未受信はまだこのタイミングでは値が確定していないだけで、
-   0ではない）。**欠測・未受信をそのまま0として扱わないこと**が要件。
-   実際に調べた早明浦ダムのデータでは、貯水量・流入量・放流量は10分おきに更新されるが、
-   **貯水率だけは毎時00分にしか確定しない**（それ以外の10分刻みの行は `0.0,-` という
-   プレースホルダになる）。そのため本スクリプトは「貯水率の属性が有効（未受信/欠測でない）な
-   直近の行」を1行選び、その行の日時・貯水量・流入量・放流量・貯水率をまとめて採用する
-   （行をまたいで値を混ぜると、表示時刻と値の実体がズレるため）。
-3. 貯水率の列は早明浦ダムでは「貯水率」の1列のみ（常時満水位比・制限水位比等の別列は無かった）。
-   ただし他ダムやシステム改修で列名が変わる可能性があるため、rateLabel はヘッダー行から
-   動的に読み取る（ハードコードしない）。
-4. 貯水量の単位はページの単位画像（`tani_1000000m3.png`、alt「×10^3m3」）から千m³
-   （＝10^3 m³）と判断した。早明浦ダムの有効貯水容量（約2.89億m³）に対し、観測値
-   （例: 29,060 → 29.06百万m³ ≒ 有効容量の約10%）と、同じ行の貯水率（8.3%）がほぼ
-   一致することでも裏取りした。万一ページ側の単位表記が変わった場合に備え、この換算は
-   本スクリプトでは行わず、.dat に出ている生の数値をそのまま storage に出力する
-   （表示側で「千m³」等の単位ラベルを付けるかはindex.html側の判断に委ねる）。
+## 取得元（2026-11-29 切り替え・本人裁定）
+`https://www.pref.kagawa.lg.jp/mizusigen/mizu/kfvn.html`（香川県 水資源対策課「かがわの水 KAGAwater」）
+
+    <h2>早明浦ダム2026年11月27日（0時現在）</h2>
+    <table class="datatable">
+      <tr><th>利水容量（100％）</th><th>現在貯水率</th><th>平年貯水率</th></tr>
+      <tr><td>140百万立方メートル</td><td>63.2%</td><td>91.4%</td></tr>
+    </table>
+
+- 見出しの日付と時刻を observedAt に、表の「現在貯水率」を rate に、「平年貯水率」
+  （同じ日の平均。県の注記では昭和50年〜前年）を normalRate に、「利水容量」を capacity に入れる。
+- 表の列は見出し（th）の文言で対応づける。列の順番が変わっても読めるが、見出しの文言や
+  「早明浦ダム○年○月○日（○時現在）」の形が変わったら失敗として既存ファイルを残す。
+- 県の値は利水容量に対する貯水率で、新聞などで報じられる「早明浦ダムの貯水率」と同じ定義。
+  2026-11-03 まで使っていた取得元の「貯水率」ともつながる。
+- 貯水量・流入量・放流量は県のページに無いので出力しない（表示側は値のある行だけ出す）。
+
+## これまでの取得元と、使わない理由
+- 国交省 水文水質データベース（www1.river.go.jp の DspDamData.exe）: 2026-09〜11-03 に使用。
+  2026-11-04 ごろのサイト刷新で旧CGIがすべて 404 になった（廃止）。新サイトは robots.txt で
+  API（/water-inf-app/）と検索画面を巡回禁止にし、APIは機械アクセスに 403 を返す。
+- 国交省 川の防災情報（www.river.go.jp）: 値は公開JSONにあるが、「取り扱い上の注意」に
+  「ツール等による定期的なデータ収集は…お控えいただきますようお願いいたします」とある。
+  人が最新値を見る先としてリンクするだけにする（site-widgets-data.js の dam.currentUrl）。
 
 使い方:
     python scripts/fetch_dam.py
 
-失敗時（ネットワークエラー・想定外のページ構造など）は既存の dam-data.js を上書きせず、
-非0で終了する。
+失敗時（ネットワークエラー・想定外のページ構造）は既存の dam-data.js を上書きせず、非0で終了する。
+県のページがまだ更新されていない（前回と同じ日付・同じ値）ときは何も書かずに正常終了する
+（取得時刻だけが変わるコミットを作らない）。
 """
 
 from __future__ import annotations
 
+import html
 import json
 import os
 import re
 import sys
-import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from typing import Any
@@ -57,36 +55,21 @@ from urllib.parse import urljoin, urlparse
 
 JST = timezone(timedelta(hours=9))
 
-DAM_ID = "1368080700010"
 DAM_NAME = "早明浦ダム"
-SOURCE_URL = f"https://www1.river.go.jp/cgi-bin/DspDamData.exe?ID={DAM_ID}&KIND=3&PAGE=0"
-ALLOWED_HOST = "www1.river.go.jp"
-# 貯水量の単位。ページの単位画像(tani_1000000m3.png, alt文字は文字化けしていて機械的に確定
-# できない)から千m³（×10^3 m³）と判断した根拠はファイル冒頭のコメント参照。動的抽出が
-# 信頼できないため定数として持ち、正しさの判断材料として dam-data.js にも書き出す。
-STORAGE_UNIT = "千m³"
+ALLOWED_HOST = "www.pref.kagawa.lg.jp"
+SOURCE_URL = f"https://{ALLOWED_HOST}/mizusigen/mizu/kfvn.html"
+SOURCE_NAME = "香川県「かがわの水」"
+RATE_LABEL = "貯水率"
+# 貯水率として受け入れる範囲（%）。洪水期の前後などに 100 を少し超えることはあり得る。
+RATE_MIN, RATE_MAX = 0.0, 150.0
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(SCRIPT_DIR)
 OUTPUT_PATH = os.path.join(REPO_ROOT, "dam-data.js")
 
-# 属性コード（.dat）。$=欠測、-=未受信。どちらも「値が確定していない」ので欠測扱いにする。
-# 2026-10-07: ヘッダーに説明の無い「#」が実在した（観測所の停止中、貯水量・流入量・放流量が 0,# になった）。
-# 未知のコードを有効扱いすると 0 を採用してしまうため、属性が空欄以外ならすべて無効として扱う。
-
-
-def is_invalid_attr(attr: str) -> bool:
-    return attr.strip() != ""
-
-
-def has_real_storage(storage: float | None) -> bool:
-    """貯水量が 0 以下の行は観測停止中の値とみなす（早明浦ダムの貯水量が 0 になることは無い。
-    貯水率 0% は渇水で実在し得るため、貯水率ではなく貯水量の方で判定する）。"""
-    return storage is not None and storage > 0
-
 
 def guard_url(url: str) -> str:
-    """www1.river.go.jp 以外へのアクセスを拒否する。相対URLは絶対URLへ解決してから検証する。"""
+    """www.pref.kagawa.lg.jp 以外へのアクセスを拒否する。相対URLは絶対URLへ解決してから検証する。"""
     absolute = urljoin(SOURCE_URL, url)
     host = urlparse(absolute).hostname or ""
     if host != ALLOWED_HOST:
@@ -101,159 +84,63 @@ def fetch_bytes(url: str) -> bytes:
         return resp.read()
 
 
-def decode_fallback(raw: bytes) -> str:
-    """旧システムのためページごとに文字コードが違う（EUC-JP・Shift_JISの両方が実在する）。
-    複数の候補を順に試し、最初にデコードできたものを使う。"""
-    for enc in ("euc-jp", "shift_jis", "utf-8"):
-        try:
-            return raw.decode(enc)
-        except UnicodeDecodeError:
-            continue
-    # 最終手段：文字化けを許容してでも処理を継続する（正規表現での数値抽出自体は影響を受けにくい）
-    return raw.decode("shift_jis", errors="replace")
+def cell_text(fragment: str) -> str:
+    """セルの中身からタグを除き、空白を詰めた文字列にする。"""
+    return re.sub(r"\s+", "", html.unescape(re.sub(r"<[^>]+>", " ", fragment)))
 
 
-def find_dat_link(page_html: str) -> str | None:
-    m = re.search(r'href="(/dat/dload/download/[^"]+\.dat)"', page_html)
-    return m.group(1) if m else None
-
-
-def find_iframe_link(page_html: str) -> str | None:
-    m = re.search(r'<IFRAME\s+src="([^"]+)"', page_html, re.IGNORECASE)
-    return m.group(1) if m else None
-
-
-def parse_dat(text: str) -> dict[str, Any] | None:
-    """テキストデータ(.dat)を解析し、最新の有効な観測値を返す。
-
-    列は年月日,時刻,流域平均雨量,流域平均雨量属性,貯水量,貯水量属性,流入量,流入量属性,
-    放流量,放流量属性,貯水率,貯水率属性 の12列（ヘッダーは # 始まりの行に載っている）。
-    """
-    lines = text.splitlines()
-    header_cols: list[str] | None = None
-    rows: list[list[str]] = []
-    row_re = re.compile(r"^\d{4}/\d{2}/\d{2},\d{2}:\d{2},")
-    for line in lines:
-        if line.startswith("#年月日"):
-            header_cols = line.lstrip("#").split(",")
-        elif row_re.match(line):
-            rows.append(line.split(","))
-    if not rows or not header_cols or len(header_cols) < 12:
+def parse_percent(text: str) -> float | None:
+    m = re.match(r"^(\d+(?:\.\d+)?)[%％]", text)
+    if not m:
         return None
-
-    rate_label = header_cols[10].strip()
-
-    def col(parts: list[str], value_idx: int, attr_idx: int) -> float | None:
-        if attr_idx < len(parts) and is_invalid_attr(parts[attr_idx]):
-            return None
-        try:
-            return float(parts[value_idx].strip())
-        except (ValueError, IndexError):
-            return None
-
-    # 貯水率の属性が有効な直近の行を1つ選ぶ（貯水量等より更新頻度が低いため、
-    # 単純に最終行を使うと「時刻はあるが貯水率だけ古いプレースホルダ」になってしまう）。
-    for parts in reversed(rows):
-        if len(parts) < 12:
-            continue
-        if is_invalid_attr(parts[11]):
-            continue
-        if not has_real_storage(col(parts, 4, 5)):
-            continue
-        date_part = parts[0].strip().replace("/", "-")
-        time_part = parts[1].strip()
-        try:
-            datetime.strptime(f"{date_part}T{time_part}", "%Y-%m-%dT%H:%M")
-        except ValueError:
-            continue
-        return {
-            "observedAt": f"{date_part}T{time_part}",
-            "storage": col(parts, 4, 5),
-            "inflow": col(parts, 6, 7),
-            "outflow": col(parts, 8, 9),
-            "rate": col(parts, 10, 11),
-            "rateLabel": rate_label,
-        }
-    return None
+    value = float(m.group(1))
+    return value if RATE_MIN <= value <= RATE_MAX else None
 
 
-def parse_html_table(text: str) -> dict[str, Any] | None:
-    """.dat が取得できない場合のフォールバック：IFRAME内のHTML表を解析する。
+HEADING_RE = re.compile(
+    r"<h2[^>]*>\s*早明浦ダム\s*(\d{4})年(\d{1,2})月(\d{1,2})日\s*[（(]\s*(\d{1,2})時現在\s*[）)]\s*</h2>"
+    r"(.*?)</table>",
+    re.S,
+)
 
-    表は最新時刻が先頭行。値は <FONT COLOR="#0000FF">値</FONT> で囲まれ、未受信/欠測は
-    セルの中身がそのまま "-" になる（別列の属性コードは無い）。
-    """
-    row_re = re.compile(
-        r"<TR>\s*"
-        r"<TD[^>]*>(\d{4}/\d{2}/\d{2})</TD>\s*"
-        r"<TD[^>]*>(\d{2}:\d{2})</TD>\s*"
-        r"<TD[^>]*>(.*?)</TD>\s*"  # 雨量（未使用）
-        r"<TD[^>]*>(.*?)</TD>\s*"  # 貯水量
-        r"<TD[^>]*>(.*?)</TD>\s*"  # 流入量
-        r"<TD[^>]*>(.*?)</TD>\s*"  # 放流量
-        r"<TD[^>]*>(.*?)</TD>\s*"  # 貯水率
-        r"</TR>",
-        re.IGNORECASE | re.DOTALL,
-    )
 
-    def cell_value(cell: str) -> float | None:
-        cell = cell.strip()
-        if cell == "-" or not cell:
-            return None
-        m = re.search(r">([\d.]+)<", cell) or re.match(r"^([\d.]+)$", cell)
-        if not m:
-            return None
-        try:
-            return float(m.group(1))
-        except ValueError:
-            return None
+def parse_page(page_html: str) -> dict[str, Any]:
+    """県のページから早明浦ダムの見出しと直後の表を読む。読めなければ例外にする。"""
+    m = HEADING_RE.search(page_html)
+    if not m:
+        raise RuntimeError("「早明浦ダム○年○月○日（○時現在）」の見出しと表が見つかりません")
+    y, mo, d, h = (int(g) for g in m.groups()[:4])
+    try:
+        observed = datetime(y, mo, d) + timedelta(hours=h)
+    except ValueError as e:
+        raise RuntimeError(f"見出しの日付が不正です: {y}-{mo}-{d} {h}時") from e
+    if observed > datetime.now(JST).replace(tzinfo=None) + timedelta(days=1):
+        raise RuntimeError(f"見出しの日付が未来です: {observed:%Y-%m-%d %H:%M}")
 
-    for m in row_re.finditer(text):
-        date_part, time_part, _rain, storage_cell, inflow_cell, outflow_cell, rate_cell = m.groups()
-        rate = cell_value(rate_cell)
-        if rate is None:
-            continue  # 貯水率が未受信の行はスキップし、値が揃っている直近行を採用する
-        if not has_real_storage(cell_value(storage_cell)):
-            continue  # 観測停止中（貯水量 0）の行は採用しない
-        try:
-            datetime.strptime(f"{date_part}T{time_part}", "%Y/%m/%dT%H:%M")
-        except ValueError:
-            continue
-        return {
-            "observedAt": f"{date_part.replace('/', '-')}T{time_part}",
-            "storage": cell_value(storage_cell),
-            "inflow": cell_value(inflow_cell),
-            "outflow": cell_value(outflow_cell),
-            "rate": rate,
-            "rateLabel": "貯水率",  # HTML表には列見出しテキストが同一ページ内にあるが、
-            # フォールバック経路の単純化のため固定値にする（.dat経路が動的取得の主系統）
-        }
-    return None
+    table = m.group(5)
+    headers = [cell_text(c) for c in re.findall(r"<th[^>]*>(.*?)</th>", table, re.S)]
+    cells = [cell_text(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", table, re.S)]
+    if not headers or len(headers) != len(cells):
+        raise RuntimeError(f"表の見出しと値の数が合いません（見出し{len(headers)}・値{len(cells)}）")
+    by_header = dict(zip(headers, cells))
+
+    def find(keyword: str) -> str:
+        return next((v for k, v in by_header.items() if keyword in k), "")
+
+    rate = parse_percent(find("現在貯水率"))
+    if rate is None:
+        raise RuntimeError(f"現在貯水率を読めません: {find('現在貯水率')!r}")
+    cap = re.match(r"^(\d+(?:\.\d+)?)百万立方メートル", find("利水容量"))
+    return {
+        "observedAt": observed.strftime("%Y-%m-%dT%H:%M"),
+        "rate": rate,
+        "normalRate": parse_percent(find("平年貯水率")),
+        "capacity": float(cap.group(1)) if cap else None,
+    }
 
 
 def fetch_dam_observation() -> dict[str, Any]:
-    page_raw = fetch_bytes(SOURCE_URL)
-    page_html = decode_fallback(page_raw)
-
-    dat_link = find_dat_link(page_html)
-    if dat_link:
-        try:
-            dat_raw = fetch_bytes(dat_link)
-            parsed = parse_dat(decode_fallback(dat_raw))
-            if parsed:
-                return parsed
-            print("[警告] .datの解析に失敗しました。HTML表のフォールバックを試みます。")
-        except Exception as e:
-            print(f"[警告] .datの取得に失敗しました（{type(e).__name__}）。HTML表のフォールバックを試みます。")
-
-    iframe_link = find_iframe_link(page_html)
-    if not iframe_link:
-        raise RuntimeError("観測ページからテキストデータ・IFRAMEのどちらも見つかりませんでした")
-    iframe_raw = fetch_bytes(iframe_link)
-    parsed = parse_html_table(decode_fallback(iframe_raw))
-    if not parsed:
-        raise RuntimeError("HTML表の解析にも失敗しました（ページ構造が変わった可能性があります）")
-    return parsed
+    return parse_page(fetch_bytes(SOURCE_URL).decode("utf-8"))
 
 
 def load_existing() -> str | None:
@@ -294,12 +181,16 @@ def merge_history(history: list[dict[str, Any]], observed_at: str, rate: float) 
 
 
 def render_js(data: dict[str, Any]) -> str:
-    js = "/* 自動生成: scripts/fetch_dam.py が1日2回（GitHub Actions）再生成します。手編集しないでください。\n"
-    js += "   早明浦ダムの貯水状況（国交省「川の防災情報」より）。速報値のため、観測時刻を必ず併記して表示すること。\n"
-    js += "   history は直近7日の観測ごとの貯水率（サイトの推移グラフ用・古い順）。 */\n"
+    js = "/* 自動生成: scripts/fetch_dam.py が1日1回（GitHub Actions）再生成します。手編集しないでください。\n"
+    js += "   早明浦ダムの貯水率（香川県「かがわの水」より。平日に0時現在の値へ更新される）。観測日時を必ず併記して表示すること。\n"
+    js += "   normalRate は同じ日の平年値、capacity は利水容量。history は直近7日の貯水率（サイトの推移グラフ用・古い順）。 */\n"
     js += "window.DAM_DATA = " + json.dumps(data, ensure_ascii=False, indent=2)
     js += ";\n"
     return js
+
+
+# この項目がすべて前回と同じなら「県のページは未更新」とみなして書き換えない。
+SAME_KEYS = ("observedAt", "rate", "normalRate", "capacity", "sourceUrl")
 
 
 def main() -> None:
@@ -307,8 +198,7 @@ def main() -> None:
         obs = fetch_dam_observation()
     except Exception as e:
         print(f"[エラー] 早明浦ダムのデータ取得に失敗しました（{type(e).__name__}: {e}）")
-        existing = load_existing()
-        if existing is not None:
+        if load_existing() is not None:
             print("既存の dam-data.js は変更せず保持します。")
         sys.exit(1)
 
@@ -316,25 +206,25 @@ def main() -> None:
         "name": DAM_NAME,
         "observedAt": obs["observedAt"],
         "rate": obs["rate"],
-        "rateLabel": obs["rateLabel"],
-        "storage": obs["storage"],
-        "storageUnit": STORAGE_UNIT,
-        "inflow": obs["inflow"],
-        "outflow": obs["outflow"],
+        "rateLabel": RATE_LABEL,
+        "normalRate": obs["normalRate"],
+        "capacity": obs["capacity"],
+        "capacityUnit": "百万m³",
         "fetchedAt": datetime.now(JST).strftime("%Y-%m-%d %H:%M"),
+        "sourceName": SOURCE_NAME,
         "sourceUrl": SOURCE_URL,
     }
     previous = parse_dam_js(load_existing()) or {}
+    if all(previous.get(k) == data[k] for k in SAME_KEYS):
+        print(f"県のページは前回と同じ内容です（{obs['observedAt']} {obs['rate']}%）。dam-data.js は書き換えません。")
+        return
     data["history"] = merge_history(previous.get("history") or [], obs["observedAt"], obs["rate"])
 
     with open(OUTPUT_PATH, "w", encoding="utf-8", newline="\n") as f:
         f.write(render_js(data))
 
     print(f"dam-data.js を書き出しました: {OUTPUT_PATH}")
-    print(
-        f"観測時刻={obs['observedAt']} 貯水量={obs['storage']} 流入量={obs['inflow']} "
-        f"放流量={obs['outflow']} {obs['rateLabel']}={obs['rate']}"
-    )
+    print(f"観測日時={obs['observedAt']} {RATE_LABEL}={obs['rate']} 平年={obs['normalRate']} 利水容量={obs['capacity']}")
 
 
 if __name__ == "__main__":

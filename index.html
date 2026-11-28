@@ -501,8 +501,8 @@
   .dam-chart svg{display:block;max-width:340px;margin:0 auto}
   .dam-chart-head{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:#4d5b69;margin-bottom:2px}
   .dam-chart-diff{color:#1d75b3}
-  /* 貯水量・流入量・放流量は横3列（項目名を上、値を下）にして縦の場所を取らない */
-  .dam-rows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  /* 平年の貯水率・利水容量は横2列（項目名を上、値を下）にして縦の場所を取らない */
+  .dam-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
   .dam-row{display:flex;flex-direction:column;gap:1px;padding:5px 7px;background:#f6f9fc;border-radius:6px;
     font-size:12.5px;font-weight:700;color:#4d4740;white-space:nowrap}
   .dam-row span:first-child{font-size:12px;font-weight:400;color:var(--sub)}
@@ -1164,7 +1164,7 @@ const WIDGETS = (window.SITE_WIDGETS_DATA && typeof window.SITE_WIDGETS_DATA ===
   ? window.SITE_WIDGETS_DATA
   : { updated:"", weather:{enabled:false}, lineOpenChats:[], featuredEvents:[], footerLinks:{}, ads:[] };
 
-/* 💧 早明浦ダム貯水状況（dam-data.js 由来。fetch_dam.pyが国交省「川の防災情報」から1日2回取得。
+/* 💧 早明浦ダム貯水状況（dam-data.js 由来。fetch_dam.pyが香川県「かがわの水」から1日1回取得。
    データが無い/壊れている時はdamWidgetCardHTML側でウィジェットごと非表示にするため、nullのままでよい） */
 const DAM = (window.DAM_DATA && typeof window.DAM_DATA === "object") ? window.DAM_DATA : null;
 
@@ -3942,40 +3942,45 @@ function renderCommunityWidgets(){
 }
 /* 💧 早明浦ダムの貯水状況データを表示用に整形する。DAMが無い/observedAtが不正な形式なら
    nullを返す（呼び出し側でサイドバーウィジェット／モバイルヘッダーチップの両方を丸ごと
-   非表示にする＝homeUdonOpenHTMLのデータ未着パターンを踏襲）。fetch_dam.pyは1日2回しか
-   実行されずリアルタイム値ではないため「○月○日○時時点（速報値）」を必ず添える。
-   欠測値（storage/inflow/outflow/rateがnull）は「—」表示にし、0へ潰さない。
+   非表示にする＝homeUdonOpenHTMLのデータ未着パターンを踏襲）。取得元は平日に0時現在の値へ更新されるだけで
+   今この瞬間の値ではないため「○月○日○時時点」を必ず添える。
+   貯水率が欠けていれば「—」表示にし、0へ潰さない。平年値・利水容量は値がある時だけ行を出す。
    サイドバーウィジェット(damWidgetCardHTML)とモバイルヘッダーの早明浦ダムチップ
    (renderDamChip)の両方から呼ばれる共通ロジック（DRY）。
    関連リンク（ライブカメラ・雨量マップ）は生成物のdam-data.jsではなく、手編集の
    site-widgets-data.js（WIDGETS.dam.relatedLinks＝{label,url}の配列・上から順）から読み、
    labelが空かurlがhttp(s)以外の項目は落とす。設定が無ければ空配列＝リンク行ごと非表示。 */
-const DAM_STALE_HOURS = 36;
+/* 取得元（香川県「かがわの水」）は平日に「0時現在」の値へ更新される。金曜0時の値が次に替わるのは
+   月曜の昼ごろ（約3.5日後）、月曜が祝日なら火曜（約4.5日後）。それを超える5日で「止まっている」とみなす。 */
+const DAM_STALE_HOURS = 120;
 function damContent(){
   if(!DAM) return null;
   const m = ("" + (DAM.observedAt || "")).match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/);
   if(!m) return null;
-  const fmtNum = (v, digits) => (v === null || v === undefined || v === "" || isNaN(Number(v)))
-    ? "—" : Number(v).toFixed(digits);
-  const storageUnit = DAM.storageUnit ? (" " + DAM.storageUnit) : "";
+  const has = v => !(v === null || v === undefined || v === "" || isNaN(Number(v)));
+  const fmtNum = (v, digits) => has(v) ? Number(v).toFixed(digits) : "—";
   const damCfg = (WIDGETS.dam && typeof WIDGETS.dam === "object") ? WIDGETS.dam : {};
   const relatedLinks = (Array.isArray(damCfg.relatedLinks) ? damCfg.relatedLinks : [])
     .map(l => ({ label: ("" + ((l && l.label) || "")).trim(), url: safeUrl(l && l.url) }))
     .filter(l => l.label && l.url);
+  /* 貯水率の下に並べる行。値のあるものだけ出す（取得元に無い項目を「—」で並べない）。 */
+  const rows = [
+    has(DAM.normalRate) ? { label: "平年（同じ日）", value: fmtNum(DAM.normalRate, 1) + "%" } : null,
+    has(DAM.capacity) ? { label: "利水容量（100%）", value: fmtNum(DAM.capacity, 0) + (DAM.capacityUnit ? " " + DAM.capacityUnit : "") } : null
+  ].filter(Boolean);
   return {
     name: DAM.name || "早明浦ダム",
     rateText: fmtNum(DAM.rate, 1),
     rateLabel: DAM.rateLabel || "貯水率",
-    storageText: fmtNum(DAM.storage, 0) + storageUnit,
-    inflowText: fmtNum(DAM.inflow, 1) + " m³/s",
-    outflowText: fmtNum(DAM.outflow, 1) + " m³/s",
-    observedLabel: `${+m[2]}月${+m[3]}日 ${+m[4]}時時点（速報値）`,
-    /* 取得は1日2回。観測から DAM_STALE_HOURS を超えたら「更新が止まっている」とみなし、
-       古い値を今の値のように見せない（2026-11 に取得元の廃止で1週間止まったまま表示された）。 */
+    rows,
+    observedLabel: `${+m[2]}月${+m[3]}日 ${+m[4]}時時点`,
+    /* 観測から DAM_STALE_HOURS を超えたら「更新が止まっている」とみなし、
+       古い値を今の値のように見せない（2026-11 に取得元の廃止で止まったまま表示された）。 */
     stale: (Date.now() - new Date(+m[1], +m[2]-1, +m[3], +m[4], +m[5]).getTime()) > DAM_STALE_HOURS * 3600000,
     staleLabel: `${+m[2]}月${+m[3]}日 ${+m[4]}時`,
     currentUrl: safeUrl(damCfg.currentUrl),
     sourceUrl: safeUrl(DAM.sourceUrl),
+    sourceName: ("" + (DAM.sourceName || "")).trim() || "出典元",
     relatedLinks,
     history: damHistoryPoints()
   };
@@ -4036,12 +4041,8 @@ function damBodyHTML(c){
   }
   return `<div class="dam-rate"><span class="dam-rate-num">${esc(c.rateText)}<span class="dam-rate-pct">%</span></span><span class="dam-rate-label">${esc(c.rateLabel)}</span></div>
     ${damHistoryChartHTML(c.history)}
-    <div class="dam-rows">
-      <div class="dam-row"><span>貯水量</span><span>${esc(c.storageText)}</span></div>
-      <div class="dam-row"><span>流入量</span><span>${esc(c.inflowText)}</span></div>
-      <div class="dam-row"><span>放流量</span><span>${esc(c.outflowText)}</span></div>
-    </div>
-    <p class="widget-note">${esc(c.observedLabel)}${c.sourceUrl ? `／出典: <a class="widget-link" href="${esc(c.sourceUrl)}" target="_blank" rel="noopener">川の防災情報</a>` : ""}</p>
+    ${c.rows.length ? `<div class="dam-rows">${c.rows.map(r => `<div class="dam-row"><span>${esc(r.label)}</span><span>${esc(r.value)}</span></div>`).join("")}</div>` : ""}
+    <p class="widget-note">${esc(c.observedLabel)}${c.sourceUrl ? `／出典: <a class="widget-link" href="${esc(c.sourceUrl)}" target="_blank" rel="noopener">${esc(c.sourceName)}</a>` : ""}</p>
     ${c.relatedLinks.length ? `<div class="widget-links">${c.relatedLinks.map(l => `<a class="widget-link" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("")}</div>` : ""}`;
 }
 /* 💧 早明浦ダム 貯水状況ウィジェット（PCサイドバー）。 */

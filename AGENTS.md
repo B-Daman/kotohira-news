@@ -7,7 +7,7 @@
 - 表示部の正本は `index.html`。`index-legacy.html` / `index-redesign.html` / `index-redesign2.html` / `index-before-portal-sidebar-20260714.html` は旧版・比較用であり、通常の作業対象ではない。
 - データは複数系統あり、それぞれ生成経路が異なる。**手編集せず生成元を経由する**:
   - Notion 3DB（イベント/キャンペーン/ニュース）→ `scripts/fetch_notion.py` 経由で `notion-data.js` を再生成（GitHub Actions `.github/workflows/update-notion-data.yml` が毎日15:00 UTC＝JST 0:00に自動実行し、コミット・pushまで行う）
-  - 早明浦ダム貯水状況（国交省「川の防災情報」）→ `scripts/fetch_dam.py` 経由で `dam-data.js` を再生成（GitHub Actions `.github/workflows/update-dam-data.yml` が1日2回＝22:00/10:00 UTC〈JST 7:00/19:00〉に自動実行し、コミット・pushまで行う。リアルタイム値ではないため表示側は必ず観測時刻を明示する）
+  - 早明浦ダム貯水率（香川県「かがわの水」。2026-11-29 に国交省の旧取得元の廃止を受けて切り替え）→ `scripts/fetch_dam.py` 経由で `dam-data.js` を再生成（GitHub Actions `.github/workflows/update-dam-data.yml` が1日1回＝03:00 UTC〈JST 12:00〉に自動実行し、県のページが替わっていればコミット・pushまで行う。平日更新の0時現在の値でリアルタイム値ではないため、表示側は必ず日時を明示する。国交省「川の防災情報」は定期的な自動収集を控えるよう明記しているので取得に使わない）
   - 琴平町お店DB（お店の営業カレンダー）→ Notion 3DBと同じ `scripts/fetch_notion.py` 経由で `notion-data.js` の `shops` キーを再生成（表示対象✓かつ画像ありのみ。画像はNotionネイティブアップロードのためassets/thumbsへローカル保存）
   - 団体（2026-09-05にNotionへ移行）→ 団体DB「琴平町関連団体」＋投稿DB「関連団体の投稿」の2DBを同じ `scripts/fetch_notion.py` 経由で取得し、`notion-data.js` の `orgs` キーを再生成する。団体DBの表示対象✓のみ、投稿DBは全行対象（表示対象列が無い）で投稿URLのドメインからinstagram/x等を自動判定、note等のテキスト記事は団体DBのnoteプロフィールURLから自動導出したRSSで別途取得する。表示側（`index.html`のND定義）は`notion-data.js`の`orgs`があればそれを正とし、無ければ`registry.json`→`data.js`（**レガシー・フォールバック。以後は凍結し、新規団体の追加はNotion側でのみ行う**）に落ちる
   - こんぴらカレンダー（広報「ことひら」の誌面）→ `scripts/fetch_towncal.py --auto` が `update-notion-data.yml` の1段として毎月20日以降の09:00 JSTに翌月号を取り込み `towncal-data.js` の `issues[]` に追加（失敗時のみ人が手動実行）。行事CSV（`assets/towncal/events-YYYY-MM.csv`）は日曜の週次ランが `scripts/towncal_csv.py` で転記。詳細は `docs/こんぴらカレンダー自動更新_要件定義.md`
@@ -33,8 +33,8 @@
 - `registry.json` / `data.js` — 団体データの**レガシー・フォールバック（2026-09-05に凍結）**。団体の正本はNotion 2DB（琴平町関連団体／関連団体の投稿）に移行済みで、新規団体の追加・更新はNotion側でのみ行う。この2ファイルは`notion-data.js`の`orgs`が空の場合にのみ表示側が読みにいく保険として残す（手編集・スキル再生成の対象外）
 - `notion-data.js` / `udon-data.js` / `parking-data.js` / `links-data.js` / `experiences-data.js` / `cool-sweets-data.js` / `site-widgets-data.js` / `towncal-data.js` / `dam-data.js` — 表示用データ（生成物または手編集、上記参照）
 - `scripts/fetch_notion.py` — Notionデータ取得スクリプト
-- `scripts/fetch_dam.py` — 早明浦ダム貯水状況取得スクリプト（国交省「川の防災情報」から1日2回取得。
-  pip依存なし。www1.river.go.jp のみアクセス許可。列定義の判断根拠はスクリプト冒頭コメント参照）
+- `scripts/fetch_dam.py` — 早明浦ダム貯水率取得スクリプト（香川県「かがわの水」から1日1回取得。
+  pip依存なし。www.pref.kagawa.lg.jp のみアクセス許可。読み方と取得元の経緯はスクリプト冒頭コメント参照）
 - `scripts/image_utils.py` — 画像をWebPへ縮小・圧縮する共通処理（Pillowが無ければ無圧縮で続行）
 - `scripts/compress_thumbs.py` — 既存画像を一括でWebP化する一回性スクリプト（2026-08-25実行済み）
 - `scripts/fetch_towncal.py` — 🗓 こんぴらカレンダー月次更新スクリプト。町HPのPDF/画像URLからカレンダー面を取得し、
@@ -45,7 +45,7 @@
   `python scripts/build_dashboard.py` で `docs/開発ダッシュボード.html`（生成物・直接編集しない）を生成する
 - `scripts/build_dashboard.py` — 開発ダッシュボードのビルド（pip依存なし。base内の `@MD`/`@CODE`/`@BUILT`/`@MTIME` マーカーへ原本・更新日を注入）
 - `.github/workflows/update-notion-data.yml` — 日次自動更新ワークフロー
-- `.github/workflows/update-dam-data.yml` — 早明浦ダム貯水状況の自動更新ワークフロー（1日2回）
+- `.github/workflows/update-dam-data.yml` — 早明浦ダム貯水率の自動更新ワークフロー（1日1回）
 - `operator.html` / `contact.html` / `privacy.html` — 2026-09-05にindex.htmlのSPAビュー（`#operator`/`#contact`/`#privacy`）へ統合済み。
   本体はこれらではなくindex.html側の`operatorTabHTML`/`contactTabHTML`/`privacyTabHTML`。この3ファイルは
   旧URL直リンク対策の即時リダイレクト殻（`index.html#xxx`へ`meta refresh`＋JSで転送）として残している
