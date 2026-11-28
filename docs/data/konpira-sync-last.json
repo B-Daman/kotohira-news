@@ -1,19 +1,19 @@
 {
- "generated": "2026-11-22T07:30:25+09:00",
+ "generated": "2026-11-29T07:30:28+09:00",
  "apply": true,
  "days": 90,
  "window": {
-  "from": "2026-11-22",
-  "to": "2027-02-20"
+  "from": "2026-11-29",
+  "to": "2027-02-27"
  },
  "ics_events": 117,
  "ics_rows": 25,
- "notion_rows": 74,
+ "notion_rows": 57,
  "counts": {
-  "created": 1,
+  "created": 2,
   "new": 0,
   "filled": 0,
-  "ok": 24,
+  "ok": 23,
   "held": 0,
   "conflict": 0,
   "skipped": 0,
@@ -21,32 +21,6 @@
   "place_pending": 0
  },
  "rows": [
-  {
-   "date": "2026-11-23",
-   "title": "新嘗祭",
-   "start": "10:00",
-   "end": "11:00",
-   "location": "",
-   "notion_id": "40f0b4e5-ff5b-81e4-ac28-f3c110191fb5",
-   "notion_title": "新嘗祭",
-   "fills": [],
-   "reason": "exact",
-   "status": "ok",
-   "notion_start": "10:00"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "月次祭",
-   "start": "09:00",
-   "end": "09:30",
-   "location": "御本宮・白峰神社",
-   "notion_id": "40f0b4e5-ff5b-8151-b6ae-f2a0d7331b5c",
-   "notion_title": "月次祭",
-   "fills": [],
-   "reason": "exact",
-   "status": "ok",
-   "notion_start": "09:00"
-  },
   {
    "date": "2026-12-01",
    "title": "月次祭",
@@ -339,6 +313,19 @@
    "start": "10:00",
    "end": "10:30",
    "location": "金刀比羅宮 御本宮",
+   "notion_id": "41f0b4e5-ff5b-8148-a843-db71acb8984f",
+   "notion_title": "祈年祭",
+   "fills": [],
+   "reason": "exact",
+   "status": "ok",
+   "notion_start": "10:00"
+  },
+  {
+   "date": "2027-02-23",
+   "title": "天長祭",
+   "start": "10:00",
+   "end": "10:30",
+   "location": "金刀比羅宮 御本宮",
    "notion_id": null,
    "notion_title": null,
    "fills": [
@@ -346,7 +333,22 @@
    ],
    "reason": null,
    "status": "created",
-   "page_url": "https://app.notion.com/p/41f0b4e5ff5b8148a843db71acb8984f"
+   "page_url": "https://app.notion.com/p/4260b4e5ff5b81abaf21cf9ad797023c"
+  },
+  {
+   "date": "2027-02-26",
+   "title": "月次祭",
+   "start": "09:00",
+   "end": "09:30",
+   "location": "御本宮・白峰神社",
+   "notion_id": null,
+   "notion_title": null,
+   "fills": [
+    "開催場所 金刀比羅宮（御本宮）"
+   ],
+   "reason": null,
+   "status": "created",
+   "page_url": "https://app.notion.com/p/4260b4e5ff5b81c585cee4163ee366c7"
   }
  ]
 }
