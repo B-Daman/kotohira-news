@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-11-28 07:52",
+  "fetched": "2026-11-28 23:28",
   "news": [
     {
       "id": "4250b4e5-ff5b-8135-9d70-dc62cf335803",
@@ -1991,6 +1991,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4260b4e5-ff5b-8136-a39b-c9a6b8f57b63",
+      "title": "こんぴら鬼天狗行列（マエカブ演劇フェスティバル）",
+      "url": "https://www.instagram.com/p/DgM0Cu1iLkP/",
+      "start": "2026-12-12T15:00",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "assets/thumbs/4260b4e5ff5b8136a39bc9a6b8f57b63.webp",
+      "comment": "会場: 琴平町門前町（KOTOvegas駐車場スタート、こんぴら参道終点） 12月12日に琴平町の門前町で開催される演劇フェスティバル。妖怪姿で町を練り歩く参加者募集中。全国から約30団体の劇団が参加し、琴平の街で演劇と妖怪をテーマにした催しが行われる。",
+      "fee": "3000",
+      "organizer": "マエカブ演劇フェスティバル（カブフェス琴平）",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "40d0b4e5-ff5b-8134-83a1-fef280fd68dd",
       "title": "第4回カブフェス演劇フェスティバルin琴平 1日目",
       "url": "https://www.instagram.com/p/DfDMCVLSzRb/",
@@ -2080,6 +2099,25 @@ window.NOTION_DATA = {
       "comment": "こんぴらさんの門前町にある江戸末期創業の老舗旅館つるや旅館で、着物を着用してのランチ会を開催。女将による和食の食べ方講座付き。",
       "fee": "5500",
       "organizer": "こんぴら路地裏着物レンタル藤田屋",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4260b4e5-ff5b-81ee-a841-f944006f74a5",
+      "title": "ブックラウンジ「Side B」オープニングイベント",
+      "url": "https://www.instagram.com/reel/DgPu3DyyWJ9/",
+      "start": "2026-12-06T10:30",
+      "end": "2026-12-06T14:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/4260b4e5ff5b81eea841f944006f74a5.webp",
+      "comment": "会場: コトリ コワーキング＆ホステル琴平 琴平初の常設ブックラウンジ「Side B」が12月6日にオープン。オープニングイベントをコトリ琴平で開催予定。12月6日に2部制（第1部10:30〜12:00、第2部13:00〜14:30）。参加費3,000円（お酒・軽食つき）、各回20名限定。",
+      "fee": "3000",
+      "organizer": "Side B",
       "calendar": [
         "基本のイベント"
       ],
