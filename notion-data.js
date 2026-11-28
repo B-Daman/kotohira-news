@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-11-28 23:28",
+  "fetched": "2026-11-29 06:51",
   "news": [
     {
       "id": "4250b4e5-ff5b-8135-9d70-dc62cf335803",
@@ -1326,6 +1326,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4260b4e5-ff5b-8130-ad5d-f324509c4f2b",
+      "title": "クロッキー会 in HAKOBUNE",
+      "url": "https://www.instagram.com/p/DgMzJ_3xWdP/",
+      "start": "2027-03-06T13:00",
+      "end": "2027-03-06T17:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "HAKOBUNEビル",
+      "address": "香川県仲多度郡琴平町725 HAKOBUNEビル",
+      "image": "assets/thumbs/4260b4e5ff5b8130ad5df324509c4f2b.webp",
+      "comment": "会場: HAKOBUNE 2F（香川県仲多度郡琴平町725） 津山クロッキー会主催のヌードモデルを起用した人物クロッキーイベント。初心者も歓迎。クロッキー終了後に懇親会を開催。",
+      "fee": "6000",
+      "organizer": "津山クロッキー会",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "41f0b4e5-ff5b-8148-a843-db71acb8984f",
       "title": "祈年祭",
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
@@ -2029,6 +2048,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4260b4e5-ff5b-8022-8696-c0d02d0b142e",
+      "title": "12/10 こんぴら十帖",
+      "url": "https://www.instagram.com/p/DgRpBxYpD3M/",
+      "start": "2026-12-10",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "assets/thumbs/4260b4e5ff5b80228696c0d02d0b142e.webp",
+      "comment": "会場: 琴平町・こんぴら十帖加盟店舗（複数店） こんぴら十帖に参加する複数店舗が、毎月十日の参詣者向けに限定メニューを提供する。10月のメニューは各店舗で異なり、数量限定・予約制の店舗もある。",
+      "fee": "",
+      "organizer": "こんぴら十帖",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "40f0b4e5-ff5b-81ce-aee7-d1cfdea3552e",
       "title": "月次祭",
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
@@ -2300,7 +2338,7 @@ window.NOTION_DATA = {
       "url": "https://www.kagawa-arts.or.jp/event/202611/event03292.php",
       "start": "2026-11-29T13:30",
       "end": "2026-11-29T14:15",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "金陵の郷",
       "address": "〒766-0001 香川県仲多度郡琴平町 623",
@@ -2319,7 +2357,7 @@ window.NOTION_DATA = {
       "url": "https://www.kotohirakankou.jp/event/normal-event/entry-540.html",
       "start": "2026-11-29T10:20",
       "end": "2026-11-29T15:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "琴平町商工会",
       "address": "〒766-0004 香川県仲多度郡琴平町榎井869-5",
@@ -2338,7 +2376,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DfgtSpwkQPg/?img_index=1",
       "start": "2026-11-29T10:00",
       "end": "2026-11-29T16:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "ヴィスポことひら",
       "address": "〒766-0003 香川県仲多度郡琴平町五條1022-1",
@@ -2357,7 +2395,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DerDE-6kUdE/",
       "start": "2026-11-29T10:00",
       "end": "2026-11-29T13:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2376,7 +2414,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-11-29T09:00",
       "end": "2026-11-29T10:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2395,7 +2433,7 @@ window.NOTION_DATA = {
       "url": "https://www.kotohirakankou.jp/event/normal-event/entry-549.html",
       "start": "2026-11-28T17:00",
       "end": "2026-11-28T18:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "てんてこ舞",
       "address": "香川県仲多度郡琴平町717",
@@ -2414,7 +2452,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DffrbwYTboT/",
       "start": "2026-11-28T13:00",
       "end": "2026-11-28T14:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "髙橋由一館",
       "address": "〒766-0001 香川県仲多度郡琴平町（石段400段目）",
@@ -2433,7 +2471,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-11-28T09:00",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2452,7 +2490,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-11-28T08:45",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2471,7 +2509,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/Dbc9-3_E6O7/?img_index=2",
       "start": "2026-11-28T07:20",
       "end": "2026-11-28T09:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -5602,25 +5640,6 @@ window.NOTION_DATA = {
       "image": "assets/thumbs/3d40b4e5ff5b802ebb1efa37f3c55f29.webp",
       "comment": "今日はどこ行く？ランチ会 みんなでランチ! 琴平のローカルなお店へランチに行きます🍽",
       "fee": "",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3cd0b4e5-ff5b-80a5-b41e-ce2094c5382b",
-      "title": "【定期】琴平町DAOオンラインミーティング",
-      "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
-      "start": "2026-09-29T20:00",
-      "end": "2026-09-29T21:00",
-      "status": "終了",
-      "city": "オンライン",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3cd0b4e5ff5b80a5b41ece2094c5382b.webp",
-      "comment": "琴平町DAOは、町民や、琴平町以外にお住まいの方たちが集まり、情報交換や交流をするコミュニティであり、毎週火曜日に定例会をやっています。 琴平町で動いているプロジェクトや、課題、雑談などについてお話しているので、お気軽に参加してみてください(^^)/",
-      "fee": "0",
       "organizer": "",
       "calendar": [
         "基本のイベント"
