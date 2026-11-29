@@ -17,6 +17,7 @@
        2026-10・11 号は人（Claude）が手で転記したため check 列は無い。 */
 window.TOWNCAL = {
   issues: [
+    { month: "2026-12", image: "assets/towncal/2026-12.webp", sourceName: "広報ことひら 2026年12月号" },
     { month: "2026-11", image: "assets/towncal/2026-11.webp", sourceName: "広報ことひら 2026年11月号" },
     { month: "2026-10", image: "assets/towncal/2026-10.webp", sourceName: "広報ことひら 2026年10月号" },
     { month: "2026-09", image: "assets/towncal/2026-09.webp", sourceName: "広報ことひら 2026年9月号" }
