@@ -332,10 +332,10 @@
       </dl>
     </div>
 
-    <div class="section-title" id="doc-duplicate-candidates-7e4c3eaa">重複候補（同日・類似）<span class="sub">docs/data/duplicate-candidates.md・更新 2026-11-25</span></div>
+    <div class="section-title" id="doc-duplicate-candidates-7e4c3eaa">重複候補（同日・類似）<span class="sub">docs/data/duplicate-candidates.md・更新 2026-11-29</span></div>
 <div class="doc-src">原本: <a href="file:///C:/Users/user/kotohira-news/docs/data/duplicate-candidates.md">docs/data/duplicate-candidates.md</a>（本タブは原本の写し。編集は原本側で）</div>
 <div class="doc">
-<p>1組（イベントDB 996件を監査）。同じ日に題名が似ている組です。別の行事なら <code>docs/data/duplicate-allowlist.json</code> に id の組を追記すると外れます。消すかどうかは人が決めます。</p>
+<p>1組（イベントDB 1002件を監査）。同じ日に題名が似ている組です。別の行事なら <code>docs/data/duplicate-allowlist.json</code> に id の組を追記すると外れます。消すかどうかは人が決めます。</p>
 <div class="table-wrap"><table><thead><tr><th>日付</th><th>題名A（作成日）</th><th>題名B（作成日）</th><th>一致率</th><th>リンク</th></tr></thead><tbody><tr><td>2026-10-06</td><td>元気力アップ教室（2026-11-05）</td><td>元気力キープ教室（2026-11-05）</td><td>0.80</td><td><a href="https://app.notion.com/p/40f0b4e5ff5b810592a1d17ee3bd502d">A</a> <a href="https://app.notion.com/p/40f0b4e5ff5b8117a2ebd1596a54d462">B</a></td></tr></tbody></table></div>
 </div>
 
@@ -2066,6 +2066,7 @@ python -m py_compile scripts/fetch_notion.py   <span class="cmt"># Pythonの構�
       <div class="section-title">1. 2026年11月<span class="sub">統合カレンダーの multi-select 化・SNS 導線の中継ページ・公式 SNS リンク</span></div>
       <div class="card">
         <ul class="b">
+          <li><b>11-29</b>：サイドバー「ことひらいふの SNS」の文字リンク3つ（X・Threads・Instagram）を、丸いアイコン＋下に名前の形に変更（本人「何のリンクかが視覚的にわかりやすい方がいい」。アイコンだけ・文字だけの案は不採用）。ロゴは画像ファイルを使わず SVG をページに直接書いた。色はお店・団体の SNS バッジと同じ。snsAccounts にアイコンの無い SNS を足した時は従来の文字リンクで出る。見本（PC・スマホ幅の画像）→本人「反映して」の順で反映。運営者情報の SNS リンクは文字のまま。</li>
           <li><b>11-29</b>：イベントタブに検索の箱を追加（本人「イベント画面の中に検索の箱は必要」）。入力欄は画面の一番上（カレンダー切替チップの上。本人指示）に置き、ことばが入っている間はカレンダーの代わりに合うイベントを「これから（近い順）→終わったもの（新しい順）」のカードで並べる。探し方・探す項目はサイト内検索と同じ（<code>searchMatcher</code>・<code>eventSearchFields</code>＝題名／会場／市町村／住所／主催／コメント）。範囲はチップで表示中のカレンダーで、表示していないカレンダーに合うものは件数だけ知らせる。入力では <code>#eventBody</code> だけを書き換える。<b>絞り込みは作らない（本人裁定）</b>：「いつ」は今のカレンダーで足りる。「無料」は参加費を書いていないイベントが多く（入力は 228件中 82件）、絞ると無料のイベントが漏れる。「駐車場」は琴平では会場ごとに持てない。イベント詳細に「🅿 近くの駐車場を見る」を一度置いたが、近くの駐車場を絞れておらず結局自分で見るしかないため同日に外した（本人裁定）。<b>検討中</b>：場所から探すための別タブ（琴平町の地図に、会場と駐車場を切り替えて表示）。<b>進め方（本人指示）</b>：利用者に見える改修は本番へすぐ出さない。手元の見本で本人が確かめてから反映する。サイト名（左上「ことひらいふ」）をホームへのリンクにしたのも同日。</li>
           <li><b>11-29</b>：早明浦ダムの取得元を香川県「かがわの水」に切り替え（本人裁定）。<b>原因</b>：11-11 に「メンテナンス中とみられる」とした国交省 水文水質データベース（<code>www1.river.go.jp/cgi-bin/DspDamData.exe</code>）は、サイトの全面刷新による廃止だった（旧URLはすべて 404。新サイトは <code>robots.txt</code> で API <code>/water-inf-app/</code> と検索画面を巡回禁止にし、API は機械アクセスに 403 を返す）。workflow は 11-03 を最後に49回連続で失敗していた。<b>検討した取得先</b>：国交省 川の防災情報の公開JSONは値が取れるが、取り扱い上の注意に「ツール等による定期的なデータ収集は…お控えいただきますようお願いいたします」とあるため使わない。<b>採用</b>：香川県 水資源対策課のページ（<code>https://www.pref.kagawa.lg.jp/mizusigen/mizu/kfvn.html</code>）。平日に「0時現在」の貯水率・平年貯水率・利水容量が載る（利水容量比で、これまで表示してきた貯水率と同じ定義。照合＝県 11/27 0時 63.2%／川の防災情報 11/29 1:30 利水容量比 65.8%）。<b>変わること</b>：取得は1日1回（<code>cron 0 3 * * *</code>＝JST 12:00。未更新の日はコミットしない）／カードの行は「貯水量・流入量・放流量」をやめ「平年（同じ日）・利水容量」に／注記は「○月○日 0時時点／出典: 香川県「かがわの水」」／更新停止の判定を36時間から5日（<code>DAM_STALE_HOURS=120</code>。金曜0時の値が月曜祝日明けの火曜まで替わらないため）に。7日間の推移グラフは平日の点だけで続く。hisho-bot の今日の琴平カード（<code>line_teiten.py</code>）は <code>rate／observedAt／history</code> だけを読むので変更なしで動く（文言の「速報値」は未修正）。<b>止まったら気づく仕組み（同日追加）</b>：49回の失敗は GitHub の通知で本人に毎回届いていたが、対応にはつながっていなかった（当初この欄に「誰にも届いていなかった」と書いたのは誤り。11-29 本人指摘で訂正）。日曜の週次ラン（akki-staff <code>employees\sns-drafter\run_weekly.bat</code>）の最後に <code>scripts\verify_dam.py</code> を足し、<code>dam-data.js</code> の <code>observedAt</code> が5日（サイトの停止表示と同じ <code>120</code> 時間）より古いとき、またはファイルが読めないときだけ、週次レポートに「💧 早明浦ダム: 貯水率の更新が n日止まっています…」の1行を出す。workflow の成否ではなく結果の日時を見るので、失敗・未起動・取得先が古い値を返し続ける場合のどれでも同じように出る。更新が続いていれば何も出さない。年末年始など県の平日の休みが続いた直後は一度出ることがある。</li>
           <li><b>11-05</b>：金刀比羅宮の行事は公式の公開 Google カレンダー（こんぴらさんカレンダー・公開 ICS）を正本にし、日曜の週次ランで Notion に同期する（<code>scripts/konpira_sync.py</code>・規則 <code>docs/data/konpira-sync-rules.json</code>・要件/設計 <code>docs/金刀比羅宮カレンダー同期_要件定義.md</code>／<code>_設計.md</code>）。窓は今日〜90日、同日の似た題名は空欄だけ補完、新規は <code>金刀比羅宮</code> で登録、同日に別の神社ページがあれば要確認（規則に1行足すと次回から自動）。月次祭は回ごとに行。初回 11/5 に 20 件登録（月次祭 12・2027年1月の歳旦祭・斎籠神事・初十日祭など）。DAO のイベント情報フォーラムへの投稿は konpie-bot の <code>event_forum_poster</code> が毎朝 07:30 に自動化（<code>EVENT_FORUM_CHANNEL_ID</code> を入れるまで無効・毎月の行事は投稿1つ・URL は Notion に書き戻す）。本人作業＝場所DBを書き込みインテグレーションに接続（接続されるまで開催場所の relation は 404 で付かない）。</li>
@@ -2795,7 +2796,7 @@ python scripts/verify_ui_styles.py ".drawer a"
 </div>
 
 <footer>
-  kotohira-news ／ 「ことひらいふ」開発ダッシュボード ／ 更新 2026-09-05（ビルド 2026-11-29 11:14） ／ ローカルHTML・公開対象外<br>
+  kotohira-news ／ 「ことひらいふ」開発ダッシュボード ／ 更新 2026-09-05（ビルド 2026-11-29 17:46） ／ ローカルHTML・公開対象外<br>
   各文書タブ＝本文（原本md全文）＋追補。編集は base 側、原本は各mdで。表示部の正本＝index.html ／ データは各生成スクリプト経由でのみ更新（生成物JSを手編集しない）
 </footer>
 

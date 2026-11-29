@@ -490,6 +490,13 @@
   .widget-note{font-size:12px;color:var(--sub);line-height:1.55;margin:8px 0 0}
   .widget-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
   .widget-link{font-size:12px;font-weight:700;color:var(--accent-d);text-decoration:none}
+  /* ことひらいふの SNS：丸いアイコンの下に名前を添える（2026-11-29）。アイコンだけだと何のリンクか伝わらない人がいるため */
+  .sns-icons{display:flex;gap:16px;margin-top:10px}
+  .sns-icon{display:inline-flex;flex-direction:column;align-items:center;gap:5px;min-width:56px;font-size:12px;font-weight:700;color:#4d4740;text-decoration:none}
+  .sns-mark{width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff}
+  .sns-mark svg{width:22px;height:22px;fill:currentColor}
+  .sns-icon.x .sns-mark{background:var(--x)} .sns-icon.threads .sns-mark{background:var(--threads)} .sns-icon.instagram .sns-mark{background:var(--ig)}
+  .sns-icon:hover .sns-mark{opacity:.85} .sns-icon:hover{text-decoration:underline} .sns-icon:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
   .widget-link:hover{text-decoration:underline}
   .widget-loading{font-size:12.5px;color:var(--sub);padding:8px 0}
   /* 💧 早明浦ダム貯水状況：貯水率を大きく、貯水量・流入量・放流量は控えめな一覧行にする */
@@ -4135,8 +4142,21 @@ function snsFollowCardHTML(){
     <span class="widget-kicker">SNS</span>
     <div class="widget-title" id="snsWidgetTitle">ことひらいふの SNS</div>
     <p class="widget-copy">琴平の“いま”を、X・Threads・Instagram でも流しています。</p>
-    <div class="widget-links">${sns.map(s => `<a class="widget-link" href="${esc(s.url)}" rel="noopener">${esc(s.label)} ↗</a>`).join("")}</div>
+    <div class="sns-icons">${sns.map(snsIconLinkHTML).join("")}</div>
   </section>`;
+}
+/* SNS のアイコン（SVG をページに直接書く。画像ファイルは読み込まない）。
+   アイコンを持っていない SNS が snsAccounts に足された時は、これまでどおり文字のリンクで出す。 */
+const SNS_ICON_SVG = {
+  x: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>`,
+  threads: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>`,
+  instagram: `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3"/></svg>`
+};
+function snsIconLinkHTML(s){
+  const key = s.label.toLowerCase();
+  const svg = SNS_ICON_SVG[key];
+  if(!svg) return `<a class="widget-link" href="${esc(s.url)}" rel="noopener">${esc(s.label)} ↗</a>`;
+  return `<a class="sns-icon ${key}" href="${esc(s.url)}" rel="noopener" aria-label="ことひらいふの ${esc(s.label)} を開く"><span class="sns-mark">${svg}</span><span>${esc(s.label)}</span></a>`;
 }
 
 /* 大型イベント告知枠：enabled かつ タイトルあり かつ 掲載期間内だけ表示する。
