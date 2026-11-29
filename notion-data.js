@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-11-29 06:51",
+  "fetched": "2026-11-29 12:11",
   "news": [
     {
       "id": "4250b4e5-ff5b-8135-9d70-dc62cf335803",
@@ -1341,6 +1341,44 @@ window.NOTION_DATA = {
       "organizer": "津山クロッキー会",
       "calendar": [
         "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4260b4e5-ff5b-81c5-85ce-e4163ee366c7",
+      "title": "月次祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-02-26T09:00",
+      "end": "2027-02-26T09:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "金刀比羅宮（御本宮）",
+      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
+      "image": "",
+      "comment": "毎月1・6・10・26日に斎行 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4260b4e5-ff5b-81ab-af21-cf9ad797023c",
+      "title": "天長祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-02-23T10:00",
+      "end": "2027-02-23T10:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "金刀比羅宮（御本宮）",
+      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
+      "image": "",
+      "comment": "天皇陛下の御誕生日を御祝し、国民の平安を祈る祭典です。 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
       ],
       "featured": false
     },
