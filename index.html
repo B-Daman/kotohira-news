@@ -1285,12 +1285,7 @@ function init(){
   document.getElementById("pageShell").addEventListener("input", onMainInput);
   document.getElementById("pageShell").addEventListener("keydown", onMainKeydown);
   document.getElementById("modalBody").addEventListener("click", onMainClick);
-  document.getElementById("modalBody").addEventListener("keydown", onMainKeydown);
-  // 詳細の中からサイト内の別の画面へ進むリンク（例：近くの駐車場を見る）は、詳細を閉じてから進む
-  document.getElementById("modalBody").addEventListener("click", function(e){
-    if(e.target.closest('a[href^="#"]')) closeDetailModal();
-  });
-  document.getElementById("modalOverlay").addEventListener("click", function(e){
+  document.getElementById("modalBody").addEventListener("keydown", onMainKeydown);  document.getElementById("modalOverlay").addEventListener("click", function(e){
     if(e.target === this){ closeDetailModal(); }
   });
   document.getElementById("modalCloseBtn").addEventListener("click", closeDetailModal);
@@ -1961,20 +1956,13 @@ function modalContentHTML(it, kind){
   const badgesHtml = sourceBadge ? `<div class="modal-badge-row">${statusBadge}${sourceBadge}</div>` : statusBadge;
   const href = safeUrl(it.url);
   const imgSrc = safeUrl(it.image);
-  /* 🅿 近くの駐車場（2026-11-29 本人裁定）：琴平は会場ごとの駐車場がほぼ無いので、イベントごとには持たず
-     駐車場の画面へ送るだけにする。出すのは琴平町内の、まだ終わっていない、人が出かけていくイベント
-     （誌面の町民向け行事＝こんぴらカレンダーだけの件には出さない）。 */
-  const showParking = isEvent && (!it.city || it.city === "琴平町") && statusText !== "終了"
-    && calsOf(it).some(k => k !== "こんぴらカレンダー");
   return `
     ${imgSrc ? `<img class="modal-img" src="${esc(imgSrc)}" alt="" referrerpolicy="no-referrer" onerror="this.style.display='none'">` : ""}
     <h3 class="modal-title" id="modalTitle">${esc(it.title)}</h3>
     ${badgesHtml}
     ${rows.join("")}
     ${it.comment ? `<div class="modal-comment">${esc(it.comment)}</div>` : ""}
-    ${href ? `<a class="modal-link" href="${esc(href)}" target="_blank" rel="noopener">ホームページを開く ↗</a>` : ""}
-    ${showParking ? `<a class="modal-link secondary" href="#parking">🅿 近くの駐車場を見る</a>` : ""}
-    ${modalLineHTML()}`;
+    ${href ? `<a class="modal-link" href="${esc(href)}" target="_blank" rel="noopener">ホームページを開く ↗</a>` : ""}    ${modalLineHTML()}`;
 }
 function openDetailModal(item, kind){
   const overlay = document.getElementById("modalOverlay");
