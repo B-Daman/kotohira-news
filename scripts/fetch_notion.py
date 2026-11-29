@@ -965,6 +965,8 @@ def fetch_places(token: str) -> list[dict[str, Any]]:
             item["aliases"] = row["aliases"]
         if at:
             item["at"] = at
+        if row["state"] not in ("", "営業中"):  # 不明・休止・開店前。地図に点を出すかどうかを画面側で決める
+            item["state"] = row["state"]
         items.append(item)
     items.sort(key=lambda x: x["name"])
     return items
