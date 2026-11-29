@@ -1248,6 +1248,7 @@ const JP_HOLIDAYS = new Set(Object.keys(JP_HOLIDAY_NAMES));
 
 /* ===== 画面状態 ===== */
 let orgSearchTerm = "";
+let eventSearchTerm = "";   // イベントタブの検索の箱に入っていることば（タブを離れても保つ）
 let campaignCalMonth = null;      // {y, mo} キャンペーンカレンダーの表示中の月
 let eventCalMonth = null;         // {y, mo} イベントカレンダーの表示中の月
 /* "month" | "week" イベントカレンダーの表示モード。初期値はページ読み込み時点の画面幅で決める
@@ -1425,7 +1426,7 @@ function searchResultsHTML(q){
   };
   const news = ND.news.filter(newsIsVisible).filter(n => match([n.title, n.summary, n.org, n.media]))
     .sort((a,b)=>(b.date||"").localeCompare(a.date||"")).map(newsRow);
-  const events = collapseRepeats(byDate(ND.events.filter(it => match([it.title, it.place, it.city, it.address, it.organizer, it.comment])))).map(eventRow("event"));
+  const events = collapseRepeats(byDate(ND.events.filter(it => match(eventSearchFields(it))))).map(eventRow("event"));
   const camps = collapseRepeats(byDate(ND.campaigns.filter(it => match([it.title, it.place, it.city, it.organizer, it.comment])))).map(eventRow("campaign"));
   const exps = ND.experiences.filter(x => x.show !== false).filter(it => match([it.title, it.summary, it.org, it.place, it.category]))
     .map(it => searchRow(`data-open-detail="${esc(registerItem(it, "experience"))}"`, it.category ? `<span>${esc(it.category)}</span>` : "", it.title, it.summary || ""));
@@ -1772,6 +1773,12 @@ function onMainInput(e){
     history.replaceState(null, "", "#search=" + encodeURIComponent(q.trim()));
     const topSearch = document.getElementById("siteSearchInput");
     if(topSearch) topSearch.value = q;
+    return;
+  }
+  if(e.target && e.target.id === "eventSearchInput"){
+    eventSearchTerm = e.target.value;
+    const body = document.getElementById("eventBody");
+    if(body){ body.innerHTML = eventsMainHTML(); scrollEventWeekToToday(); }
     return;
   }
   if(e.target && e.target.id === "orgSearchInput"){
@@ -2589,12 +2596,41 @@ function eventsTabHTML(){
 /* チップ切替のたびに再生成する本体部分（タイトルカードは含まない）。DRY: 初回描画も
    toggleEventCalLayerによる再描画もこの1関数を通る。ラップ用divを持たない（.page-title-card + *
    でモバイル広告の差し込み位置を決めているinsertMobileInlineAdsのアンカー選択を崩さないため。
-   チップは常に先頭に出る）。 */
+   チップは常に先頭に出る）。チップ・購読案内・検索の箱の下は #eventBody にまとめ、検索の入力では
+   そこだけを書き換える。 */
 function eventsTabBodyHTML(){
+  return eventCalLayerChipsHTML() + eventIcsSubscribeHTML()
+    + `<div class="search-box"><input type="search" id="eventSearchInput" aria-label="イベントをことばで探す" placeholder="🔍 イベントをさがす（例：朝市、金陵の郷）" value="${esc(eventSearchTerm)}"></div>`
+    + `<div id="eventBody" aria-live="polite">${eventsMainHTML()}</div>`;
+}
+/* サイト内検索とイベントタブの検索で共通の「イベントのどこを探すか」。 */
+function eventSearchFields(it){ return [it.title, it.place, it.city, it.address, it.organizer, it.comment]; }
+/* イベントタブの検索の箱（2026-11-29）。ことばが入っている間はカレンダーの代わりに、合うイベントを
+   「これから（近い順）→終わったもの（新しい順）」で並べる。探す範囲はチップで表示中のカレンダーで、
+   表示していないカレンダーに合うものがあれば件数だけ知らせる。探し方はサイト内検索と同じ（searchMatcher）。
+   入力のたびに #eventBody だけを書き換える（入力欄は作り直さない＝文字入力が途切れない）。 */
+function eventSearchResultsHTML(match){
+  const hit = it => match(eventSearchFields(it));
+  const found = visibleEvents().filter(hit);
+  const hidden = ND.events.filter(it => !isEventVisible(it)).filter(hit).length;
+  const up = found.filter(it => eventDateStatus(it) !== "終了").sort((a,b)=>(a.start||"").localeCompare(b.start||""));
+  const past = found.filter(it => eventDateStatus(it) === "終了").sort((a,b)=>(b.start||"").localeCompare(a.start||""));
+  // これからの分は毎週の同じ催しを1枚にまとめる（「今後の予定」と同じ）。終わった分は「このあと」の添え書きが合わないので1回ずつ出す
+  const cards = list => `<div class="card-grid">${list.map(g=>itemCard(g.it,"event",{more:g.more})).join("")}</div>`;
+  let html = `<p class="search-summary">「${esc(eventSearchTerm.trim())}」に合うイベント：${found.length}件</p>`;
+  if(hidden) html += `<p class="search-hint">表示していないカレンダーに、ほか${hidden}件あります。上のチップで表示すると出てきます。</p>`;
+  if(!found.length) html += `<p class="search-hint">ことばを短くするか、別の言い方で試してください。掲載しているのは、これからのイベントと、終了から約2か月分までです。</p>`;
+  if(up.length) html += `<h2 class="group-h">これからのイベント</h2>${cards(collapseRepeats(up))}`;
+  if(past.length) html += `<h2 class="group-h">終わったイベント</h2>${cards(past.map(it=>({it:it, more:[]})))}`;
+  return html;
+}
+function eventsMainHTML(){
+  const match = searchMatcher(eventSearchTerm);
+  if(match) return eventSearchResultsHTML(match);
   const items = visibleEvents();
-  let html = eventCalLayerChipsHTML() + eventIcsSubscribeHTML();
+  let html = "";
   if(!items.length){
-    return html + emptyMsg("表示中のカレンダーがありません。チップで表示したいカレンダーを選んでください。");
+    return emptyMsg("表示中のカレンダーがありません。チップで表示したいカレンダーを選んでください。");
   }
 
   // statusは自動更新できないため、開催日から毎回計算して仕分ける。過去のイベントはカレンダーから辿る（下部には並べない）
