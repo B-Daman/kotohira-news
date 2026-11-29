@@ -1498,7 +1498,7 @@ function parseHash(){
     try{ q = decodeURIComponent(h.slice(7)); }catch(e){ q = ""; }
     return {view:"search", q};
   }
-  if(["home","orgs","news","events","campaigns","experiences","udon","sweets","parking","map","towncal","shopcal","links","operator","contact","privacy"].indexOf(h) >= 0) return {view:h};
+  if(["home","orgs","news","events","campaigns","experiences","udon","sweets","parking","towncal","shopcal","links","operator","contact","privacy"].indexOf(h) >= 0) return {view:h};
   return {view:"home"};
 }
 
@@ -4061,7 +4061,6 @@ function privacyTabHTML(){
     <p>表示や外部ページへの案内のため、次のサービスを利用する場合があります。</p>
     <ul>
       <li>Google Fonts、Google マップ、Google フォーム（お問い合わせ）</li>
-      <li>地図の表示（OpenStreetMap、国土地理院の地理院タイル、地図の部品の配信元 cdnjs）。「地図」のページを開いた時に、これらの配信元へ接続します。</li>
       <li>気象庁の天気・防災情報</li>
       <li>Instagram、XなどのSNS埋め込み・外部リンク</li>
       <li>LINEオープンチャット、広告リンク（掲載を有効にした場合）</li>
