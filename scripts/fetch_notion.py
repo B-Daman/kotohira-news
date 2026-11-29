@@ -1237,7 +1237,10 @@ def main() -> None:
         # （団体オブジェクト自体にはthumbnailフィールドが無い）をスキップする。
         ("orgs", None, lambda: fetch_orgs(token)),
         # 場所の台帳（地図タブの位置）。画像は持たない。
-        ("places", None, lambda: fetch_places(token)),
+        # 2026-11-30: 公開を止めている。台帳の緯度・経度は Googleマップのピンから取ったもので、
+        # それを別の地図に載せて公開してよいか（Google の利用規約）を確かめられていないため。
+        # 位置の出どころを確かめ直すまで、PUBLISH_PLACES=1 を付けた時だけ出す（既定は空）。
+        ("places", None, lambda: fetch_places(token) if os.environ.get("PUBLISH_PLACES") == "1" else []),
     ]
     # 体験・滞在DBは EXPERIENCE_NOTION_DB_ID が設定されている場合のみ取得する。
     if EXPERIENCE_DB_ID:
