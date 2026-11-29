@@ -489,6 +489,29 @@
   .widget-copy{font-size:12.5px;color:#4d4740;line-height:1.65;margin:0 0 10px}
   .widget-note{font-size:12px;color:var(--sub);line-height:1.55;margin:8px 0 0}
   .widget-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+  /* 🗺 地図タブ（2026-11-30）。スマホでは地図の高さを画面の6割ほどにし、地図の外を触ればページを送れる */
+  .map-chips{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+  .map-chip{font:inherit;font-size:14px;font-weight:700;padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:#736a60;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+  .map-chip.on{border-color:var(--accent-d);color:var(--accent-d);background:#fff7f3}
+  .map-chip-n{font-size:12px;background:#efeae2;border-radius:999px;padding:1px 8px;color:#4d4740}
+  .place-map{height:min(62vh,560px);min-height:320px;border-radius:14px;border:1px solid var(--line);background:#e9eef0;position:relative;z-index:0;margin-bottom:12px}
+  .map-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#4d4740;font-size:14px}
+  .map-pin{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;color:#fff;border:2.5px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+  .map-pin.venue{background:#c2452d;width:66px;border-radius:17px;font-size:13px;white-space:nowrap}
+  .leaflet-control-layers{font-family:inherit;font-size:13px;font-weight:700}
+  .map-pin.pk{background:#2466a8;border-radius:9px}
+  .map-pop{font-family:inherit;min-width:200px}
+  .map-pop-name{font-size:14px;font-weight:800;color:#2f2a26;margin-bottom:2px}
+  .map-pop-sub{font-size:12px;color:#736a60;margin:2px 0 6px}
+  .map-pop-link{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:700;color:var(--accent-d)}
+  .map-ev{display:flex;flex-wrap:wrap;gap:2px 8px;width:100%;text-align:left;font:inherit;background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 10px;margin-top:6px;cursor:pointer;color:#2f2a26}
+  .map-ev:hover{border-color:var(--accent-d)}
+  .map-ev-date{font-size:12px;font-weight:700;color:var(--accent-d);white-space:nowrap}
+  .map-ev-title{font-size:13px;font-weight:700;flex:1 1 60%}
+  .map-more{font-size:11.5px;color:#736a60}
+  .map-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+  .map-list li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+  .map-list-name{font-size:14.5px;font-weight:800;color:#2f2a26}
   .widget-link{font-size:12px;font-weight:700;color:var(--accent-d);text-decoration:none}
   /* ことひらいふの SNS：丸いアイコンの下に名前を添える（2026-11-29）。アイコンだけだと何のリンクか伝わらない人がいるため */
   .sns-icons{display:flex;gap:16px;margin-top:10px}
@@ -1135,6 +1158,7 @@ const ND = {
   campaigns: Array.isArray(ND_RAW.campaigns) ? [...ND_RAW.campaigns].sort(byStartAsc) : [],
   /* 🏪 お店の営業カレンダー（notion-data.js 由来。fetch_notion.py が表示対象✓かつ画像ありのみ抽出） */
   shops: Array.isArray(ND_RAW.shops) ? ND_RAW.shops : [],
+  places: Array.isArray(ND_RAW.places) ? ND_RAW.places : [],
   /* Notion側（notion-data.js）に experiences があればそれを正とし、
      未生成（空）なら手編集の experiences-data.js（window.EXPERIENCES_DATA）を使う */
   experiences: (Array.isArray(ND_RAW.experiences) && ND_RAW.experiences.length)
@@ -1204,6 +1228,7 @@ const PAGE_META = {
   udon:{title:"うどん店"},
   sweets:{title:"かき氷・アイス"},
   parking:{title:"駐車場"},
+  map:{title:"地図"},
   towncal:{title:"こんぴらカレンダー"},
   shopcal:{title:"お店の営業カレンダー"},
   orgs:{title:"団体"},
@@ -1473,7 +1498,7 @@ function parseHash(){
     try{ q = decodeURIComponent(h.slice(7)); }catch(e){ q = ""; }
     return {view:"search", q};
   }
-  if(["home","orgs","news","events","campaigns","experiences","udon","sweets","parking","towncal","shopcal","links","operator","contact","privacy"].indexOf(h) >= 0) return {view:h};
+  if(["home","orgs","news","events","campaigns","experiences","udon","sweets","parking","map","towncal","shopcal","links","operator","contact","privacy"].indexOf(h) >= 0) return {view:h};
   return {view:"home"};
 }
 
@@ -1503,6 +1528,9 @@ function render(opt){
     m.innerHTML = udonTabHTML();
   } else if(r.view === "sweets"){
     m.innerHTML = coolSweetsTabHTML();
+  } else if(r.view === "map"){
+    m.innerHTML = mapTabHTML();
+    initMapTab();
   } else if(r.view === "parking"){
     m.innerHTML = parkingTabHTML();
   } else if(r.view === "towncal"){
@@ -3545,6 +3573,165 @@ function parkingTabHTML(){
   });
   return html;
 }
+/* ===== 🗺 地図タブ（場所から探す。2026-11-30 追加） =====
+   本人裁定（11-29）: 別タブ／会場と駐車場の出し入れ／点にする会場は「これからのイベントがある会場」だけ／
+   会場の点を押すとその会場のこれからのイベント／駐車場タブは残し、地図からも行ける。
+   位置は notion-data.js の places（Notion の場所の台帳から fetch_notion.py が作る）。同じ建物・境内の場所は親の点にまとまっている。
+   地図の部品（Leaflet と地図の画像）は、このタブを開いた時にだけ読み込む（ほかのページを重くしない）。 */
+const PLACES = ND.places;
+const mapShow = {venue:true, parking:true};
+const MAP_POPUP_MAX = 6; // 点の吹き出しに並べるイベントの上限（御本宮のように多い会場で縦に伸びすぎない）
+let mapBase = "street"; // street=地図 / photo=航空写真（タブを開き直しても選んだ方を保つ）
+let leafletState = "";
+let placeMap = null;
+let placeMapLayers = null;
+let placeIndexCache = null;
+function placeKey(s){ return ("" + (s || "")).normalize("NFKC").replace(/[\s・（）()「」『』]/g, "").toLowerCase(); }
+function placeIndex(){
+  if(placeIndexCache) return placeIndexCache;
+  placeIndexCache = new Map();
+  PLACES.forEach(p => [p.name].concat(p.aliases || []).forEach(n => {
+    const k = placeKey(n);
+    if(k && !placeIndexCache.has(k)) placeIndexCache.set(k, p);
+  }));
+  return placeIndexCache;
+}
+/* これからのイベントを、会場の点ごとにまとめる。noPlace=会場が未定、noPos=会場の位置が台帳に無い */
+function mapVenueGroups(){
+  const idx = placeIndex();
+  const groups = new Map();
+  let noPlace = 0, noPos = 0;
+  visibleEvents().filter(it => eventDateStatus(it) !== "終了").forEach(it => {
+    if(!("" + (it.place || "")).trim()){ noPlace++; return; }
+    const p = idx.get(placeKey(it.place));
+    if(!p){ noPos++; return; }
+    const k = p.lat + "," + p.lng;
+    if(!groups.has(k)) groups.set(k, {lat:p.lat, lng:p.lng, names:[], events:[]});
+    const g = groups.get(k);
+    if(g.names.indexOf(it.place) < 0) g.names.push(it.place);
+    g.events.push(it);
+  });
+  const list = Array.from(groups.values());
+  list.forEach(g => {
+    g.events.sort((a,b) => (a.start || "").localeCompare(b.start || ""));
+    g.rows = collapseRepeats(g.events);
+  });
+  list.sort((a,b) => a.names[0].localeCompare(b.names[0], "ja"));
+  return {list:list, noPlace:noPlace, noPos:noPos};
+}
+function mapParkingPoints(){
+  const idx = placeIndex();
+  const out = [];
+  (PARKING.items || []).filter(x => x.show !== false).forEach(it => {
+    const p = idx.get(placeKey(it.name));
+    if(p && !p.state) out.push({lat:p.lat, lng:p.lng, it:it}); // state あり＝営業中と確かめられていない駐車場は点にしない（一覧には載る）
+  });
+  return out;
+}
+function mapEventRowHTML(row){
+  const it = row.it;
+  const more = row.more && row.more.length ? `<span class="map-more">ほか${row.more.length}回</span>` : "";
+  return `<button type="button" class="map-ev" data-open-detail="${esc(registerItem(it, "event"))}"><span class="map-ev-date">${esc(fmtEventDate(it.start, it.end))}</span><span class="map-ev-title">${esc(it.title)}</span>${more}</button>`;
+}
+function mapVenuePopupHTML(g){
+  const rows = g.rows.slice(0, MAP_POPUP_MAX).map(mapEventRowHTML).join("");
+  const rest = g.rows.length - MAP_POPUP_MAX;
+  return `<div class="map-pop"><div class="map-pop-name">📍 ${esc(g.names.join("／"))}</div>
+    <div class="map-pop-sub">これからのイベント ${g.rows.length}件</div>${rows}
+    ${rest > 0 ? `<div class="map-pop-sub">ほか${rest}件は、下の一覧かイベントの画面で見られます。</div>` : ""}</div>`;
+}
+function mapParkingPopupHTML(p){
+  const it = p.it;
+  const line = [it.group, it.price, it.capacity].filter(Boolean).map(esc).join("・");
+  return `<div class="map-pop"><div class="map-pop-name">🅿 ${esc(it.name)}</div>
+    ${line ? `<div class="map-pop-sub">${line}</div>` : ""}
+    <button type="button" class="map-ev" data-open-detail="${esc(registerItem(it, "parking"))}"><span class="map-ev-title">くわしく見る</span></button>
+    <a class="map-pop-link" href="#parking">駐車場の一覧へ →</a></div>`;
+}
+function mapChipHTML(key, label, n){
+  return `<button type="button" class="map-chip${mapShow[key] ? " on" : ""}" data-map-layer="${key}" aria-pressed="${mapShow[key] ? "true" : "false"}">${label}<span class="map-chip-n">${n}</span></button>`;
+}
+function mapTabHTML(){
+  const v = mapVenueGroups();
+  const pk = mapParkingPoints();
+  const notes = [];
+  if(v.noPlace || v.noPos) notes.push(`会場が決まっていない、または位置が分からないイベント（${v.noPlace + v.noPos}件）は地図に出ません。すべてのイベントは<a href="#events">イベントの画面</a>で見られます。`);
+  const pkAll = (PARKING.items || []).filter(x => x.show !== false).length;
+  if(pkAll > pk.length) notes.push(`駐車場は、位置が分かっている${pk.length}か所を出しています。全${pkAll}か所は<a href="#parking">駐車場の一覧</a>で見られます。`);
+  const venueList = v.list.map(g => `<li><div class="map-list-name">📍 ${esc(g.names.join("／"))}</div>${g.rows.map(mapEventRowHTML).join("")}</li>`).join("");
+  return `<div class="map-chips" role="group" aria-label="地図に出すもの">${mapChipHTML("venue", "📍 イベントの会場", v.list.length)}${mapChipHTML("parking", "🅿 駐車場", pk.length)}</div>
+    <div id="placeMap" class="place-map" role="application" aria-label="琴平町の地図。イベントの会場と駐車場の位置"><div class="map-loading">地図を読み込んでいます…</div></div>
+    ${notes.map(n => `<p class="search-hint">${n}</p>`).join("")}
+    <h2 class="group-h">会場ごとの、これからのイベント</h2>
+    ${venueList ? `<ul class="map-list">${venueList}</ul>` : emptyMsg("これからのイベントで、会場の位置が分かるものはありません。")}`;
+}
+function ensureLeaflet(cb){
+  if(leafletState === "ready"){ cb(); return; }
+  if(leafletState === "loading"){ setTimeout(() => ensureLeaflet(cb), 200); return; }
+  leafletState = "loading";
+  const css = document.createElement("link");
+  css.rel = "stylesheet";
+  css.href = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css";
+  // integrity は cdnjs の公式 API（api.cdnjs.com/libraries/leaflet/1.9.4?fields=sri）の値（2026-11-30 確認）。配信物が書き換わったら読み込まない
+  css.integrity = "sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==";
+  css.crossOrigin = "anonymous";
+  document.head.appendChild(css);
+  const s = document.createElement("script");
+  s.src = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js";
+  s.integrity = "sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==";
+  s.crossOrigin = "anonymous";
+  s.onload = function(){ leafletState = "ready"; cb(); };
+  s.onerror = function(){
+    leafletState = "";
+    const el = document.getElementById("placeMap");
+    if(el) el.innerHTML = `<div class="map-loading">地図を読み込めませんでした。下の一覧は使えます。</div>`;
+  };
+  document.head.appendChild(s);
+}
+/* 会場の点は「📍 3件」のように、これからのイベントの件数を単位つきで出す（数字だけだと何の数か伝わらなかった。本人指摘 11-30） */
+function mapPinIcon(cls, text){
+  const w = cls === "venue" ? 66 : 34;
+  return L.divIcon({className:"", html:`<span class="map-pin ${cls}">${esc(text)}</span>`, iconSize:[w,34], iconAnchor:[w/2,17], popupAnchor:[0,-16]});
+}
+function initMapTab(){
+  ensureLeaflet(() => {
+    const el = document.getElementById("placeMap");
+    if(!el || document.body.dataset.view !== "map") return;
+    if(placeMap){ placeMap.remove(); placeMap = null; }
+    el.innerHTML = "";
+    placeMap = L.map(el, {scrollWheelZoom:false, zoomControl:true}).setView([34.1893, 133.8225], 15);
+    // 地図は2種類を右上で切り替える（本人希望 11-30「航空写真か、Googleマップのように分かりやすい地図」）
+    const street = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom:19, minZoom:12,
+      attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'});
+    const photo = L.tileLayer("https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg", {maxZoom:18, minZoom:12,
+      attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a>'});
+    (mapBase === "photo" ? photo : street).addTo(placeMap);
+    L.control.layers({"地図":street, "航空写真":photo}, null, {collapsed:false, position:"topright"}).addTo(placeMap);
+    placeMap.on("baselayerchange", e => { mapBase = e.layer === photo ? "photo" : "street"; });
+    placeMap.on("click", () => placeMap.scrollWheelZoom.enable()); // 地図を一度押すまでは、ホイールでページを送れる
+    const v = mapVenueGroups(), pk = mapParkingPoints();
+    placeMapLayers = {venue:L.layerGroup(), parking:L.layerGroup()};
+    pk.forEach(p => L.marker([p.lat, p.lng], {icon:mapPinIcon("pk", "P"), title:p.it.name, alt:"駐車場 " + p.it.name})
+      .bindPopup(mapParkingPopupHTML(p), {maxWidth:280}).addTo(placeMapLayers.parking));
+    v.list.forEach(g => L.marker([g.lat, g.lng], {icon:mapPinIcon("venue", "📍" + g.rows.length + "件"), title:g.names.join("／"), alt:"会場 " + g.names.join("／"), zIndexOffset:500})
+      .bindPopup(mapVenuePopupHTML(g), {maxWidth:300}).addTo(placeMapLayers.venue));
+    Object.keys(placeMapLayers).forEach(k => { if(mapShow[k]) placeMapLayers[k].addTo(placeMap); });
+    const pts = v.list.map(g => [g.lat, g.lng]).concat(pk.map(p => [p.lat, p.lng]));
+    if(pts.length) placeMap.fitBounds(pts, {padding:[28,28], maxZoom:16});
+  });
+}
+document.addEventListener("click", function(e){
+  const chip = e.target.closest ? e.target.closest("[data-map-layer]") : null;
+  if(!chip) return;
+  const k = chip.dataset.mapLayer;
+  mapShow[k] = !mapShow[k];
+  chip.classList.toggle("on", mapShow[k]);
+  chip.setAttribute("aria-pressed", mapShow[k] ? "true" : "false");
+  if(placeMap && placeMapLayers && placeMapLayers[k]){
+    if(mapShow[k]) placeMapLayers[k].addTo(placeMap); else placeMap.removeLayer(placeMapLayers[k]);
+  }
+});
+
 function parkingCard(it){
   const imgSrc = safeUrl(it.image);
   const img = imgSrc
@@ -3874,6 +4061,7 @@ function privacyTabHTML(){
     <p>表示や外部ページへの案内のため、次のサービスを利用する場合があります。</p>
     <ul>
       <li>Google Fonts、Google マップ、Google フォーム（お問い合わせ）</li>
+      <li>地図の表示（OpenStreetMap、国土地理院の地理院タイル、地図の部品の配信元 cdnjs）。「地図」のページを開いた時に、これらの配信元へ接続します。</li>
       <li>気象庁の天気・防災情報</li>
       <li>Instagram、XなどのSNS埋め込み・外部リンク</li>
       <li>LINEオープンチャット、広告リンク（掲載を有効にした場合）</li>

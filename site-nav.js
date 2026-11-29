@@ -22,6 +22,7 @@
         items:[
           {key:"news", label:"ニュース"},
           {key:"events", label:"イベント"},
+          {key:"map", label:"地図"},
           {key:"campaigns", label:"キャンペーン"}
         ]},
       /* 2026-09-05: 町民向けサイトという性格から、くらしを訪れる・関わるより先に置く（あっきーさん判断） */
