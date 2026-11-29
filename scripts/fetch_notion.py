@@ -101,6 +101,10 @@ SHOP_DB_ID = os.environ.get("SHOP_NOTION_DB_ID", "3d10b4e5ff5b805caaa3e8ac1feaa0
 # IDは /search API（filter object=data_source）で「琴平町関連団体」「関連団体の投稿」を
 # 名前で特定した結果を定数化したもの（取得手順は本ファイルのgit履歴・作業ログを参照）。
 ORG_DB_ID = os.environ.get("ORG_NOTION_DB_ID", "3d10b4e5ff5b80c6a922ebfa8ab11ae6")
+# 場所の台帳（Notion 上の名前は「香川県イベント会場DB」。イベントDB「開催場所」の結び先）。
+# 2026-11-30 に種別・緯度・経度・親の場所・状態などの列を足し、町内の場所を登録した。地図タブが位置を使う。
+PLACE_DB_ID = os.environ.get("PLACE_NOTION_DB_ID", "1a50b4e5ff5b8061bc71dd95c5459924")
+PLACE_MAX = 3000
 ORG_POST_DB_ID = os.environ.get(
     "ORG_POST_NOTION_DB_ID", "3d10b4e5ff5b8024a440c3162bb6bd00"
 )
@@ -923,6 +927,49 @@ MEDIA_DOMAIN_MAP = [
 ]
 
 
+def fetch_places(token: str) -> list[dict[str, Any]]:
+    """場所の台帳から、地図に置ける場所（位置があり、閉店していないもの）を返す。
+
+    同じ建物・境内にある場所（親の場所あり・自分の位置なし）は親の位置を使い、at に親の名前を入れる。
+    出すのは名前・別名・種別・位置だけ（住所や電話などは出さない。地図の点に要るものに絞る）。
+    """
+    dsid = get_data_source_id(PLACE_DB_ID, token)
+    pages = query_data_source(dsid, token, [], PLACE_MAX)
+    rows: dict[str, dict[str, Any]] = {}
+    for page in pages:
+        props = page.get("properties", {})
+
+        def num(key: str) -> float | None:
+            v = (_prop(props, key) or {}).get("number")
+            return float(v) if isinstance(v, (int, float)) else None
+
+        rows[page["id"]] = {
+            "name": get_title(props, "会場名").strip(),
+            "aliases": [a.strip() for a in get_rich_text(props, "別名").split("｜") if a.strip()],
+            "kinds": get_multi_select(props, "種別"),
+            "state": get_select(props, "状態"),
+            "lat": num("緯度"),
+            "lng": num("経度"),
+            "parent": (get_relation_ids(props, "親の場所") or [""])[0],
+        }
+    items: list[dict[str, Any]] = []
+    for row in rows.values():
+        lat, lng, at = row["lat"], row["lng"], ""
+        parent = rows.get(row["parent"])
+        if (lat is None or lng is None) and parent and parent["lat"] is not None and parent["lng"] is not None:
+            lat, lng, at = parent["lat"], parent["lng"], parent["name"]
+        if lat is None or lng is None or not row["name"] or row["state"] == "閉店・閉館":
+            continue
+        item: dict[str, Any] = {"name": row["name"], "kinds": row["kinds"], "lat": lat, "lng": lng}
+        if row["aliases"]:
+            item["aliases"] = row["aliases"]
+        if at:
+            item["at"] = at
+        items.append(item)
+    items.sort(key=lambda x: x["name"])
+    return items
+
+
 def detect_media(url: str) -> str:
     """投稿URLのホスト名から媒体キーを判定する。判定できなければ空文字。"""
     host = urllib.parse.urlparse(url).netloc.lower()
@@ -1187,6 +1234,8 @@ def main() -> None:
         # image_field=None にしてこのループ内の共通apply_image_overrides/save_images
         # （団体オブジェクト自体にはthumbnailフィールドが無い）をスキップする。
         ("orgs", None, lambda: fetch_orgs(token)),
+        # 場所の台帳（地図タブの位置）。画像は持たない。
+        ("places", None, lambda: fetch_places(token)),
     ]
     # 体験・滞在DBは EXPERIENCE_NOTION_DB_ID が設定されている場合のみ取得する。
     if EXPERIENCE_DB_ID:
@@ -1221,7 +1270,7 @@ def main() -> None:
             errors[key] = type(e).__name__
 
     # 失敗したDBは、既存 notion-data.js に該当キーがあれば温存する
-    result_keys = ["news", "events", "campaigns", "shops", "orgs"]
+    result_keys = ["news", "events", "campaigns", "shops", "orgs", "places"]
     if EXPERIENCE_DB_ID:
         result_keys.append("experiences")
     for key in result_keys:
@@ -1249,6 +1298,7 @@ def main() -> None:
         "campaigns": result.get("campaigns", []),
         "shops": result.get("shops", []),
         "orgs": result.get("orgs", []),
+        "places": result.get("places", []),
     }
     # 体験・滞在は、DB設定済みか既存データがある場合のみ書き出す（未設定時は
     # キー自体を省略し、既存の体験データがあれば温存する）。
