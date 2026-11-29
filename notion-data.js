@@ -1,7 +1,20 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-11-29 12:11",
+  "fetched": "2026-11-29 21:26",
   "news": [
+    {
+      "id": "4270b4e5-ff5b-81a2-aba7-fbd23f34b7ff",
+      "title": "第3回 新春わんこうどん大会｜3分間で何杯いける？（1/23土・Kotori琴平）",
+      "url": "https://peatix.com/event/5297578",
+      "summary": "琴平のKotoriで、3分間でうどんを何杯食べられるかを競うわんこうどん大会を開催。こどもの部と大人の部がある。",
+      "org": "Peatix",
+      "media": "Webメディア",
+      "date": "2026-11-29",
+      "thumbnail": "assets/thumbs/4270b4e5ff5b81a2aba7fbd23f34b7ff.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "4250b4e5-ff5b-8135-9d70-dc62cf335803",
       "title": "こんぴらの町に妖怪出現！門前町丸ごと劇場　12月12日と13日開催　香川・琴平町 | KSBニュース | KSB瀬戸内海放送",
@@ -1552,6 +1565,25 @@ window.NOTION_DATA = {
         "金刀比羅宮"
       ],
       "featured": false
+    },
+    {
+      "id": "4270b4e5-ff5b-8134-80dd-c2496cba6e3e",
+      "title": "第3回 新春わんこうどん大会｜3分間で何杯いける？（1/23土・Kotori琴平）",
+      "url": "https://peatix.com/event/5297578",
+      "start": "2027-01-23T17:00",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/4270b4e5ff5b813480ddc2496cba6e3e.webp",
+      "comment": "会場: Kotori琴平 琴平のKotoriで、3分間でうどんを何杯食べられるかを競うわんこうどん大会を開催。こどもの部と大人の部がある。",
+      "fee": "1000",
+      "organizer": "KOTOHIRA EMPOWERMENT PROJECT by Kotori Coworking & Hostel",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": true
     },
     {
       "id": "4220b4e5-ff5b-80c3-9386-c2e4be2fbe36",
