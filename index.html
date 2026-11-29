@@ -1286,6 +1286,10 @@ function init(){
   document.getElementById("pageShell").addEventListener("keydown", onMainKeydown);
   document.getElementById("modalBody").addEventListener("click", onMainClick);
   document.getElementById("modalBody").addEventListener("keydown", onMainKeydown);
+  // 詳細の中からサイト内の別の画面へ進むリンク（例：近くの駐車場を見る）は、詳細を閉じてから進む
+  document.getElementById("modalBody").addEventListener("click", function(e){
+    if(e.target.closest('a[href^="#"]')) closeDetailModal();
+  });
   document.getElementById("modalOverlay").addEventListener("click", function(e){
     if(e.target === this){ closeDetailModal(); }
   });
@@ -1957,6 +1961,11 @@ function modalContentHTML(it, kind){
   const badgesHtml = sourceBadge ? `<div class="modal-badge-row">${statusBadge}${sourceBadge}</div>` : statusBadge;
   const href = safeUrl(it.url);
   const imgSrc = safeUrl(it.image);
+  /* 🅿 近くの駐車場（2026-11-29 本人裁定）：琴平は会場ごとの駐車場がほぼ無いので、イベントごとには持たず
+     駐車場の画面へ送るだけにする。出すのは琴平町内の、まだ終わっていない、人が出かけていくイベント
+     （誌面の町民向け行事＝こんぴらカレンダーだけの件には出さない）。 */
+  const showParking = isEvent && (!it.city || it.city === "琴平町") && statusText !== "終了"
+    && calsOf(it).some(k => k !== "こんぴらカレンダー");
   return `
     ${imgSrc ? `<img class="modal-img" src="${esc(imgSrc)}" alt="" referrerpolicy="no-referrer" onerror="this.style.display='none'">` : ""}
     <h3 class="modal-title" id="modalTitle">${esc(it.title)}</h3>
@@ -1964,6 +1973,7 @@ function modalContentHTML(it, kind){
     ${rows.join("")}
     ${it.comment ? `<div class="modal-comment">${esc(it.comment)}</div>` : ""}
     ${href ? `<a class="modal-link" href="${esc(href)}" target="_blank" rel="noopener">ホームページを開く ↗</a>` : ""}
+    ${showParking ? `<a class="modal-link secondary" href="#parking">🅿 近くの駐車場を見る</a>` : ""}
     ${modalLineHTML()}`;
 }
 function openDetailModal(item, kind){
@@ -2596,11 +2606,12 @@ function eventsTabHTML(){
 /* チップ切替のたびに再生成する本体部分（タイトルカードは含まない）。DRY: 初回描画も
    toggleEventCalLayerによる再描画もこの1関数を通る。ラップ用divを持たない（.page-title-card + *
    でモバイル広告の差し込み位置を決めているinsertMobileInlineAdsのアンカー選択を崩さないため。
-   チップは常に先頭に出る）。チップ・購読案内・検索の箱の下は #eventBody にまとめ、検索の入力では
+   先頭は検索の箱、その下にチップ。イベントタブの広告はチップの直後に入る＝insertMobileInlineAds）。
+   検索の箱・チップ・購読案内の下は #eventBody にまとめ、検索の入力では
    そこだけを書き換える。 */
 function eventsTabBodyHTML(){
-  return eventCalLayerChipsHTML() + eventIcsSubscribeHTML()
-    + `<div class="search-box"><input type="search" id="eventSearchInput" aria-label="イベントをことばで探す" placeholder="🔍 イベントをさがす（例：朝市、金陵の郷）" value="${esc(eventSearchTerm)}"></div>`
+  return `<div class="search-box"><input type="search" id="eventSearchInput" aria-label="イベントをことばで探す" placeholder="🔍 イベントをさがす（例：朝市、金陵の郷）" value="${esc(eventSearchTerm)}"></div>`
+    + eventCalLayerChipsHTML() + eventIcsSubscribeHTML()
     + `<div id="eventBody" aria-live="polite">${eventsMainHTML()}</div>`;
 }
 /* サイト内検索とイベントタブの検索で共通の「イベントのどこを探すか」。 */
@@ -4180,7 +4191,8 @@ function insertMobileInlineAds(host, view){
   const html = `<aside class="mobile-ad-slot" aria-label="スポンサー広告">
     <div class="widget-stack">${ads.map(ad=>adCardHTML(ad, " ad-mobile-only")).join("")}</div>
   </aside>`;
-  let anchor = host.querySelector(view === "home" ? ".home-sec" : ".page-title-card + *") || host.firstElementChild;
+  // イベントタブは先頭が検索の箱なので、箱とチップの間を割らないようチップの直後に置く
+  let anchor = host.querySelector(view === "home" ? ".home-sec" : view === "events" ? ".cal-layer-chips" : ".page-title-card + *") || host.firstElementChild;
   /* 最初の内容が分類見出しなら、見出しと対応する一覧を分断せず一覧の後へ置く。 */
   if(anchor && /^H[1-6]$/.test(anchor.tagName) && anchor.nextElementSibling){
     anchor = anchor.nextElementSibling;
