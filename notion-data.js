@@ -1,7 +1,20 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-11-30 11:53",
+  "fetched": "2026-11-30 23:16",
   "news": [
+    {
+      "id": "4280b4e5-ff5b-8123-842e-eb73d25455f8",
+      "title": "琴平バスが「ふるさとシェアプロジェクト2026」のゴールドパートナーに参画 〜12/1からふるさとシェアWEEKがスタート〜",
+      "url": "https://prtimes.jp/main/html/rd/p/000000012.000169805.html",
+      "summary": "琴平バス株式会社が「ふるさとシェアプロジェクト2026」のゴールドパートナーに参画し、琴平町と連携して二地域居住とふるさと住民登録制度を推進する。12月1日からふるさとシェアWEEKがスタートし、国土交通省と総務省の事業を通じて地域の担い手づくりに取り組む。",
+      "org": "PR TIMES",
+      "media": "Webメディア",
+      "date": "2026-11-30",
+      "thumbnail": "assets/thumbs/4280b4e5ff5b8123842eeb73d25455f8.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "4280b4e5-ff5b-8135-a66c-f6faacb78799",
       "title": "琴平町苗田〜まんのう町買田付近の国道319号で2026年11月30日(月)〜2026年12月1日(火)まで片側規制が行われる。通信工事のため",
@@ -1986,7 +1999,7 @@ window.NOTION_DATA = {
       "end": "2026-12-19T16:00",
       "status": "実施前",
       "city": "琴平町",
-      "place": "",
+      "place": "町内各所",
       "address": "",
       "image": "assets/thumbs/4110b4e5ff5b8149952fca53bbca889a.webp",
       "comment": "会場: 琴平町文化会館2階（受付場所） 琴平町の風情ある街並みを舞台にしたコスプレ撮影イベント。レイヤーさんもカメラマンも大歓迎で、事前申込が必要。参加費は1人2,000円。",
@@ -1996,6 +2009,25 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": true
+    },
+    {
+      "id": "4280b4e5-ff5b-818d-ad50-e0a7cef66c88",
+      "title": "第19回「ユルッと楽しく着付けレッスン」",
+      "url": "https://www.instagram.com/p/DgTT4HMgkaZ/",
+      "start": "2026-12-17T18:30",
+      "end": "2026-12-17T20:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "つるや旅館",
+      "address": "766-0001 香川県仲多度郡琴平町620",
+      "image": "assets/thumbs/4280b4e5ff5b818dad50e0a7cef66c88.webp",
+      "comment": "会場: つるや旅館 琴平町のつるや旅館で開催される着付けレッスン。初心者から手ぶら参加可能で、自分で着物が着られるようになることを目指す。レッスン後は着物を着た時の所作も学べる。",
+      "fee": "500",
+      "organizer": "つるや旅館、こんぴら路地裏着物レンタル藤田屋",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
     },
     {
       "id": "3ea0b4e5-ff5b-80ad-be0f-d43d5ca1bf70",
@@ -2100,7 +2132,7 @@ window.NOTION_DATA = {
       "end": "",
       "status": "実施前",
       "city": "琴平町",
-      "place": "",
+      "place": "町内各所",
       "address": "",
       "image": "assets/thumbs/4260b4e5ff5b8136a39bc9a6b8f57b63.webp",
       "comment": "会場: 琴平町門前町（KOTOvegas駐車場スタート、こんぴら参道終点） 12月12日に琴平町の門前町で開催される演劇フェスティバル。妖怪姿で町を練り歩く参加者募集中。全国から約30団体の劇団が参加し、琴平の街で演劇と妖怪をテーマにした催しが行われる。",
@@ -2138,7 +2170,7 @@ window.NOTION_DATA = {
       "end": "",
       "status": "実施前",
       "city": "琴平町",
-      "place": "",
+      "place": "町内各所",
       "address": "",
       "image": "assets/thumbs/4260b4e5ff5b80228696c0d02d0b142e.webp",
       "comment": "会場: 琴平町・こんぴら十帖加盟店舗（複数店） こんぴら十帖に参加する複数店舗が、毎月十日の参詣者向けに限定メニューを提供する。10月のメニューは各店舗で異なり、数量限定・予約制の店舗もある。",
@@ -3507,7 +3539,7 @@ window.NOTION_DATA = {
       "end": "",
       "status": "終了",
       "city": "琴平町",
-      "place": "",
+      "place": "町内各所",
       "address": "",
       "image": "assets/thumbs/4110b4e5ff5b8020ae3ddee2193ae0be.webp",
       "comment": "会場: 琴平町・こんぴら十帖加盟店舗（複数店） こんぴら十帖に参加する複数店舗が、毎月十日の参詣者向けに限定メニューを提供する。10月のメニューは各店舗で異なり、数量限定・予約制の店舗もある。",
@@ -5145,7 +5177,7 @@ window.NOTION_DATA = {
       "end": "",
       "status": "終了",
       "city": "琴平町",
-      "place": "",
+      "place": "町内各所",
       "address": "",
       "image": "assets/thumbs/3ea0b4e5ff5b81989bbaf26abb6d88f5.webp",
       "comment": "会場: 琴平町・こんぴら十帖加盟店舗（複数店） こんぴら十帖に参加する複数店舗が、毎月十日の参詣者向けに限定メニューを提供する。10月のメニューは各店舗で異なり、数量限定・予約制の店舗もある。",
@@ -5887,6 +5919,18 @@ window.NOTION_DATA = {
         "facebook": ""
       },
       "instagram": [
+        "https://www.instagram.com/p/DgSLyRKGGRv/?img_index=1",
+        "https://www.instagram.com/p/DgC4f4xGLyy/?img_index=1",
+        "https://www.instagram.com/p/DgCYjNumB16/?img_index=1",
+        "https://www.instagram.com/p/Df4toVsqL_q/",
+        "https://www.instagram.com/p/DfuHYklmLUe/?img_index=1",
+        "https://www.instagram.com/p/Dfbi6eAjyZP/?img_index=1",
+        "https://www.instagram.com/p/DfYl6WIDxFk/?img_index=1",
+        "https://www.instagram.com/p/DfWBFCaGBfB/?img_index=1",
+        "https://www.instagram.com/p/DfUG2rGKDDt/",
+        "https://www.instagram.com/p/DfQd-CPEwIB/?img_index=1",
+        "https://www.instagram.com/p/DfHYbBhKg6x/",
+        "https://www.instagram.com/reel/DewMp6TTi2j/",
         "https://www.instagram.com/reel/DewMp6TTi2j/",
         "https://www.instagram.com/reel/Detn0SqTpJ-/",
         "https://www.instagram.com/reel/DeqPjvgzTys/",
@@ -5960,6 +6004,7 @@ window.NOTION_DATA = {
         "facebook": "https://www.facebook.com/MataTabi.kagawa/"
       },
       "instagram": [
+        "https://www.instagram.com/p/DgUKDY_SX9r/",
         "https://www.instagram.com/p/Df3w2j2S7L2/",
         "https://www.instagram.com/p/DfnxXf0SN1i/",
         "https://www.instagram.com/p/DfToZqFS2Xm/",
