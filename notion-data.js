@@ -1,7 +1,20 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-11-30 04:18",
+  "fetched": "2026-11-30 11:53",
   "news": [
+    {
+      "id": "4280b4e5-ff5b-8135-a66c-f6faacb78799",
+      "title": "琴平町苗田〜まんのう町買田付近の国道319号で2026年11月30日(月)〜2026年12月1日(火)まで片側規制が行われる。通信工事のため",
+      "url": "https://www.marugame2.jp/topics/135591",
+      "summary": "琴平町苗田〜まんのう町買田付近の国道319号で、通信工事のため2026年11月30日(月)〜12月1日(火)まで片側規制が行われる。",
+      "org": "まるごと・中讃つーしん",
+      "media": "Webメディア",
+      "date": "2026-11-30",
+      "thumbnail": "assets/thumbs/4280b4e5ff5b8135a66cf6faacb78799.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "4270b4e5-ff5b-81a2-aba7-fbd23f34b7ff",
       "title": "第3回 新春わんこうどん大会｜3分間で何杯いける？（1/23土・Kotori琴平）",
@@ -11,6 +24,19 @@ window.NOTION_DATA = {
       "media": "Webメディア",
       "date": "2026-11-29",
       "thumbnail": "assets/thumbs/4270b4e5ff5b81a2aba7fbd23f34b7ff.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4280b4e5-ff5b-81f1-9c65-fdba956b12c5",
+      "title": "こんぴらさん表参道の金丸屋敷跡に「鳳凰丸」が登場！金箔のせクリームパンなど香川らしさあふれる和三盆スイーツに注目",
+      "url": "https://www.marugame2.jp/stores/135243",
+      "summary": "琴平町のこんぴらさん表参道の金丸屋敷跡に、和三盆スイーツ専門店「鳳凰丸」が2026年9月にオープンした。金箔のせ和三盆クリームパンなど香川らしいメニューを提供している。",
+      "org": "まるツー（丸亀・琴平情報サイト）",
+      "media": "Webメディア",
+      "date": "2026-11-27",
+      "thumbnail": "assets/thumbs/4280b4e5ff5b81f19c65fdba956b12c5.webp",
       "duplicate": false,
       "pickup": false,
       "show": true
