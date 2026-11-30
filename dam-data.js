@@ -3,19 +3,23 @@
    normalRate は同じ日の平年値、capacity は利水容量。history は直近7日の貯水率（サイトの推移グラフ用・古い順）。 */
 window.DAM_DATA = {
   "name": "早明浦ダム",
-  "observedAt": "2026-11-27T00:00",
-  "rate": 63.2,
+  "observedAt": "2026-11-30T00:00",
+  "rate": 66.9,
   "rateLabel": "貯水率",
-  "normalRate": 91.4,
-  "capacity": 140.0,
+  "normalRate": 91.5,
+  "capacity": 137.0,
   "capacityUnit": "百万m³",
-  "fetchedAt": "2026-11-29 01:46",
+  "fetchedAt": "2026-11-30 21:50",
   "sourceName": "香川県「かがわの水」",
   "sourceUrl": "https://www.pref.kagawa.lg.jp/mizusigen/mizu/kfvn.html",
   "history": [
     {
       "t": "2026-11-27T00:00",
       "rate": 63.2
+    },
+    {
+      "t": "2026-11-30T00:00",
+      "rate": 66.9
     }
   ]
 };
