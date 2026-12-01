@@ -500,8 +500,9 @@
   .map-pin.venue{background:#c2452d;width:66px;border-radius:17px;font-size:13px;white-space:nowrap}
   .map-pin-btn{border:0;background:none;padding:0;cursor:pointer;font:inherit}
   .map-pin-btn:focus-visible .map-pin{outline:3px solid #ffe600;outline-offset:2px}
+  .map-canvas{position:absolute;inset:0}
   .map-base{position:absolute;left:10px;top:10px;z-index:2;display:inline-flex;border-radius:9px;overflow:hidden;box-shadow:0 1px 5px rgba(0,0,0,.4)}
-  .map-full-btn{position:absolute;left:10px;bottom:34px;z-index:2;border:0;border-radius:9px;background:#fff;color:#4d4740;font:inherit;font-size:13px;font-weight:800;padding:9px 14px;min-height:40px;cursor:pointer;box-shadow:0 1px 5px rgba(0,0,0,.4)}
+  .map-full-btn{position:absolute;left:10px;bottom:36px;z-index:2;border:0;border-radius:9px;background:#fff;color:#4d4740;font:inherit;font-size:13px;font-weight:800;padding:9px 14px;min-height:40px;cursor:pointer;box-shadow:0 1px 5px rgba(0,0,0,.4)}
   /* 地図を画面いっぱいに広げた状態。上の帯(50)・メニュー(70)より上、詳細の窓(100)より下 */
   .place-map.map-full{position:fixed;inset:0;z-index:80;height:auto;min-height:0;margin:0;border:0;border-radius:0}
   html:has(.place-map.map-full){overflow:hidden}
@@ -509,10 +510,8 @@
   .map-base-btn{border:0;background:#fff;color:#4d4740;font:inherit;font-size:13px;font-weight:800;padding:9px 14px;cursor:pointer;min-height:40px}
   .map-base-btn+.map-base-btn{border-left:1px solid var(--line)}
   .map-base-btn.active{background:var(--accent);color:#fff}
-  .place-map .maplibregl-popup-content{border-radius:12px;padding:12px 12px 10px;font-family:inherit;max-height:min(60vh,420px);overflow:auto}
-  .place-map .maplibregl-popup{z-index:5}
-  .place-map .maplibregl-popup-close-button{font-size:20px;width:32px;height:32px;color:#4d4740}
-  .place-map .maplibregl-ctrl-attrib{font-size:11px}
+  .place-map .gm-style .gm-style-iw-c{border-radius:12px;font-family:inherit}
+  .place-map .gm-style .gm-style-iw-d{font-family:inherit}
   .ev-switch{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;margin:0 0 12px;background:#fff}
   .ev-switch-btn{border:0;background:#fff;color:var(--sub);font:inherit;font-size:14px;font-weight:800;padding:10px 18px;cursor:pointer;min-height:44px}
   .ev-switch-btn+.ev-switch-btn{border-left:1.5px solid var(--line)}
@@ -3634,8 +3633,8 @@ const PLACES = ND.places;
 const mapShow = {venue:true, parking:true};
 const MAP_LIST_MAX = 4;  // 地図の下の一覧で、会場ごとに最初から見せるイベントの数。残りは「ほか○件」にたたむ（本人指示 12-01）
 const MAP_POPUP_MAX = 6; // 点の吹き出しに並べるイベントの上限（御本宮のように多い会場で縦に伸びすぎない）
-let mapBase = "photo"; // photo=写真＋文字 / std=標準地図（切り替えても選んだ方を保つ）
-let mapLibState = "";
+let mapBase = "photo"; // photo=航空写真＋地名 / std=ふつうの地図（切り替えても選んだ方を保つ）
+let mapLibState = ""; // 地図の部品（Google Maps JavaScript API）の読み込み状態。""→loading→ready
 let placeMap = null;
 let placeMapLayers = null;
 let placeIndexCache = null;
@@ -3761,53 +3760,27 @@ function afterEventBodyRender(){
   scrollEventWeekToToday();
   initEventMap();
 }
-/* 地図の部品（MapLibre GL JS）と文字のスタイル（map-style.js）は、地図に切り替えた時にだけ読み込む（ほかの画面を重くしない）。
-   integrity は cdnjs の公式 API（api.cdnjs.com/libraries/maplibre-gl/4.7.1?fields=sri）の値（2026-11-30 確認）。配信物が書き換わったら読み込まない */
-const MAPLIBRE_BASE = "https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/";
-function ensureMapLibre(cb){
+/* 地図は Google マップ（Maps JavaScript API）。本人裁定 12-01「地図を売る案はやめる。国土地理院版は過去の版として残し、Google マップにする」。
+   国土地理院＋MapLibre の版はブランチ archive/events-map-gsi に残してある。
+   地図の部品は、地図に切り替えた時にだけ読み込む（ほかの画面を重くしない。Google の課金は地図を1回作るごとに1回なので、読み込みを減らす意味もある）。
+   キーはページに書くもので隠せない。Google Cloud の画面で「このサイトからだけ使える」「Maps JavaScript API だけ」に絞っておくこと。
+   キーが空の間は Google の「開発用」表示（暗い地図に for development purposes only）で動く。見本の確認用 */
+const GOOGLE_MAPS_KEY = "AIzaSyAirRwMyyxnT2yaWvlSZB8Bs3RjJ7cKsKM";
+function ensureGoogleMaps(cb){
   if(mapLibState === "ready"){ cb(); return; }
-  if(mapLibState === "loading"){ setTimeout(() => ensureMapLibre(cb), 200); return; }
+  if(mapLibState === "loading"){ setTimeout(() => ensureGoogleMaps(cb), 200); return; }
   mapLibState = "loading";
   const fail = function(){
     mapLibState = "";
     const el = document.getElementById("placeMap");
     if(el) el.innerHTML = `<div class="map-loading">地図を読み込めませんでした。下の一覧は使えます。</div>`;
   };
-  const css = document.createElement("link");
-  css.rel = "stylesheet";
-  css.href = MAPLIBRE_BASE + "maplibre-gl.css";
-  css.integrity = "sha512-6AYkNPc8EvA9WwC0CvbRQHWpK1zV1+QeW+lVBfYqN2zTfG9IfWMRMyUDOw6GdF5US0poI/C/pz8tkiL+nfmYHg==";
-  css.crossOrigin = "anonymous";
-  document.head.appendChild(css);
+  window.__kotoMapReady = function(){ mapLibState = "ready"; cb(); };
   const s = document.createElement("script");
-  s.src = MAPLIBRE_BASE + "maplibre-gl.js";
-  s.integrity = "sha512-x8Bt/82VRs91xVTqHDpQ1t8c4qit3QCRbo9BVqnUsyw5yKqzvL4BAgcz7R34BDCiCwx9ypXPTnxPaNnazQz1ag==";
-  s.crossOrigin = "anonymous";
+  s.src = "https://maps.googleapis.com/maps/api/js?v=weekly&language=ja&region=JP&loading=async&callback=__kotoMapReady" + (GOOGLE_MAPS_KEY ? "&key=" + encodeURIComponent(GOOGLE_MAPS_KEY) : "");
+  s.async = true;
   s.onerror = fail;
-  s.onload = function(){
-    const st = document.createElement("script");
-    st.src = "map-style.js";
-    st.onerror = fail;
-    st.onload = function(){ mapLibState = "ready"; cb(); };
-    document.head.appendChild(st);
-  };
   document.head.appendChild(s);
-}
-/* 下敷きは2種類。photo＝国土地理院の写真の上に、最適化ベクトルタイルの文字だけを白で重ねる（本人選択 11-30「写真＋注記」。地図記号は出さない）。
-   std＝国土地理院の標準地図（画像）。どちらも出典「国土地理院」を表示する */
-const GSI_CREDIT = '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">国土地理院</a>';
-function eventMapStyle(base){
-  if(base === "std"){
-    return {version:8, sources:{std:{type:"raster", tiles:["https://cyberjapandata.gsi.go.jp/xyz/std/{z}/{x}/{y}.png"], tileSize:256, minzoom:5, maxzoom:18, attribution:GSI_CREDIT}},
-      layers:[{id:"std", type:"raster", source:"std"}]};
-  }
-  const st = window.KOTO_MAP_STYLE;
-  return {version:8, glyphs:st.glyphs,
-    sources:{
-      photo:{type:"raster", tiles:["https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg"], tileSize:256, minzoom:2, maxzoom:18, attribution:GSI_CREDIT + "（写真：全国最新写真）"},
-      v:{type:"vector", tiles:["https://cyberjapandata.gsi.go.jp/xyz/optimal_bvmap-v1/{z}/{x}/{y}.pbf"], minzoom:4, maxzoom:16, attribution:"国土地理院最適化ベクトルタイル"}
-    },
-    layers:[{id:"photo", type:"raster", source:"photo"}].concat(st.labels)};
 }
 function mapPinEl(cls, text, label){
   const el = document.createElement("button");
@@ -3817,38 +3790,49 @@ function mapPinEl(cls, text, label){
   el.innerHTML = `<span class="map-pin ${cls}">${esc(text)}</span>`;
   return el;
 }
+/* 自前の見た目の点を、Google の地図の上に置くための入れ物（緯度・経度の位置に、点の中心を合わせる） */
+let MapPinOverlay = null;
+function mapPinOverlayClass(){
+  if(MapPinOverlay) return MapPinOverlay;
+  MapPinOverlay = class extends google.maps.OverlayView {
+    constructor(pos, el){ super(); this.pos = pos; this.el = el; el.style.position = "absolute"; el.style.transform = "translate(-50%,-50%)"; }
+    onAdd(){ this.getPanes().overlayMouseTarget.appendChild(this.el); google.maps.OverlayView.preventMapHitsAndGesturesFrom(this.el); }
+    draw(){ const p = this.getProjection().fromLatLngToDivPixel(this.pos); if(p){ this.el.style.left = p.x + "px"; this.el.style.top = p.y + "px"; } }
+    onRemove(){ if(this.el.parentNode) this.el.parentNode.removeChild(this.el); }
+  };
+  return MapPinOverlay;
+}
 function mapBaseToggleHTML(){
   const b = (k, label) => `<button type="button" class="map-base-btn${mapBase === k ? " active" : ""}" data-map-base="${k}" aria-pressed="${mapBase === k}">${label}</button>`;
   return b("photo", "写真") + b("std", "地図");
 }
+/* photo＝航空写真の上に地名・道路名（Google の hybrid）／std＝ふつうの地図（roadmap） */
+function mapTypeOf(base){ return base === "std" ? "roadmap" : "hybrid"; }
 function initEventMap(){
-  if(!document.getElementById("placeMap")){
-    if(placeMap){ placeMap.remove(); placeMap = null; }
-    return;
-  }
-  ensureMapLibre(() => {
+  const host = document.getElementById("placeMap");
+  if(!host){ placeMap = null; placeMapLayers = null; return; }
+  ensureGoogleMaps(() => {
     const el = document.getElementById("placeMap");
     if(!el) return;
-    if(placeMap){ placeMap.remove(); placeMap = null; }
     el.innerHTML = "";
-    // cooperativeGestures: PCは Ctrl＋ホイールで拡大、スマホは2本指で地図を動かす（1本指はページを送る）。地図の中でページ送りが止まらないようにする
-    placeMap = new maplibregl.Map({container:el, style:eventMapStyle(mapBase), center:[133.8225, 34.1893], zoom:14.5, minZoom:11, maxZoom:18,
-      dragRotate:false, pitchWithRotate:false, touchPitch:false, cooperativeGestures:true, attributionControl:{compact:false},
-      locale:{"CooperativeGesturesHandler.WindowsHelpText":"Ctrl を押しながらホイールを回すと、拡大・縮小できます",
-        "CooperativeGesturesHandler.MacHelpText":"⌘ を押しながらスクロールすると、拡大・縮小できます",
-        "CooperativeGesturesHandler.MobileHelpText":"2本の指で地図を動かせます",
-        "NavigationControl.ZoomIn":"拡大", "NavigationControl.ZoomOut":"縮小"}});
-    placeMap.touchZoomRotate.disableRotation();
-    placeMap.addControl(new maplibregl.NavigationControl({showCompass:false}), "top-right");
+    // Google の地図は入れ物の見た目（position など）を直接書き換えるので、地図は内側の箱に入れ、自前のボタンと「広げる」の切り替えは外側の箱で持つ
+    const canvas = document.createElement("div");
+    canvas.className = "map-canvas";
+    el.appendChild(canvas);
+    // gestureHandling:"cooperative"＝PCは Ctrl＋ホイールで拡大、スマホは2本指で地図を動かす（1本指はページを送る）。地図の中でページ送りが止まらないようにする
+    placeMap = new google.maps.Map(canvas, {center:{lat:34.1893, lng:133.8225}, zoom:15, minZoom:11, maxZoom:20, mapTypeId:mapTypeOf(mapBase),
+      gestureHandling:"cooperative", mapTypeControl:false, streetViewControl:false, fullscreenControl:false, rotateControl:false, tilt:0,
+      zoomControl:true, clickableIcons:true});
+    const map = placeMap;
     const baseBox = document.createElement("div");
     baseBox.className = "map-base";
     baseBox.innerHTML = mapBaseToggleHTML();
     baseBox.addEventListener("click", e => {
       const b = e.target.closest("[data-map-base]");
-      if(!b || !placeMap) return;
+      if(!b) return;
       e.stopPropagation();
       mapBase = b.dataset.mapBase;
-      placeMap.setStyle(eventMapStyle(mapBase));
+      map.setMapTypeId(mapTypeOf(mapBase));
       baseBox.innerHTML = mapBaseToggleHTML();
     });
     el.appendChild(baseBox);
@@ -3860,36 +3844,38 @@ function initEventMap(){
       el.classList.toggle("map-full", on);
       fullBtn.textContent = on ? "✕ 元の大きさに戻す" : "⛶ 広げる";
       fullBtn.setAttribute("aria-pressed", on ? "true" : "false");
-      if(!placeMap) return;
-      const cg = placeMap.cooperativeGestures;
-      if(cg) try{ if(on) cg.disable(); else cg.enable(); }catch(err){}
-      placeMap.resize();
+      map.setOptions({gestureHandling: on ? "greedy" : "cooperative"});
+      google.maps.event.trigger(map, "resize"); // 大きさが変わったことを地図に知らせる（広げた分の絵を読み込ませる）
     };
     fullBtn.addEventListener("click", e => { e.stopPropagation(); setFull(!el.classList.contains("map-full")); });
     el.addEventListener("keydown", e => { if(e.key === "Escape" && el.classList.contains("map-full")){ e.stopPropagation(); setFull(false); } });
     el.appendChild(fullBtn);
     setFull(false);
+    const Pin = mapPinOverlayClass();
+    const info = new google.maps.InfoWindow({pixelOffset:new google.maps.Size(0, -22)});
+    map.addListener("click", () => info.close());
     const v = mapVenueGroups(), pk = mapParkingPoints();
     placeMapLayers = {venue:[], parking:[]};
     const put = (key, lng, lat, pinEl, html, maxW) => {
-      const m = new maplibregl.Marker({element:pinEl}).setLngLat([lng, lat])
-        .setPopup(new maplibregl.Popup({maxWidth:maxW, offset:20, closeButton:true}).setHTML(html));
-      // 点を押したら、吹き出しが地図の中に収まるよう、点を地図の下寄りへ動かす
-      m.getPopup().on("open", () => { if(placeMap) placeMap.easeTo({center:[lng, lat], offset:[0, Math.round(el.clientHeight * 0.3)], duration:350}); });
+      const pos = new google.maps.LatLng(lat, lng);
+      const m = new Pin(pos, pinEl);
+      // 点を押すと吹き出しが開く。吹き出しが地図に収まるよう、Google 側が地図を自動で動かす
+      pinEl.addEventListener("click", e => { e.stopPropagation(); info.setOptions({maxWidth:maxW}); info.setContent(html); info.setPosition(pos); info.open({map:map}); });
       placeMapLayers[key].push(m);
-      if(mapShow[key]) m.addTo(placeMap);
+      if(mapShow[key]) m.setMap(map);
     };
-    pk.forEach(p => put("parking", p.lng, p.lat, mapPinEl("pk", "P", "駐車場 " + p.it.name), mapParkingPopupHTML(p), "280px"));
+    pk.forEach(p => put("parking", p.lng, p.lat, mapPinEl("pk", "P", "駐車場 " + p.it.name), mapParkingPopupHTML(p), 280));
     v.list.forEach(g => {
       const pin = mapPinEl("venue", "📍" + g.rows.length + "件", "会場 " + g.names.join("／") + " これからのイベント" + g.rows.length + "件");
       pin.style.zIndex = "2";
-      put("venue", g.lng, g.lat, pin, mapVenuePopupHTML(g), "300px");
+      put("venue", g.lng, g.lat, pin, mapVenuePopupHTML(g), 300);
     });
     const pts = v.list.map(g => [g.lng, g.lat]).concat(pk.map(p => [p.lng, p.lat]));
     if(pts.length){
-      const b = new maplibregl.LngLatBounds(pts[0], pts[0]);
-      pts.forEach(p => b.extend(p));
-      placeMap.fitBounds(b, {padding:44, maxZoom:16, duration:0});
+      const b = new google.maps.LatLngBounds();
+      pts.forEach(p => b.extend({lat:p[1], lng:p[0]}));
+      map.fitBounds(b, 44);
+      google.maps.event.addListenerOnce(map, "idle", () => { if(map.getZoom() > 17) map.setZoom(17); });
     }
   });
 }
@@ -3901,7 +3887,7 @@ document.addEventListener("click", function(e){
   chip.classList.toggle("on", mapShow[k]);
   chip.setAttribute("aria-pressed", mapShow[k] ? "true" : "false");
   if(placeMap && placeMapLayers && placeMapLayers[k]){
-    placeMapLayers[k].forEach(m => { if(mapShow[k]) m.addTo(placeMap); else m.remove(); });
+    placeMapLayers[k].forEach(m => m.setMap(mapShow[k] ? placeMap : null));
   }
 });
 
@@ -4239,13 +4225,14 @@ function privacyTabHTML(){
       <li>LINEオープンチャット、広告リンク（掲載を有効にした場合）</li>
     </ul>
     <p>これらのサービスでは、各提供者がIPアドレス、ブラウザ情報、Cookie等を取り扱う場合があります。詳細は各提供者の規約・プライバシーポリシーをご確認ください。</p>
+    <p>イベントの画面の「地図」と駐車場の地図は、Google マップ（Google Maps Platform）を使って表示しています。地図を表示すると、お使いのブラウザから Google へ接続します。地図のご利用には、<a href="https://maps.google.com/help/terms_maps/" target="_blank" rel="noopener noreferrer">Google マップ／Google Earth 追加利用規約</a>と<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a>が適用されます。このサイトは、地図の上で現在地を取得しません。</p>
     <h2 class="group-h">Cookie・アクセス解析</h2>
     <p>アクセス状況の把握のため、Cloudflare Web Analyticsを利用しています。この解析はCookieを使用せず、個人を特定する情報は収集しません。また、本サイトはCloudflare Pages上で公開しており、サービスの提供・保護のために、接続情報等がCloudflare社によって処理される場合があります。このサイト独自のCookieは発行していません。</p>
     <h2 class="group-h">外部リンク・広告</h2>
     <p>外部サイトへ移動した後の情報の取り扱いは、移動先の方針に従います。広告を掲載する場合は編集情報と区別し、広告であることを明示します。</p>
     <h2 class="group-h">内容の変更・お問い合わせ</h2>
     <p>機能や運営体制の変更に応じて、本ページを改定します。お問い合わせは<a href="#contact" target="_self">お問い合わせページ</a>をご利用ください。</p>
-    <p class="info-page-note">更新日：2026年8月27日</p>`;
+    <p class="info-page-note">更新日：2026年12月1日</p>`;
 }
 
 /* ===== 埋め込み（Instagram/X）：表示時のみスクリプトを動的注入 ===== */
