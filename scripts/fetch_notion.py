@@ -948,8 +948,8 @@ def fetch_places(token: str) -> list[dict[str, Any]]:
             "aliases": [a.strip() for a in get_rich_text(props, "別名").split("｜") if a.strip()],
             "kinds": get_multi_select(props, "種別"),
             "state": get_select(props, "状態"),
-            "lat": num("緯度"),
-            "lng": num("経度"),
+            "lat": num("公開用の緯度"),  # 公開に使うのは「公開用」の列だけ（出どころを台帳の「位置の出どころ」に記録してある）
+            "lng": num("公開用の経度"),
             "parent": (get_relation_ids(props, "親の場所") or [""])[0],
         }
     items: list[dict[str, Any]] = []
