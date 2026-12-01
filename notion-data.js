@@ -1,7 +1,20 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-11-30 23:16",
+  "fetched": "2026-12-01 13:54",
   "news": [
+    {
+      "id": "4280b4e5-ff5b-8179-b6fb-f4ae7e48df7e",
+      "title": "【視察報告】民でも官でもない観光まちづくりへ――琴平町「こんぴら観光まちづくり協会」の挑戦 - 選挙ドットコム",
+      "url": "https://go2senkyo.com/seijika/75709/posts/1596425",
+      "summary": "兵庫県議会議員こしだ浩矢が香川県琴平町を訪問し、2025年7月に法人化した「こんぴら観光まちづくり協会」の観光振興の取り組みを視察。同協会は「民でも官でもない」中立的な組織として、人材育成や滞在型観光の推進に取り組んでいる。",
+      "org": "選挙ドットコム",
+      "media": "Webメディア",
+      "date": "2026-12-01",
+      "thumbnail": "assets/thumbs/4280b4e5ff5b8179b6fbf4ae7e48df7e.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "4280b4e5-ff5b-8123-842e-eb73d25455f8",
       "title": "琴平バスが「ふるさとシェアプロジェクト2026」のゴールドパートナーに参画 〜12/1からふるさとシェアWEEKがスタート〜",
@@ -2415,7 +2428,7 @@ window.NOTION_DATA = {
       "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
       "start": "2026-12-01T20:00",
       "end": "2026-12-01T21:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "オンライン",
       "place": "",
       "address": "",
@@ -2434,7 +2447,7 @@ window.NOTION_DATA = {
       "url": "https://forms.gle/Kv5QqvWUvNZUTxpo7",
       "start": "2026-12-01T13:30",
       "end": "2026-12-01T15:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "カフェ 象山",
       "address": "香川県仲多度郡琴平町榎井553−1",
@@ -2453,7 +2466,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
       "start": "2026-12-01T09:00",
       "end": "2026-12-01T09:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "金刀比羅宮（御本宮）",
       "address": "香川県仲多度郡琴平町892-1（石段785段目）",
@@ -5608,120 +5621,6 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": false
-    },
-    {
-      "id": "3ea0b4e5-ff5b-802c-a41c-df3f76c3b178",
-      "title": "春日神社例大祭 かき揚げ",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-393.html",
-      "start": "2026-10-01T19:00",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "琴平町役場",
-      "address": "〒766-0004 香川県仲多度郡琴平町榎井817-10",
-      "image": "assets/thumbs/3ea0b4e5ff5b802ca41cdf3f76c3b178.webp",
-      "comment": "",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3950b4e5-ff5b-80a5-8568-c7496fa57528",
-      "title": "第152回 こんぴら氏子まつり 太鼓台清祓式・町内巡行",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-393.html",
-      "start": "2026-10-01T19:00",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3950b4e5ff5b80a58568c7496fa57528.webp",
-      "comment": "",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-81bf-ae9a-e0b5beb5b17d",
-      "title": "ほっとひといき琴平",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-01T10:30",
-      "end": "2026-10-01T11:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8196-8d89-c75fb1e88ef6",
-      "title": "姿勢の美男美女",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-01T10:00",
-      "end": "2026-10-01T11:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8147-b054-fa193ec9e793",
-      "title": "氏子祭",
-      "url": "https://www.konpira.or.jp/articles_2026/20260225_annual-events/article.html",
-      "start": "2026-10-01T10:00",
-      "end": "2026-10-01T11:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "出典: 金刀比羅宮公式サイト（令和8年年間行事）",
-      "fee": "",
-      "organizer": "金刀比羅宮",
-      "calendar": [
-        "金刀比羅宮"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-81c0-8cfa-e0713d07b401",
-      "title": "御厩神事",
-      "url": "https://www.konpira.or.jp/ARCHIVES/ritual/00_annual-festival/article_A.html",
-      "start": "2026-10-01",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "金刀比羅宮神事場",
-      "address": "〒766-0002 香川県仲多度郡琴平町",
-      "image": "",
-      "comment": "場所: 神事場 / 例大祭ページに記載。年間行事ページには無い / 出典: 金刀比羅宮公式サイト（令和8年年間行事）",
-      "fee": "",
-      "organizer": "金刀比羅宮",
-      "calendar": [
-        "金刀比羅宮"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
@@ -5790,23 +5689,6 @@ window.NOTION_DATA = {
       "comment": "会場: UDON na HOTEL 琴平 UDON na HOTEL 琴平では館内をハロウィン装飾で飾り、10月31日にご宿泊のお客様へハロウィンのお菓子をプレゼントするキャンペーンを開催中。",
       "fee": "",
       "organizer": "UDON na HOTEL 琴平",
-      "calendar": [],
-      "featured": false
-    },
-    {
-      "id": "3f80b4e5-ff5b-8161-a731-ef05c8d226d5",
-      "title": "琴平町電子地域通貨コトカ 5%ポイントアップキャンペーン",
-      "url": "https://www.instagram.com/p/Dea9f4UEST0/",
-      "start": "2026-10-01",
-      "end": "2026-10-31",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3f80b4e5ff5b8161a731ef05c8d226d5.webp",
-      "comment": "会場: 琴平町内 琴平町電子通貨コトカのチャージで5%ポイントが貯まるキャンペーン。10月1日～31日の期間中にチャージするとポイント付与上限2,500コトカ（チャージ金額5万円まで）のポイントが11月15日頃に付与される。",
-      "fee": "",
-      "organizer": "琴平町役場",
       "calendar": [],
       "featured": false
     },
@@ -5919,6 +5801,7 @@ window.NOTION_DATA = {
         "facebook": ""
       },
       "instagram": [
+        "https://www.instagram.com/p/DgXlgXqmMj4/",
         "https://www.instagram.com/p/DgSLyRKGGRv/?img_index=1",
         "https://www.instagram.com/p/DgC4f4xGLyy/?img_index=1",
         "https://www.instagram.com/p/DgCYjNumB16/?img_index=1",
