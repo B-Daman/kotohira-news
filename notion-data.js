@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-01 17:48",
+  "fetched": "2026-12-02 09:12",
   "news": [
     {
       "id": "4280b4e5-ff5b-8179-b6fb-f4ae7e48df7e",
@@ -1289,72 +1289,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "40d0b4e5-ff5b-813a-8a7c-df610093f177",
-      "title": "第23回 祝宴 金陵初しぼり",
-      "url": "https://www.nishino-kinryo.co.jp/news/year2026/news0930.html",
-      "summary": "琴平町の金陵の郷で、初しぼりの販売を記念した祝宴を開催。初しぼり鏡開き・振舞い酒（無料）、グルメコーナー、備前焼展示販売などが行われる。",
-      "org": "西野金陵株式会社",
-      "media": "Webメディア",
-      "date": "2026-09-30",
-      "thumbnail": "assets/thumbs/40d0b4e5ff5b813a8a7cdf610093f177.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3eb0b4e5-ff5b-81d3-8820-c808ead5bb15",
-      "title": "ことでん車内「吊り革絵馬」販売。金刀比羅宮に奉納",
-      "url": "https://prtimes.jp/main/html/rd/p/000000355.000091165.html",
-      "summary": "ことでん車内に願いを記した絵馬を6ヶ月間飾れる体験商品「吊り革絵馬」を、NFTプラットフォーム「TOKKEN」で9月30日から販売開始。掲示終了後は金刀比羅宮に納める。限定60枠、価格は12,000円。",
-      "org": "あるやうむ プレスリリース",
-      "media": "Webメディア",
-      "date": "2026-09-30",
-      "thumbnail": "assets/thumbs/3eb0b4e5ff5b81d38820c808ead5bb15.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3eb0b4e5-ff5b-81f5-9b4b-c4822b6a678d",
-      "title": "令和8年金刀比羅宮例大祭に伴う交通規制のお知らせ",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/8/9145.html",
-      "summary": "金刀比羅宮例大祭の開催に伴い、琴平町内の一部道路で交通規制が実施される。期間中、周辺道路の通行や駐車場の利用に影響があるため注意が必要。詳細な規制箇所・時間は交通規制図で確認できる。",
-      "org": "琴平町公式ホームページ",
-      "media": "行政",
-      "date": "2026-09-30",
-      "thumbnail": "assets/thumbs/3eb0b4e5ff5b81f59b4bc4822b6a678d.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3eb0b4e5-ff5b-8169-876c-ff03b595f287",
-      "title": "令和8年度高齢者インフルエンザ・新型コロナウイルス予防接種",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/15/9091.html",
-      "summary": "琴平町が令和8年10月1日から3月31日まで、65歳以上の高齢者および60～64歳の重度内部障害者を対象に、インフルエンザ予防接種（自己負担1,000円）と新型コロナウイルス予防接種（自己負担4,600円）の費用助成を実施します。香川県内の実施医療機関で接種可能で、非課税世帯・生活保護世帯は自己負担金が免除されます。",
-      "org": "琴平町公式ホームページ",
-      "media": "行政",
-      "date": "2026-09-30",
-      "thumbnail": "assets/thumbs/3eb0b4e5ff5b8169876cff03b595f287.png",
-      "duplicate": false,
-      "pickup": false,
-      "show": true,
-      "thumbGeneric": true
-    },
-    {
-      "id": "3eb0b4e5-ff5b-8153-97c5-fac00df30859",
-      "title": "令和8年 金刀比羅宮例大祭",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/8/12045.html",
-      "summary": "令和8年10月9日(金曜日)から11日(日曜日)まで、金刀比羅宮例大祭が開催されます。例大祭期間中は、奉納行事や奉納演奏、こんぴら舩々おどりなど、さまざまな行事が行われます。",
-      "org": "琴平町公式ホームページ",
-      "media": "行政",
-      "date": "2026-09-30",
-      "thumbnail": "assets/thumbs/3eb0b4e5ff5b815397c5fac00df30859.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2409,7 +2343,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/sandosand.stand/p/DfHD0r2j_Qy/",
       "start": "2026-12-02T11:00",
       "end": "2026-12-06T16:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "Sando Sand. Stand",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル 1F",
@@ -2428,7 +2362,7 @@ window.NOTION_DATA = {
       "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
       "start": "2026-12-01T20:00",
       "end": "2026-12-01T21:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "オンライン",
       "place": "",
       "address": "",
@@ -2447,7 +2381,7 @@ window.NOTION_DATA = {
       "url": "https://forms.gle/Kv5QqvWUvNZUTxpo7",
       "start": "2026-12-01T13:30",
       "end": "2026-12-01T15:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "カフェ 象山",
       "address": "香川県仲多度郡琴平町榎井553−1",
@@ -2466,7 +2400,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
       "start": "2026-12-01T09:00",
       "end": "2026-12-01T09:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "金刀比羅宮（御本宮）",
       "address": "香川県仲多度郡琴平町892-1（石段785段目）",
@@ -5602,25 +5536,6 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": false
-    },
-    {
-      "id": "3ea0b4e5-ff5b-803c-a3dd-f5a9787512f2",
-      "title": "春日神社例大祭 かきくらべ",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-393.html",
-      "start": "2026-10-02T16:00",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "春日神社",
-      "address": "〒766-0004 香川県仲多度郡琴平町榎井 字籏岡88-1",
-      "image": "assets/thumbs/3ea0b4e5ff5b803ca3ddf5a9787512f2.webp",
-      "comment": "",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
@@ -8133,6 +8048,14 @@ window.NOTION_DATA = {
       "aliases": [
         "大井八幡宮（五條地区）"
       ]
+    },
+    {
+      "name": "大和観光ビル",
+      "kinds": [
+        "その他サービス"
+      ],
+      "lat": 34.188035,
+      "lng": 133.820071
     },
     {
       "name": "大念寺",
