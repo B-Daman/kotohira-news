@@ -1,7 +1,33 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-02 09:12",
+  "fetched": "2026-12-03 06:56",
   "news": [
+    {
+      "id": "42a0b4e5-ff5b-8161-86cf-d445ee0b596f",
+      "title": "新型車両で高松築港駅から琴電琴平駅まで「香川を味わう旅」2027年1月16日運行　ことでん | KSBニュース | KSB瀬戸内海放送",
+      "url": "https://news.ksb.co.jp/article/17098119",
+      "summary": "ことでん（高松琴平電気鉄道）が新型車両2000形の観光列車を2027年1月16日に運行します。高松築港駅から琴電琴平駅まで、弁当やグッズ、入浴券などが含まれた体験ツアーです。",
+      "org": "KSB瀬戸内海放送",
+      "media": "テレビ",
+      "date": "2026-12-02",
+      "thumbnail": "assets/thumbs/42a0b4e5ff5b816186cfd445ee0b596f.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "42a0b4e5-ff5b-81fe-9342-c1ac7399f4dc",
+      "title": "琴平の魅力、歩いて探る　町内外３０人、モニターツアー　周遊観光の新企画提案｜四国新聞WEB朝刊",
+      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026120200000000300",
+      "summary": "琴平町の知られざる魅力を探るプロジェクト「ことウラさんぽ」のモニターツアーが11月29日に開催された。町内外から約30人が参加し、町内を散策して印象的な風景や人との出会いを記録した。",
+      "org": "四国新聞WEB朝刊",
+      "media": "新聞",
+      "date": "2026-12-02",
+      "thumbnail": "assets/thumbs/42a0b4e5ff5b81fe9342c1ac7399f4dc.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "4280b4e5-ff5b-8179-b6fb-f4ae7e48df7e",
       "title": "【視察報告】民でも官でもない観光まちづくりへ――琴平町「こんぴら観光まちづくり協会」の挑戦 - 選挙ドットコム",
@@ -1262,33 +1288,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "3ec0b4e5-ff5b-818c-81d8-f2a13324af7e",
-      "title": "子どもインフルエンザ予防接種費用の助成",
-      "url": "https://www.town.kotohira.kagawa.jp/site/child/1468.html",
-      "summary": "琴平町に住所がある生後6か月から18歳までの子どもを対象に、インフルエンザ予防接種費用の助成を実施します。町内医療機関での接種は無料、町外での接種は2,000円の償還払いです。",
-      "org": "琴平町公式ホームページ",
-      "media": "行政",
-      "date": "2026-10-01",
-      "thumbnail": "assets/thumbs/3ec0b4e5ff5b818c81d8f2a13324af7e.png",
-      "duplicate": false,
-      "pickup": false,
-      "show": true,
-      "thumbGeneric": true
-    },
-    {
-      "id": "3ec0b4e5-ff5b-819a-9806-dd7323b518bc",
-      "title": "琴平町のこども園2施設が保育ICTサービス「CoDMON」を導入",
-      "url": "https://prtimes.jp/main/html/rd/p/000000073.000040113.html",
-      "summary": "香川県琴平町のこども園2施設が2026年10月1日より保育ICTサービス「CoDMON」を導入する。連絡帳の手書き業務の軽減や保護者の利便性向上を目指すもので、香川県内では計7自治体での普及が進んでいる。",
-      "org": "PR TIMES（株式会社コドモンプレスリリース）",
-      "media": "Webメディア",
-      "date": "2026-10-01",
-      "thumbnail": "assets/thumbs/3ec0b4e5ff5b819a9806dd7323b518bc.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -1557,6 +1556,25 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": true
+    },
+    {
+      "id": "42a0b4e5-ff5b-81b2-bda5-e018a8481a8c",
+      "title": "新型車両で高松築港駅から琴電琴平駅まで「香川を味わう旅」",
+      "url": "https://news.ksb.co.jp/article/17098119",
+      "start": "2027-01-16T11:38",
+      "end": "2027-01-16T13:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "assets/thumbs/42a0b4e5ff5b81b2bda5e018a8481a8c.webp",
+      "comment": "会場: 高松築港駅〜琴電琴平駅 ことでん（高松琴平電気鉄道）が新型車両2000形の観光列車を2027年1月16日に運行します。高松築港駅から琴電琴平駅まで、弁当やグッズ、入浴券などが含まれた体験ツアーです。",
+      "fee": "11000",
+      "organizer": "ことでん（高松琴平電気鉄道）",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
     },
     {
       "id": "4220b4e5-ff5b-80c3-9386-c2e4be2fbe36",
@@ -5479,63 +5497,6 @@ window.NOTION_DATA = {
         "こんぴらカレンダー"
       ],
       "featured": false
-    },
-    {
-      "id": "3ea0b4e5-ff5b-803b-8967-c066db6bc0d6",
-      "title": "第152回 こんぴら氏子まつり 奉納行事（かきくらべ）",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-393.html",
-      "start": "2026-10-03T18:00",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3ea0b4e5ff5b803b8967c066db6bc0d6.webp",
-      "comment": "",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-81a5-bbf1-e4cbf7a08916",
-      "title": "琴中図書館一般開放",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-03T10:00",
-      "end": "2026-10-03T15:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 琴平中学校 / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3ed0b4e5-ff5b-8131-be00-c7363033d918",
-      "title": "象郷・五條地区の鎮守秋祭り（大歳神社、櫛梨神社、石井八幡宮、大井八幡宮、大麻神社）",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-528.html",
-      "start": "2026-10-03",
-      "end": "2026-10-25",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3ed0b4e5ff5b8131be00c7363033d918.webp",
-      "comment": "会場: 大歳神社、櫛梨神社、石井八幡宮、大井八幡宮、大麻神社 10月は象郷・五條地区の秋祭りシーズン。各神社で獅子舞や神楽などが奉納される秋季大祭が開催される。大歳神社（10/17-18）、櫛梨神社（10/10-11）、石井八幡宮（10/25）、大井八幡宮（10/10-11）、大麻神社（10/3-4）での開催。",
-      "fee": "0",
-      "organizer": "各地区の鎮守神社",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
@@ -5824,6 +5785,14 @@ window.NOTION_DATA = {
       "x": [],
       "items": [
         {
+          "id": "note-5ed5a97006e547ffbba474dc",
+          "source": "note",
+          "title": "琴平の魅力と、神椿に込められた想いを國沢さんに聞いてみました！✨",
+          "url": "https://note.com/matatabi_tour/n/n22ad2f8d1c3a",
+          "date": "2026-12-02",
+          "thumbnail": ""
+        },
+        {
           "id": "note-bd32f53efe4ed851360a329e",
           "source": "note",
           "title": "琴平の街で出会う、懐かしくて新しいプリン🍮✨ こんぴらプリンの魅力に迫る！",
@@ -5894,14 +5863,6 @@ window.NOTION_DATA = {
           "url": "https://note.com/matatabi_tour/n/n7538f5451010",
           "date": "2026-03-01",
           "thumbnail": "assets/thumbs/note051017c28f1437d49174d7a0.webp"
-        },
-        {
-          "id": "note-157df9a21479d26970361a1c",
-          "source": "note",
-          "title": "【番外編】香川県大学プロジェクト・新体制スタート！『琴平縁むすびプロジェクト またたび』",
-          "url": "https://note.com/matatabi_tour/n/n347d3a319908",
-          "date": "2026-02-01",
-          "thumbnail": "assets/thumbs/note157df9a21479d26970361a1c.webp"
         }
       ]
     }
