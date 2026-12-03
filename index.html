@@ -1101,7 +1101,7 @@
   <div class="topbar">
     <div class="topbar-inner">
       <div class="brandrow">
-        <a class="brand" id="hTitle" href="#home" aria-label="ことひらいふ ホームへ">ことひらいふ <small>香川県琴平町の"今"をお届け</small></a>
+        <a class="brand" id="hTitle" href="#home" target="_self" aria-label="ことひらいふ ホームへ">ことひらいふ <small>香川県琴平町の"今"をお届け</small></a>
         <form class="site-search" id="siteSearch" role="search" autocomplete="off">
           <input type="search" id="siteSearchInput" placeholder="サイト内をさがす" aria-label="サイト内検索">
           <button type="submit">検索</button>
@@ -3725,7 +3725,7 @@ function mapParkingPopupHTML(p){
   return `<div class="map-pop"><div class="map-pop-name">🅿 ${esc(it.name)}</div>
     ${line ? `<div class="map-pop-sub">${line}</div>` : ""}
     <button type="button" class="map-ev" data-open-detail="${esc(registerItem(it, "parking"))}"><span class="map-ev-title">くわしく見る</span></button>
-    <a class="map-pop-link" href="#parking">駐車場の一覧へ →</a>
+    <a class="map-pop-link" href="#parking" target="_self">駐車場の一覧へ →</a>
     <a class="map-pop-link" href="${esc(safeUrl(it.map) || "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(it.name + " 香川県琴平町"))}" target="_blank" rel="noopener" aria-label="${esc(it.name)}（Googleマップを新しいタブで開く）">Googleマップで開く ↗</a></div>`;
 }
 function mapChipHTML(key, label, n){
