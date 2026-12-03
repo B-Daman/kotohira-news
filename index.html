@@ -4044,6 +4044,12 @@ function isShopMonthOld(month){
   const thisMonth = `${now.getFullYear()}-${pad2(now.getMonth()+1)}`;
   return month < thisMonth;
 }
+/* updated＝画像を差し替えた時のNotionの更新日（YYYY-MM-DD。fetch_notion.py の save_shop_images が付ける）。
+   「いつ時点の情報か」を見る人に伝えるための表示（2026-12-03 本人指示）。 */
+function shopUpdatedLabel(updated){
+  const mm = ("" + (updated||"")).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  return mm ? `${+mm[1]}年${+mm[2]}月${+mm[3]}日` : "";
+}
 /* 画像カード：カレンダー画像＋店名＋○月版（古ければ⚠付き）。data-open-detailは既存のonMainClick委譲
    （[data-open-detail]ハンドラ）にそのまま乗る＝新規のクリック配線は不要（registerItem/openDetailModalの
    インフラを共用し、kind="shop"のときだけ拡大モードになる）。button要素なのでEnter/Spaceも素で効く。
@@ -4088,6 +4094,7 @@ function shopModalHTML(shop){
   const imgSrc = safeUrl(shop.image);
   const monthLabel = shopMonthLabel(shop.month);
   const isOld = isShopMonthOld(shop.month);
+  const updatedLabel = shopUpdatedLabel(shop.updated);
   const metaHtml = (genres.length || monthLabel)
     ? `<div class="shop-zoom-meta">${genres.map(g=>`<span class="modal-badge status-upcoming">${esc(g)}</span>`).join("")}${monthLabel ? `<span class="shop-zoom-month">${esc(monthLabel)}</span>` : ""}</div>`
     : "";
@@ -4108,7 +4115,9 @@ function shopModalHTML(shop){
     <h3 class="modal-title" id="modalTitle">${esc(shop.name)}</h3>
     ${metaHtml}
     ${imgSrc ? `<img class="shop-zoom-img" src="${esc(imgSrc)}" alt="${esc(shop.name)}の営業カレンダー${monthLabel ? "（"+esc(monthLabel)+"）" : ""}" onerror="this.style.display='none'">` : ""}
-    ${isOld ? `<div class="towncal-notice" style="margin-top:8px">この画像は${esc(monthLabel)}です。最新はお店のSNSでご確認ください。</div>` : ""}
+    ${updatedLabel
+      ? `<div class="towncal-notice" style="margin-top:8px">${esc(updatedLabel)}時点の情報です。最新はお店のSNSでご確認ください。</div>`
+      : (isOld ? `<div class="towncal-notice" style="margin-top:8px">この画像は${esc(monthLabel)}です。最新はお店のSNSでご確認ください。</div>` : "")}
     ${linksHtml}`;
 }
 

@@ -487,19 +487,25 @@ def quote_non_ascii_url(url: str) -> str:
     )
 
 
-def download_image(url: str, page_id: str) -> tuple[str, bool]:
+def download_image(
+    url: str, page_id: str, force: bool = False, meta: dict[str, str] | None = None
+) -> tuple[str, bool]:
     """画像をダウンロードしてローカルへ保存し、相対パスと成否を返す。
 
     既に同名ファイル（拡張子違いも含む）があれば再ダウンロードせず
-    そのパスを返す。失敗時、署名URL（Notion S3/Discord CDN）は空文字、
-    それ以外の恒久URLは元URLをそのまま返す（どちらも成否は False）。
+    そのパスを返す。force=True のときは既存ファイルがあっても取り直して
+    上書きする（同じページの画像が差し替わった時用）。meta を渡すと、取得した
+    時に応答の Last-Modified（＝ファイルが置かれた日時）を meta["lastModified"]
+    に入れる。失敗時、署名URL
+    （Notion S3/Discord CDN）は空文字、それ以外の恒久URLは元URLをそのまま
+    返す（どちらも成否は False）。
     """
     file_id = page_id.replace("-", "")
     if not file_id:
         return ("" if is_signed_url(url) else url), False
 
     existing = find_local_thumb(file_id)
-    if existing:
+    if existing and not force:
         return existing, True
 
     req = urllib.request.Request(quote_non_ascii_url(url))
@@ -507,6 +513,8 @@ def download_image(url: str, page_id: str) -> tuple[str, bool]:
     try:
         with urllib.request.urlopen(req, timeout=DOWNLOAD_TIMEOUT) as res:
             content_type = res.headers.get("Content-Type")
+            if meta is not None:
+                meta["lastModified"] = res.headers.get("Last-Modified") or ""
             data = res.read()
     except Exception:
         return ("" if is_signed_url(url) else url), False
@@ -610,6 +618,87 @@ def save_images(items: list[dict[str, Any]], field: str) -> tuple[int, int]:
         item[field] = local_path
         if ok:
             success += 1
+    return total, success
+
+
+def image_source_key(url: str) -> str:
+    """画像の出どころを表す短い鍵（URLからクエリを除いたもののハッシュ）。
+
+    Notionにアップロードした画像のURLは取得のたびに署名（クエリ）が変わるが、
+    パスにはファイルごとの固有IDが入っていて、差し替えるとパスが変わる。
+    これを前回の値と比べて「画像が差し替わったか」を判定する。
+    """
+    if not url:
+        return ""
+    parts = urllib.parse.urlsplit(url)
+    return hashlib.sha1(f"{parts.netloc}{parts.path}".encode("utf-8")).hexdigest()[:12]
+
+
+def edited_date_jst(iso: str) -> str:
+    """Notionの last_edited_time（UTCのISO文字列）を JST の YYYY-MM-DD にする。"""
+    try:
+        dt = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    except (ValueError, AttributeError):
+        return ""
+    return dt.astimezone(JST).strftime("%Y-%m-%d")
+
+
+def http_date_jst(value: str) -> str:
+    """HTTPの日付（Last-Modified）を JST の YYYY-MM-DD にする。読めなければ空文字。"""
+    try:
+        dt = parsedate_to_datetime(value)
+    except (TypeError, ValueError):
+        return ""
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(JST).strftime("%Y-%m-%d")
+
+
+def save_shop_images(
+    items: list[dict[str, Any]], prev_shops: list[dict[str, Any]]
+) -> tuple[int, int]:
+    """お店のカレンダー画像を保存する。差し替わった画像は取り直して上書きする。
+
+    お店は毎月同じページの画像を差し替える運用なので、ページIDだけで
+    「保存済み」と判断すると最初の1枚が出続ける（2026-10〜12 に実際に起きた）。
+    前回の notion-data.js の imageKey と比べ、変わっていれば取り直す。
+
+    updated は「その画像をNotionに入れた日」（画像ファイルの Last-Modified。
+    取れない時はページの更新日）。画像が同じ間は前回の値を引き継ぐ。ページの
+    更新日をそのまま使わないのは、「表示対象」のチェックや住所の修正など、
+    画像以外の編集でも日付が進んでしまうため。
+    取り直しに失敗した時は前回の画像・鍵・日付のまま残し、次回また試す。
+    (対象件数, 成功件数) を返す。
+    """
+    prev_by_id = {str(p.get("id", "")): p for p in prev_shops if isinstance(p, dict)}
+    total = 0
+    success = 0
+    for item in items:
+        edited = edited_date_jst(str(item.pop("edited", "")))
+        url = item.get("image", "")
+        if not url or url.startswith("assets/"):
+            continue
+        total += 1
+        page_id = str(item.get("id", ""))
+        prev = prev_by_id.get(page_id, {})
+        key = item.get("imageKey", "")
+        unchanged = bool(key) and prev.get("imageKey") == key
+        meta: dict[str, str] = {}
+        local_path, ok = download_image(url, page_id, force=not unchanged, meta=meta)
+        if ok:
+            item["image"] = local_path
+            item["updated"] = (
+                (prev.get("updated") if unchanged else "")
+                or http_date_jst(meta.get("lastModified", ""))
+                or edited
+            )
+            success += 1
+            continue
+        fallback = find_local_thumb(page_id.replace("-", ""))
+        print(f"[警告] お店の画像を取得できませんでした: {item.get('name', '')}")
+        item["image"] = fallback or local_path
+        item["imageKey"] = prev.get("imageKey", "")
+        item["updated"] = prev.get("updated", "")
     return total, success
 
 
@@ -874,11 +963,16 @@ def parse_shop(page: dict[str, Any]) -> dict[str, Any]:
     列は存在しても参照しない（削除予定のため）。
     """
     properties = page.get("properties", {})
+    image = get_files_url(properties, "今月のカレンダー")
     return {
         "id": page.get("id", ""),
         "name": get_title(properties, "店名"),
         "genres": get_multi_select(properties, "ジャンル"),
-        "image": get_files_url(properties, "今月のカレンダー"),
+        "image": image,
+        # 画像の差し替え判定用の鍵と、ページの更新日時（save_shop_images が使い、
+        # edited は updated=画像を差し替えた日 に直してから書き出す）。
+        "imageKey": image_source_key(image),
+        "edited": page.get("last_edited_time", ""),
         "month": get_rich_text(properties, "更新月"),
         "instagram": get_url(properties, "Instagram"),
         "x": get_url(properties, "X"),
@@ -1258,7 +1352,10 @@ def main() -> None:
                 override_total += applied
                 if applied:
                     print(f"{key}: ローカル画像を{applied}件適用（Notion非経由）")
-                t, s = save_images(items, image_field)
+                if key == "shops":
+                    t, s = save_shop_images(items, existing.get("shops", []))
+                else:
+                    t, s = save_images(items, image_field)
                 image_total += t
                 image_success += s
                 if key == "news":
