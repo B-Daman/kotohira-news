@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-03 20:36",
+  "fetched": "2026-12-04 06:44",
   "news": [
     {
       "id": "42b0b4e5-ff5b-81b5-8e6c-cab927ebee0c",
@@ -1302,19 +1302,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "3ed0b4e5-ff5b-81dc-a70b-f7c45cec9545",
-      "title": "象郷・五條地区の鎮守秋祭り（大歳神社、櫛梨神社、石井八幡宮、大井八幡宮、大麻神社）",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-528.html",
-      "summary": "10月は象郷・五條地区の秋祭りシーズン。各神社で獅子舞や神楽などが奉納される秋季大祭が開催される。大歳神社（10/17-18）、櫛梨神社（10/10-11）、石井八幡宮（10/25）、大井八幡宮（10/10-11）、大麻神社（10/3-4）での開催。",
-      "org": "琴平まるごとNavi / こんぴら観光まちづくり協会",
-      "media": "Webメディア",
-      "date": "2026-10-02",
-      "thumbnail": "assets/thumbs/3ed0b4e5ff5b81dca70bf7c45cec9545.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2369,7 +2356,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/sandosand.stand/p/DfofpSFD2r7/?img_index=1",
       "start": "2026-12-04T17:00",
       "end": "2026-12-04T19:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "Sando Sand. Stand",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル 1F",
@@ -5447,83 +5434,6 @@ window.NOTION_DATA = {
         "金刀比羅宮"
       ],
       "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8192-bf0d-ddac843260c9",
-      "title": "大腸がん検診",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-05T08:30",
-      "end": "2026-10-05T11:45",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8196-8016-d2388ef267b4",
-      "title": "胃がん検診",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-05T08:15",
-      "end": "2026-10-05T11:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 要予約 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3db0b4e5-ff5b-8023-8820-f1629cd02f83",
-      "title": "台湾文化 × 台湾華語 ミニ講座 第2回 台湾の食文化を知ろう！",
-      "url": "https://www.instagram.com/p/DdIohwNhWd6/",
-      "start": "2026-10-04T10:30",
-      "end": "2026-10-04T11:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "コトリ コワーキング＆ホステル 琴平",
-      "address": "香川県仲多度郡琴平町720−15",
-      "image": "assets/thumbs/3db0b4e5ff5b80238820f1629cd02f83.webp",
-      "comment": "台湾出身の琴平町地域おこし協力隊 ケリーが主催する台湾文化・台湾華語の3回連続講座。言葉・食文化・旅行用語を学ぶ内容。会場はKOTORI。",
-      "fee": "0",
-      "organizer": "琴平町地域おこし協力隊ケリー",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3bc0b4e5-ff5b-8157-895d-f6bf67704406",
-      "title": "第58回 こんぴら石段マラソン",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/8/11910.html",
-      "start": "2026-10-04T10:00",
-      "end": "2026-10-04T12:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "金陵の郷",
-      "address": "〒766-0001 香川県仲多度郡琴平町 623",
-      "image": "assets/thumbs/3bc0b4e5ff5b8157895df6bf67704406.webp",
-      "comment": "会場: 参道～金刀比羅宮御本宮 琴平町で開催される石段マラソン大会。参道から金刀比羅宮御本宮までのコースを走る。定員785名、参加費3,000円。",
-      "fee": "3000",
-      "organizer": "琴平町",
-      "calendar": [
-        "基本のイベント",
-        "こんぴらカレンダー"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
@@ -5655,19 +5565,19 @@ window.NOTION_DATA = {
         "🍽 食事処・居酒屋"
       ],
       "image": "assets/thumbs/3d10b4e5ff5b80e78ea2d2cd9638b921.webp",
-      "imageKey": "56a8b0c33bc2",
-      "month": "2026-11",
+      "imageKey": "62d289392fea",
+      "month": "2026-12",
       "instagram": "https://www.instagram.com/bar_dont_tell_mama/",
       "x": "",
       "facebook": "",
       "threads": "",
       "hp": "https://note.com/whisukej",
-      "sourcePost": "https://www.instagram.com/p/DfEcEqyTdM1/",
+      "sourcePost": "https://www.instagram.com/p/DgZQGickxPU/",
       "map": "https://maps.app.goo.gl/U6Pc1nbkeoAWtD589",
       "address": "〒766-0002 香川県仲多度郡琴平町223-1",
       "note": "",
       "show": true,
-      "updated": "2026-11-03"
+      "updated": "2026-12-03"
     },
     {
       "id": "4260b4e5-ff5b-8002-9a8a-d2e3845cc994",
@@ -5697,19 +5607,19 @@ window.NOTION_DATA = {
         "☕ カフェ・喫茶"
       ],
       "image": "assets/thumbs/3d10b4e5ff5b80fc9815f108c57c3bb4.webp",
-      "imageKey": "1c0cbc705ebd",
-      "month": "2026-11",
+      "imageKey": "574689127e80",
+      "month": "2026-12",
       "instagram": "https://www.instagram.com/akaboshiworks/",
       "x": "https://x.com/1Mp29sjdkVVlCSW",
       "facebook": "",
       "threads": "",
       "hp": "",
-      "sourcePost": "https://www.instagram.com/p/DfMXkfqoa7j/",
+      "sourcePost": "https://www.instagram.com/p/DgaNup0I5HO/",
       "map": "https://maps.app.goo.gl/gR4wUF6GuRM5LUpt7",
       "address": "〒766-0001 香川県仲多度郡琴平町820-1",
       "note": "",
       "show": true,
-      "updated": "2026-11-03"
+      "updated": "2026-12-03"
     },
     {
       "id": "3d70b4e5-ff5b-808e-802d-d7cfed3af1fe",
@@ -5718,19 +5628,19 @@ window.NOTION_DATA = {
         "🍞 パン・スイーツ"
       ],
       "image": "assets/thumbs/3d70b4e5ff5b808e802dd7cfed3af1fe.webp",
-      "imageKey": "a878fbca506f",
-      "month": "2026-11",
+      "imageKey": "313258bbe7e4",
+      "month": "2026-12",
       "instagram": "https://www.instagram.com/usagiiro_kagawa/",
       "x": "",
       "facebook": "",
       "threads": "https://www.threads.com/@usagiiro_kagawa",
       "hp": "https://www.kotohirakankou.jp/spot/buy/entry-313.html",
-      "sourcePost": "https://www.instagram.com/p/DfGypioE91c/",
+      "sourcePost": "https://www.instagram.com/p/DgbwrOdk3Ps/",
       "map": "https://maps.app.goo.gl/cD2YpSbGz2fu7ctG6",
       "address": "香川県仲多度郡琴平町702",
       "note": "",
       "show": true,
-      "updated": "2026-11-03"
+      "updated": "2026-12-03"
     },
     {
       "id": "4ef0b4e5-ff5b-836a-8eb2-816c13b0f247",
@@ -5781,19 +5691,19 @@ window.NOTION_DATA = {
         "💇 美容・理容"
       ],
       "image": "assets/thumbs/3d10b4e5ff5b80ff9bd0e566a2a2a50c.webp",
-      "imageKey": "aa9411021fdf",
+      "imageKey": "a3bd8c0df2ec",
       "month": "2026-11",
       "instagram": "",
       "x": "",
       "facebook": "https://www.facebook.com/saron.yamashita",
       "threads": "",
       "hp": "http://salon-yamashita.net/?fbclid=IwY2xjawUHXy9wZG9mBWV4dG4DYWVtAjEwAGJyaWQRMThHWFQydlpFdTUxN29HQVNzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEetRAjOfLKEPHzvPIBlkeK3tdOFpIG01LZle4I4u7Xf5Jx_FYQ8f9rnubF3ZM_aem_ERKhQ6HYtqQSBeYoD77w1A",
-      "sourcePost": "https://www.facebook.com/photo/?fbid=1751452470323017&set=a.496727905795486",
+      "sourcePost": "https://www.facebook.com/saron.yamashita/posts/pfbid02N8ZcMuVFdmExGxqZ71eLZfi4Gt8QcpCz7UU4ekJRnFdb66fmaTRteUf96VJ6g15xl",
       "map": "https://maps.app.goo.gl/1raSyEWnkAkksjx97",
       "address": "〒766-0004 香川県仲多度郡琴平町榎井600-10",
       "note": "",
       "show": true,
-      "updated": "2026-11-11"
+      "updated": "2026-12-03"
     },
     {
       "id": "3d10b4e5-ff5b-807a-a2f5-da01c65af235",
@@ -5802,19 +5712,19 @@ window.NOTION_DATA = {
         "🏷 その他"
       ],
       "image": "assets/thumbs/3d10b4e5ff5b807aa2f5da01c65af235.webp",
-      "imageKey": "48128ebac0de",
-      "month": "2026-11",
+      "imageKey": "82d1fd247b79",
+      "month": "2026-12",
       "instagram": "https://www.instagram.com/uenokouya_/",
       "x": "",
       "facebook": "https://www.facebook.com/konpi100/",
       "threads": "",
       "hp": "https://omoteya100.thebase.in/",
-      "sourcePost": "https://www.instagram.com/p/DfHY9H8yhuO/",
+      "sourcePost": "https://www.instagram.com/p/DgaJjbCS0Ag/",
       "map": "https://maps.app.goo.gl/bx6SQLfrZsyS3Nf27",
       "address": "766-0001 香川県仲多度郡琴平町1018",
       "note": "",
       "show": true,
-      "updated": "2026-11-03"
+      "updated": "2026-12-03"
     },
     {
       "id": "3d20b4e5-ff5b-800d-b1e9-f657b94b8bb1",
@@ -5823,19 +5733,19 @@ window.NOTION_DATA = {
         "🏷 その他"
       ],
       "image": "assets/thumbs/3d20b4e5ff5b800db1e9f657b94b8bb1.webp",
-      "imageKey": "22a61ec6b559",
-      "month": "2026-11",
+      "imageKey": "7bba60b4dbad",
+      "month": "2026-12",
       "instagram": "https://www.instagram.com/shateki__tomikuji/",
       "x": "",
       "facebook": "",
       "threads": "",
       "hp": "",
-      "sourcePost": "https://www.instagram.com/p/DfBfhOgtDsQ/",
+      "sourcePost": "https://www.instagram.com/p/DgZHaJQNjX2/",
       "map": "https://maps.app.goo.gl/zPH7CqG3Y1Mnh8796",
       "address": "〒766-0001 香川県仲多度郡琴平町804",
       "note": "",
       "show": true,
-      "updated": "2026-11-03"
+      "updated": "2026-12-03"
     },
     {
       "id": "3d40b4e5-ff5b-80ad-88fb-c4c5a2882bfb",
@@ -5844,19 +5754,19 @@ window.NOTION_DATA = {
         "🍞 パン・スイーツ"
       ],
       "image": "assets/thumbs/3d40b4e5ff5b80ad88fbc4c5a2882bfb.webp",
-      "imageKey": "859a807c5b5a",
-      "month": "2026-11",
+      "imageKey": "e3f6f2fcf1c2",
+      "month": "2026-12",
       "instagram": "https://www.instagram.com/naniwadoumochiten/",
       "x": "",
       "facebook": "",
       "threads": "https://www.threads.com/@naniwadoumochiten",
       "hp": "",
-      "sourcePost": "https://www.instagram.com/p/DfWqo21mEAT/?img_index=1",
+      "sourcePost": "https://www.instagram.com/p/DgY-1NCGJMT/",
       "map": "https://maps.app.goo.gl/2wW6gfFttiqQSVDS6",
       "address": "香川県仲多度郡琴平町603-3",
       "note": "",
       "show": true,
-      "updated": "2026-11-07"
+      "updated": "2026-12-03"
     },
     {
       "id": "4040b4e5-ff5b-80a7-928b-fa311efc6ca4",
@@ -5897,6 +5807,7 @@ window.NOTION_DATA = {
         "facebook": ""
       },
       "instagram": [
+        "https://www.instagram.com/p/DgeHWoBkyVa/",
         "https://www.instagram.com/p/DgXlgXqmMj4/",
         "https://www.instagram.com/p/DgSLyRKGGRv/?img_index=1",
         "https://www.instagram.com/p/DgC4f4xGLyy/?img_index=1",
@@ -5983,6 +5894,7 @@ window.NOTION_DATA = {
         "facebook": "https://www.facebook.com/MataTabi.kagawa/"
       },
       "instagram": [
+        "https://www.instagram.com/p/Dgdrtw_kmNy/",
         "https://www.instagram.com/p/DgUKDY_SX9r/",
         "https://www.instagram.com/p/Df3w2j2S7L2/",
         "https://www.instagram.com/p/DfnxXf0SN1i/",
