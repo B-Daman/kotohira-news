@@ -1,7 +1,34 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-03 06:56",
+  "fetched": "2026-12-03 20:36",
   "news": [
+    {
+      "id": "42b0b4e5-ff5b-81b5-8e6c-cab927ebee0c",
+      "title": "令和8年度　琴平町二十歳のつどいについて - 琴平町公式ホームページ",
+      "url": "https://www.town.kotohira.kagawa.jp/soshiki/27/12235.html",
+      "summary": "琴平町の二十歳のつどいが令和9年1月3日に開催される。対象は平成18年4月2日～平成19年4月1日生まれの方で、町外転出者も事前連絡で参加可能。",
+      "org": "琴平町公式ホームページ",
+      "media": "行政",
+      "date": "2026-12-02",
+      "thumbnail": "assets/thumbs/42b0b4e5ff5b81b58e6ccab927ebee0c.png",
+      "duplicate": false,
+      "pickup": false,
+      "show": true,
+      "thumbGeneric": true
+    },
+    {
+      "id": "42a0b4e5-ff5b-81a3-a7d2-fe034b96419d",
+      "title": "QO、香川県琴平町と包括連携協定を締結民間企業のリサーチ力を地域政策へ。観光・関係人口の可視化から施策づくりまで支援",
+      "url": "https://prtimes.jp/main/html/rd/p/000000119.000130711.html",
+      "summary": "QO株式会社が香川県琴平町と包括連携協定を締結しました。民間企業のリサーチ力を活用して、観光客や関係人口の実態を可視化し、地域政策の立案に活かす取り組みです。協定締結当日に町職員向けの「リサーチ勉強会」も開催されました。",
+      "org": "QO株式会社プレスリリース（PR TIMES）",
+      "media": "Webメディア",
+      "date": "2026-12-02",
+      "thumbnail": "assets/thumbs/42a0b4e5ff5b81a3a7d2fe034b96419d.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "42a0b4e5-ff5b-8161-86cf-d445ee0b596f",
       "title": "新型車両で高松築港駅から琴電琴平駅まで「香川を味わう旅」2027年1月16日運行　ことでん | KSBニュース | KSB瀬戸内海放送",
@@ -5622,12 +5649,97 @@ window.NOTION_DATA = {
   ],
   "shops": [
     {
+      "id": "3d10b4e5-ff5b-80e7-8ea2-d2cd9638b921",
+      "name": "Bar Don’t tell Mama<ドンテルママ>",
+      "genres": [
+        "🍽 食事処・居酒屋"
+      ],
+      "image": "assets/thumbs/3d10b4e5ff5b80e78ea2d2cd9638b921.webp",
+      "imageKey": "56a8b0c33bc2",
+      "month": "2026-11",
+      "instagram": "https://www.instagram.com/bar_dont_tell_mama/",
+      "x": "",
+      "facebook": "",
+      "threads": "",
+      "hp": "https://note.com/whisukej",
+      "sourcePost": "https://www.instagram.com/p/DfEcEqyTdM1/",
+      "map": "https://maps.app.goo.gl/U6Pc1nbkeoAWtD589",
+      "address": "〒766-0002 香川県仲多度郡琴平町223-1",
+      "note": "",
+      "show": true,
+      "updated": "2026-11-03"
+    },
+    {
+      "id": "4260b4e5-ff5b-8002-9a8a-d2e3845cc994",
+      "name": "Side B",
+      "genres": [
+        "🏷 その他"
+      ],
+      "image": "assets/thumbs/4260b4e5ff5b80029a8ad2e3845cc994.webp",
+      "imageKey": "2b0107136667",
+      "month": "2026-12",
+      "instagram": "https://www.instagram.com/sideb_kotohira/",
+      "x": "https://x.com/SideB_kotohira",
+      "facebook": "",
+      "threads": "",
+      "hp": "https://sideb-booklounge.com/",
+      "sourcePost": "https://www.instagram.com/p/DgVD1iFD9VT/",
+      "map": "https://maps.app.goo.gl/SziRfBVtF2nAYgmCA",
+      "address": "〒766-0002 香川県仲多度郡琴平町220-1",
+      "note": "https://note.com/sideb_kotohira",
+      "show": true,
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "3d10b4e5-ff5b-80fc-9815-f108c57c3bb4",
+      "name": "アカボシ珈琲店",
+      "genres": [
+        "☕ カフェ・喫茶"
+      ],
+      "image": "assets/thumbs/3d10b4e5ff5b80fc9815f108c57c3bb4.webp",
+      "imageKey": "1c0cbc705ebd",
+      "month": "2026-11",
+      "instagram": "https://www.instagram.com/akaboshiworks/",
+      "x": "https://x.com/1Mp29sjdkVVlCSW",
+      "facebook": "",
+      "threads": "",
+      "hp": "",
+      "sourcePost": "https://www.instagram.com/p/DfMXkfqoa7j/",
+      "map": "https://maps.app.goo.gl/gR4wUF6GuRM5LUpt7",
+      "address": "〒766-0001 香川県仲多度郡琴平町820-1",
+      "note": "",
+      "show": true,
+      "updated": "2026-11-03"
+    },
+    {
+      "id": "3d70b4e5-ff5b-808e-802d-d7cfed3af1fe",
+      "name": "うさぎいろ",
+      "genres": [
+        "🍞 パン・スイーツ"
+      ],
+      "image": "assets/thumbs/3d70b4e5ff5b808e802dd7cfed3af1fe.webp",
+      "imageKey": "a878fbca506f",
+      "month": "2026-11",
+      "instagram": "https://www.instagram.com/usagiiro_kagawa/",
+      "x": "",
+      "facebook": "",
+      "threads": "https://www.threads.com/@usagiiro_kagawa",
+      "hp": "https://www.kotohirakankou.jp/spot/buy/entry-313.html",
+      "sourcePost": "https://www.instagram.com/p/DfGypioE91c/",
+      "map": "https://maps.app.goo.gl/cD2YpSbGz2fu7ctG6",
+      "address": "香川県仲多度郡琴平町702",
+      "note": "",
+      "show": true,
+      "updated": "2026-11-03"
+    },
+    {
       "id": "4ef0b4e5-ff5b-836a-8eb2-816c13b0f247",
       "name": "コトリ コワーキング＆ホステル 琴平",
       "genres": [
         "🏷 その他"
       ],
       "image": "assets/thumbs/4ef0b4e5ff5b836a8eb2816c13b0f247.webp",
+      "imageKey": "0d957efc6122",
       "month": "2026-11",
       "instagram": "https://www.instagram.com/kotori.kotohira/",
       "x": "https://x.com/kotori_kotohira",
@@ -5638,7 +5750,29 @@ window.NOTION_DATA = {
       "map": "https://maps.app.goo.gl/ZYGeM7G3zC6kcck67",
       "address": "香川県仲多度郡琴平町720−15",
       "note": "",
-      "show": true
+      "show": true,
+      "updated": "2026-11-07"
+    },
+    {
+      "id": "dff0b4e5-ff5b-8342-9f87-0151f43c31b6",
+      "name": "こんぴら路地裏街歩き着物レンタル藤田屋",
+      "genres": [
+        "🏷 その他"
+      ],
+      "image": "assets/thumbs/dff0b4e5ff5b83429f870151f43c31b6.webp",
+      "imageKey": "c18cc31b756b",
+      "month": "2026-12",
+      "instagram": "https://www.instagram.com/fujitaya__kimono/",
+      "x": "",
+      "facebook": "",
+      "threads": "",
+      "hp": "",
+      "sourcePost": "https://www.instagram.com/p/DgXzzr_gx3p/",
+      "map": "https://maps.app.goo.gl/32zXZS6AWBCMoAw76",
+      "address": "香川県仲多度郡琴平町806",
+      "note": "",
+      "show": true,
+      "updated": "2026-12-01"
     },
     {
       "id": "3d10b4e5-ff5b-80ff-9bd0-e566a2a2a50c",
@@ -5647,6 +5781,7 @@ window.NOTION_DATA = {
         "💇 美容・理容"
       ],
       "image": "assets/thumbs/3d10b4e5ff5b80ff9bd0e566a2a2a50c.webp",
+      "imageKey": "aa9411021fdf",
       "month": "2026-11",
       "instagram": "",
       "x": "",
@@ -5657,7 +5792,92 @@ window.NOTION_DATA = {
       "map": "https://maps.app.goo.gl/1raSyEWnkAkksjx97",
       "address": "〒766-0004 香川県仲多度郡琴平町榎井600-10",
       "note": "",
-      "show": true
+      "show": true,
+      "updated": "2026-11-11"
+    },
+    {
+      "id": "3d10b4e5-ff5b-807a-a2f5-da01c65af235",
+      "name": "上の香屋",
+      "genres": [
+        "🏷 その他"
+      ],
+      "image": "assets/thumbs/3d10b4e5ff5b807aa2f5da01c65af235.webp",
+      "imageKey": "48128ebac0de",
+      "month": "2026-11",
+      "instagram": "https://www.instagram.com/uenokouya_/",
+      "x": "",
+      "facebook": "https://www.facebook.com/konpi100/",
+      "threads": "",
+      "hp": "https://omoteya100.thebase.in/",
+      "sourcePost": "https://www.instagram.com/p/DfHY9H8yhuO/",
+      "map": "https://maps.app.goo.gl/bx6SQLfrZsyS3Nf27",
+      "address": "766-0001 香川県仲多度郡琴平町1018",
+      "note": "",
+      "show": true,
+      "updated": "2026-11-03"
+    },
+    {
+      "id": "3d20b4e5-ff5b-800d-b1e9-f657b94b8bb1",
+      "name": "富くじ 元祖こんぴら射的場",
+      "genres": [
+        "🏷 その他"
+      ],
+      "image": "assets/thumbs/3d20b4e5ff5b800db1e9f657b94b8bb1.webp",
+      "imageKey": "22a61ec6b559",
+      "month": "2026-11",
+      "instagram": "https://www.instagram.com/shateki__tomikuji/",
+      "x": "",
+      "facebook": "",
+      "threads": "",
+      "hp": "",
+      "sourcePost": "https://www.instagram.com/p/DfBfhOgtDsQ/",
+      "map": "https://maps.app.goo.gl/zPH7CqG3Y1Mnh8796",
+      "address": "〒766-0001 香川県仲多度郡琴平町804",
+      "note": "",
+      "show": true,
+      "updated": "2026-11-03"
+    },
+    {
+      "id": "3d40b4e5-ff5b-80ad-88fb-c4c5a2882bfb",
+      "name": "浪花堂餅店（なにわどうもちてん）",
+      "genres": [
+        "🍞 パン・スイーツ"
+      ],
+      "image": "assets/thumbs/3d40b4e5ff5b80ad88fbc4c5a2882bfb.webp",
+      "imageKey": "859a807c5b5a",
+      "month": "2026-11",
+      "instagram": "https://www.instagram.com/naniwadoumochiten/",
+      "x": "",
+      "facebook": "",
+      "threads": "https://www.threads.com/@naniwadoumochiten",
+      "hp": "",
+      "sourcePost": "https://www.instagram.com/p/DfWqo21mEAT/?img_index=1",
+      "map": "https://maps.app.goo.gl/2wW6gfFttiqQSVDS6",
+      "address": "香川県仲多度郡琴平町603-3",
+      "note": "",
+      "show": true,
+      "updated": "2026-11-07"
+    },
+    {
+      "id": "4040b4e5-ff5b-80a7-928b-fa311efc6ca4",
+      "name": "讃果園 SABORES（サボーレス）",
+      "genres": [
+        "🍞 パン・スイーツ"
+      ],
+      "image": "assets/thumbs/4040b4e5ff5b80a7928bfa311efc6ca4.webp",
+      "imageKey": "3dfac36243e4",
+      "month": "2026-12",
+      "instagram": "https://www.instagram.com/sabores_sankaen/",
+      "x": "",
+      "facebook": "",
+      "threads": "",
+      "hp": "",
+      "sourcePost": "https://www.instagram.com/p/DgR6PL_Tp4O/",
+      "map": "https://maps.app.goo.gl/dR8sriG4SB4v7SRh6",
+      "address": "〒766-0002 香川県仲多度郡琴平町220-1",
+      "note": "",
+      "show": true,
+      "updated": "2026-11-29"
     }
   ],
   "orgs": [
