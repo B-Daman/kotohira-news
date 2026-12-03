@@ -2390,6 +2390,9 @@ function lastUpdated(o){
    媒体（note/Ameblo/HP更新などのテキスト系→Instagram→X）ごとに、ホームと同じ
    home-sec＋carouselHTML部品を並べる。投稿データが無い媒体はセクションごと出さない
    （ヘッダーのlinkBadgesに導線は残るので迷子にはならない）===== */
+/* 団体詳細の各媒体（note等・Instagram・X）に並べる投稿の数。新しい順に先頭からこの件数
+   （2026-12-03 本人指示で 3→9。PCは2列で縦に並び、スマホは横に送って見る） */
+const ORG_POSTS_MAX = 9;
 function orgDetailHTML(o){
   const sectionsHtml = orgTextSectionsHTML(o) + orgEmbedSectionHTML("instagram", o) + orgEmbedSectionHTML("x", o);
   return `
@@ -2442,7 +2445,7 @@ function orgTextSectionsHTML(o){
   return Object.keys(bySource)
     .sort((a,b)=> orgSourceOrderIndex(a) - orgSourceOrderIndex(b) || a.localeCompare(b))
     .map(key=>{
-      const items = bySource[key].slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")).slice(0,3);
+      const items = bySource[key].slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")).slice(0,ORG_POSTS_MAX);
       const known = SNS.find(s=>s.key===key);
       const hsCls = "hs-org-" + (known ? key : "other");
       const moreUrl = safeUrl(o.links && o.links[key]);
@@ -2466,9 +2469,9 @@ function orgFeedBox(it){
 /* Instagram/Xセクション。投稿URLが1件も無ければセクションごと出さない（"" を返す） */
 function orgEmbedSectionHTML(kind, o){
   const isIg = kind === "instagram";
-  const urls = (isIg ? (o.instagram||[]) : (o.x||[])).slice(0,3);
+  const urls = (isIg ? (o.instagram||[]) : (o.x||[])).slice(0,ORG_POSTS_MAX);
   if(!urls.length) return "";
-  // Instagramのみ高さ上限＋下端フェードのカード枠でラップし、3件並びの高さを揃える
+  // Instagramのみ高さ上限＋下端フェードのカード枠でラップし、横に並ぶカードの高さを揃える
   // （依頼範囲。X/xEmbedは対象外でこれまでどおり生の埋め込みのまま） */
   const cardsHtml = urls.map(u => isIg ? igEmbedCardHTML(u) : xEmbed(u)).join("");
   const moreUrl = safeUrl(o.links && o.links[isIg ? "instagram" : "x"]);

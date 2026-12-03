@@ -1253,7 +1253,7 @@ def fetch_orgs(token: str) -> list[dict[str, Any]]:
     for o in orgs:
         org_posts = posts_by_org.get(o["id"], [])
         # 投稿DBの並び順（投稿日降順、fetch_org_postsで確定済み）をそのまま使う。
-        # 表示側（orgEmbedSectionHTML）は先頭3件をslice(0,3)するだけで再ソートしない。
+        # 表示側（orgEmbedSectionHTML）は先頭から ORG_POSTS_MAX 件を取るだけで再ソートしない。
         o["instagram"] = [p["url"] for p in org_posts if p["media"] == "instagram"]
         o["x"] = [p["url"] for p in org_posts if p["media"] == "x"]
 
