@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-04 06:44",
+  "fetched": "2026-12-05 04:51",
   "news": [
     {
       "id": "42b0b4e5-ff5b-81b5-8e6c-cab927ebee0c",
@@ -1276,32 +1276,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "3ee0b4e5-ff5b-812c-91d8-de82b6478220",
-      "title": "【ことひらナイト】第３回こんぴらくご",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-549.html",
-      "summary": "琴平町のナイトコンテンツ企画として、高松らくご愛好会メンバーによる落語やマジックを楽しむイベント。2026年11月28日（土）17:00～18:30、てんてこ舞（表参道）で開催。前売チケットは1,100円（税込、ワンドリンク付き）。",
-      "org": "琴平まるごとNavi / こんぴら観光まちづくり協会",
-      "media": "Webメディア",
-      "date": "2026-10-03",
-      "thumbnail": "assets/thumbs/3ee0b4e5ff5b812c91d8de82b6478220.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3ee0b4e5-ff5b-816c-b1f0-cc0c80ebebb4",
-      "title": "金刀比羅宮表参道 提灯ライトアップ",
-      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026100300000001300",
-      "summary": "琴平町の金刀比羅宮表参道の旧とら丸旅館で、子どもたちの将来の夢が描かれた提灯を使ったライトアップが2日に始まった。点灯は3、4、9～11日の午後6時から同7時まで。",
-      "org": "四国新聞",
-      "media": "新聞",
-      "date": "2026-10-03",
-      "thumbnail": "assets/thumbs/3ee0b4e5ff5b816cb1f0cc0c80ebebb4.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2299,7 +2273,7 @@ window.NOTION_DATA = {
       "url": "https://clskotohira01.peatix.com/",
       "start": "2026-12-05T13:00",
       "end": "2026-12-05T20:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "HAKOBUNEビル",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル",
@@ -2318,7 +2292,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DewCVaYoE_g/",
       "start": "2026-12-05",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "金陵の郷",
       "address": "〒766-0001 香川県仲多度郡琴平町 623",
@@ -2337,7 +2311,7 @@ window.NOTION_DATA = {
       "url": "https://www.kotohirakankou.jp/event/normal-event/entry-519.html",
       "start": "2026-12-05T09:00",
       "end": "2026-12-05T15:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "琴平町役場",
       "address": "〒766-0004 香川県仲多度郡琴平町榎井817-10",
@@ -2356,7 +2330,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/sandosand.stand/p/DfofpSFD2r7/?img_index=1",
       "start": "2026-12-04T17:00",
       "end": "2026-12-04T19:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "Sando Sand. Stand",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル 1F",
