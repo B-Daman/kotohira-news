@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-05 04:51",
+  "fetched": "2026-12-06 05:51",
   "news": [
     {
       "id": "42b0b4e5-ff5b-81b5-8e6c-cab927ebee0c",
@@ -1237,45 +1237,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "3ee0b4e5-ff5b-81ff-82cb-c6a454f89d50",
-      "title": "象郷地区の未来を考える会",
-      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026100400000002500",
-      "summary": "琴平町象郷地区の地域づくりについて考える「象郷地区の未来を考える会」が開催された。住民ら約30人が参加し、講演会やカードゲームを通じて地域課題を共有し、小学校跡地利用など将来のビジョンについて意見交換した。",
-      "org": "四国新聞",
-      "media": "新聞",
-      "date": "2026-10-04",
-      "thumbnail": "assets/thumbs/3ee0b4e5ff5b81ff82cbc6a454f89d50.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3ee0b4e5-ff5b-81c5-87ca-e7895b00e6ff",
-      "title": "帆船「BLUE OCEAN みらいへ」神戸～門司3泊4日体験航海",
-      "url": "https://funeco.jp/news/news-34338/",
-      "summary": "帆船「BLUE OCEAN みらいへ」が2026年11月10日から13日にかけて神戸港から門司港までを航海する3泊4日の体験航海を実施する。高松港で金刀比羅宮を参拝し航海安全を祈願するほか、大三島でも上陸散策が行われる。",
-      "org": "フネコ（Funeco）",
-      "media": "Webメディア",
-      "date": "2026-10-04",
-      "thumbnail": "assets/thumbs/3ee0b4e5ff5b81c587cae7895b00e6ff.jpg",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3ee0b4e5-ff5b-8110-bfd7-f37488ff4b40",
-      "title": "第58回こんぴら石段マラソン（10月4日）開催中止のお知らせ",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/8/12041.html",
-      "summary": "令和8年10月4日に開催予定だったこんぴら石段マラソンが、天候不良等により中止となった。参加費の返金はなく、参加賞は指定時間に金陵の郷で配布される。",
-      "org": "琴平町公式ホームページ",
-      "media": "行政",
-      "date": "2026-10-04",
-      "thumbnail": "assets/thumbs/3ee0b4e5ff5b8110bfd7f37488ff4b40.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2197,7 +2158,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/Dc1NErYmDwA/",
       "start": "2026-12-06T12:00",
       "end": "2026-12-06T14:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "つるや旅館",
       "address": "766-0001 香川県仲多度郡琴平町620",
@@ -2216,7 +2177,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/reel/DgPu3DyyWJ9/",
       "start": "2026-12-06T10:30",
       "end": "2026-12-06T14:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2235,7 +2196,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
       "start": "2026-12-06T09:00",
       "end": "2026-12-06T09:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "嚴魂神社（奥社）",
       "address": "〒766-8501 香川県仲多度郡琴平町892-1（石段1368段目）",
@@ -2254,7 +2215,7 @@ window.NOTION_DATA = {
       "url": "https://www.kotohirakankou.jp/event/normal-event/entry-519.html",
       "start": "2026-12-06T09:00",
       "end": "2026-12-06T16:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "琴平町役場",
       "address": "〒766-0004 香川県仲多度郡琴平町榎井817-10",
@@ -2273,7 +2234,7 @@ window.NOTION_DATA = {
       "url": "https://clskotohira01.peatix.com/",
       "start": "2026-12-05T13:00",
       "end": "2026-12-05T20:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "HAKOBUNEビル",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル",
@@ -2292,7 +2253,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DewCVaYoE_g/",
       "start": "2026-12-05",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "金陵の郷",
       "address": "〒766-0001 香川県仲多度郡琴平町 623",
@@ -2311,7 +2272,7 @@ window.NOTION_DATA = {
       "url": "https://www.kotohirakankou.jp/event/normal-event/entry-519.html",
       "start": "2026-12-05T09:00",
       "end": "2026-12-05T15:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "琴平町役場",
       "address": "〒766-0004 香川県仲多度郡琴平町榎井817-10",
@@ -5311,101 +5272,6 @@ window.NOTION_DATA = {
       "organizer": "琴平町 / なごのキャンパス",
       "calendar": [
         "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3ea0b4e5-ff5b-809c-8fad-e2bdba9724b8",
-      "title": "【定期】琴平町DAOオンラインミーティング",
-      "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
-      "start": "2026-10-06T20:00",
-      "end": "2026-10-06T21:00",
-      "status": "終了",
-      "city": "オンライン",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3ea0b4e5ff5b809c8fade2bdba9724b8.webp",
-      "comment": "琴平町DAOは、町民や、琴平町以外にお住まいの方たちが集まり、情報交換や交流をするコミュニティであり、毎週火曜日に定例会をやっています。 琴平町で動いているプロジェクトや、課題、雑談などについてお話しているので、お気軽に参加してみてください(^^)/",
-      "fee": "0",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3ef0b4e5-ff5b-8009-8dd4-f1500bc5e4e6",
-      "title": "あなたにもできる AI体験会「琴平町のお話を、AIを使って4コマ漫画にしてみよう」",
-      "url": "https://forms.gle/Kv5QqvWUvNZUTxpo7",
-      "start": "2026-10-06T13:30",
-      "end": "2026-10-06T15:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "カフェ 象山",
-      "address": "香川県仲多度郡琴平町榎井553−1",
-      "image": "assets/thumbs/3ef0b4e5ff5b80098dd4f1500bc5e4e6.webp",
-      "comment": "琴平町の地域おこし協力隊 あっきーさんが、毎週行っている無料のAIセミナー。今週は生成AIの基礎から気軽に学べます。",
-      "fee": "0",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8117-a2eb-d1596a54d462",
-      "title": "元気力キープ教室",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-06T11:00",
-      "end": "2026-10-06T11:45",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: ヴィスポことひら / 要予約 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8105-92a1-d17ee3bd502d",
-      "title": "元気力アップ教室",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-06T10:00",
-      "end": "2026-10-06T10:45",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: ヴィスポことひら / 要予約 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8198-8e6b-f328133dfcc3",
-      "title": "指合神事",
-      "url": "https://www.konpira.or.jp/ARCHIVES/ritual/00_annual-festival/article_A.html",
-      "start": "2026-10-06",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 祝舎 / 出典: 金刀比羅宮公式サイト（令和8年年間行事）",
-      "fee": "",
-      "organizer": "金刀比羅宮",
-      "calendar": [
-        "金刀比羅宮"
       ],
       "featured": false
     }
