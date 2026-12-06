@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-06 21:27",
+  "fetched": "2026-12-07 05:52",
   "news": [
     {
       "id": "42e0b4e5-ff5b-81af-9c38-e22e4fa76294",
@@ -1198,58 +1198,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "3f00b4e5-ff5b-8082-a52c-fac813cbf46d",
-      "title": "第4回 台湾夜市 in 琴平",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-282.html",
-      "summary": "台湾グルメ、ステージイベント、コラボ企画などを楽しめるイベント。台湾屋台グルメの出店、電音三太子や二胡の生演奏、台湾観光PRなどが行われる。",
-      "org": "琴平まるごとNavi / こんぴら観光まちづくり協会",
-      "media": "行政",
-      "date": "2026-10-05",
-      "thumbnail": "assets/thumbs/3f00b4e5ff5b8082a52cfac813cbf46d.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3f00b4e5-ff5b-81d8-8476-ceb40ead6557",
-      "title": "第３回こんぴら観光まちづくり検定試験",
-      "url": "https://www.kotohirakankou.jp/news/entry-617.html",
-      "summary": "第３回こんぴら観光まちづくり検定試験の申し込みが10月5日から開始されました。試験は11月29日（日）に実施され、初級・中級の2つの受験級があります。",
-      "org": "琴平まるごとNavi / こんぴら観光まちづくり協会",
-      "media": "Webメディア",
-      "date": "2026-10-05",
-      "thumbnail": "assets/thumbs/3f00b4e5ff5b81d88476ceb40ead6557.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3f00b4e5-ff5b-81ca-9dd6-e645a76b455b",
-      "title": "ことひら表参道に「伝統芸能 猿まわし」が2026年10月9日(金)〜11日(日)に登場するみたい！",
-      "url": "https://www.marugame2.jp/events/131774",
-      "summary": "琴平町のことひら表参道で、神戸モンキーズ劇場などで活躍する「伝統芸能 猿まわし」が開催されます。金刀比羅宮例大祭（お十日）に合わせた3日間のイベントで、毎日10時〜14時にUDON na HOTEL琴平の正面駐車場で随時行われます。",
-      "org": "まるごと・中讃つーしん",
-      "media": "Webメディア",
-      "date": "2026-10-05",
-      "thumbnail": "assets/thumbs/3f00b4e5ff5b81ca9dd6e645a76b455b.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3f00b4e5-ff5b-818c-80fb-ee2a778ef30d",
-      "title": "香川県で最大震度1の地震",
-      "url": "https://www.fnn.jp/articles/-/1126619",
-      "summary": "10月5日7時28分、香川県西部を震源とするマグニチュード3.0の地震があり、丸亀市で最大震度1が観測されました。琴平町を含む複数の市町村で震度1を記録しましたが、津波の心配はありません。",
-      "org": "FNNプライムオンライン",
-      "media": "Webメディア",
-      "date": "2026-10-05",
-      "thumbnail": "assets/thumbs/3f00b4e5ff5b818c80fbee2a778ef30d.jpg",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2152,7 +2100,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DftmqyyBXOD/",
       "start": "2026-12-07T13:30",
       "end": "2026-12-07T16:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "高松市",
       "place": "",
       "address": "",
@@ -2171,7 +2119,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/Dc1NErYmDwA/",
       "start": "2026-12-06T12:00",
       "end": "2026-12-06T14:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "つるや旅館",
       "address": "766-0001 香川県仲多度郡琴平町620",
@@ -2190,7 +2138,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/reel/DgPu3DyyWJ9/",
       "start": "2026-12-06T10:30",
       "end": "2026-12-06T14:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2209,7 +2157,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
       "start": "2026-12-06T09:00",
       "end": "2026-12-06T09:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "嚴魂神社（奥社）",
       "address": "〒766-8501 香川県仲多度郡琴平町892-1（石段1368段目）",
@@ -2228,7 +2176,7 @@ window.NOTION_DATA = {
       "url": "https://www.kotohirakankou.jp/event/normal-event/entry-519.html",
       "start": "2026-12-06T09:00",
       "end": "2026-12-06T16:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "琴平町役場",
       "address": "〒766-0004 香川県仲多度郡琴平町榎井817-10",
@@ -2323,7 +2271,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/sandosand.stand/p/DfHD0r2j_Qy/",
       "start": "2026-12-02T11:00",
       "end": "2026-12-06T16:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "Sando Sand. Stand",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル 1F",
@@ -5266,25 +5214,6 @@ window.NOTION_DATA = {
       "organizer": "",
       "calendar": [
         "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3ea0b4e5-ff5b-8167-899c-f0d3820d9669",
-      "title": "NAGONO LOCAL MEETS「琴平 -KOTOHIRA-」",
-      "url": "https://www.instagram.com/p/Dd20zwGTzfn/",
-      "start": "2026-10-07T18:30",
-      "end": "2026-10-07T20:00",
-      "status": "終了",
-      "city": "名古屋市",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3ea0b4e5ff5b8167899cf0d3820d9669.webp",
-      "comment": "会場: なごのキャンパス（名古屋駅・桜通口から徒歩8分） 琴平との二地域居住・関係人口をテーマにしたトークイベント。琴平バスでつながる全国5都市でのツアー第1回。琴平の最近の変化や挑戦、滞在型ワークと表現活動の取り組みについて紹介される。",
-      "fee": "0",
-      "organizer": "琴平町 / なごのキャンパス",
-      "calendar": [
-        "基本のイベント"
       ],
       "featured": false
     }
