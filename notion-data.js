@@ -1,7 +1,20 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-06 05:51",
+  "fetched": "2026-12-06 21:27",
   "news": [
+    {
+      "id": "42e0b4e5-ff5b-81af-9c38-e22e4fa76294",
+      "title": "“図書館がない町” 琴平町にブックラウンジ誕生 ドリンク片手に本と対話が楽しめる空間に 香川 - KSBニュース",
+      "url": "https://news.ksb.co.jp/article/17110029",
+      "summary": "香川県琴平町の新町商店街に、ブックラウンジ「Side B」がオープンしました。約600冊の本に囲まれた空間でドリンクを片手に読書や対話が楽しめます。運営は新規ビジネス開発の「かける小町」で、ワンドリンク付き2時間1100円から利用できます。",
+      "org": "KSBニュース",
+      "media": "テレビ",
+      "date": "2026-12-06",
+      "thumbnail": "assets/thumbs/42e0b4e5ff5b81af9c38e22e4fa76294.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "42b0b4e5-ff5b-81b5-8e6c-cab927ebee0c",
       "title": "令和8年度　琴平町二十歳のつどいについて - 琴平町公式ホームページ",
