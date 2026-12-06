@@ -1,29 +1,7 @@
 {
-  "generated_date": "2026-12-05",
-  "since": "2026-10-06",
+  "generated_date": "2026-12-06",
+  "since": "2026-10-07",
   "total_events": 1006,
-  "count": 1,
-  "pairs": [
-    {
-      "score": 0.8,
-      "pages": [
-        {
-          "id": "40f0b4e5-ff5b-8105-92a1-d17ee3bd502d",
-          "title": "元気力アップ教室",
-          "start": "2026-10-06",
-          "created": "2026-11-05",
-          "src": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-          "url": "https://app.notion.com/p/40f0b4e5ff5b810592a1d17ee3bd502d"
-        },
-        {
-          "id": "40f0b4e5-ff5b-8117-a2eb-d1596a54d462",
-          "title": "元気力キープ教室",
-          "start": "2026-10-06",
-          "created": "2026-11-05",
-          "src": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-          "url": "https://app.notion.com/p/40f0b4e5ff5b8117a2ebd1596a54d462"
-        }
-      ]
-    }
-  ]
+  "count": 0,
+  "pairs": []
 }
