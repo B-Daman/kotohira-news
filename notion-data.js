@@ -1,7 +1,33 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-07 05:52",
+  "fetched": "2026-12-07 11:49",
   "news": [
+    {
+      "id": "42f0b4e5-ff5b-817b-901d-d1ca6a1f5673",
+      "title": "PENNY LANE クリスマススペシャルディナー",
+      "url": "https://www.instagram.com/p/DgmcQ0UvzCR/",
+      "summary": "PENNY LANEの創業日記念として、栗桜軒の新店舗でクリスマススペシャルディナーを開催。12月24日・25日の2日間、18時30分オープン、19時スタート。ショコラティーがお届けするデザート付き。",
+      "org": "Instagram @tom.kaohken",
+      "media": "Webメディア",
+      "date": "2026-12-07",
+      "thumbnail": "assets/thumbs/42f0b4e5ff5b817b901dd1ca6a1f5673.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "42f0b4e5-ff5b-8158-a7db-c494e5cb9b2c",
+      "title": "愛犬と参拝し、町を歩く。琴平「わん詣」、2027年1月30日・31日に開催",
+      "url": "https://prtimes.jp/main/html/rd/p/000000041.000058432.html",
+      "summary": "愛犬と参拝し、琴平町を歩くイベント「わん詣」が2027年1月30日・31日に開催されます。金陵の郷特別広場を会場に、前年約4,000頭が来場した取組を継続し、犬と人が心地よく過ごせる町づくりを目指しています。",
+      "org": "CarLife Japan プレスリリース",
+      "media": "Webメディア",
+      "date": "2026-12-07",
+      "thumbnail": "assets/thumbs/42f0b4e5ff5b8158a7dbc494e5cb9b2c.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "42e0b4e5-ff5b-81af-9c38-e22e4fa76294",
       "title": "“図書館がない町” 琴平町にブックラウンジ誕生 ドリンク片手に本と対話が楽しめる空間に 香川 - KSBニュース",
@@ -1806,6 +1832,25 @@ window.NOTION_DATA = {
       "organizer": "金刀比羅宮",
       "calendar": [
         "金刀比羅宮"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-81be-814b-ccc09c32e17d",
+      "title": "PENNY LANE クリスマススペシャルディナー",
+      "url": "https://www.instagram.com/p/DgmcQ0UvzCR/",
+      "start": "2026-12-24T18:30",
+      "end": "2026-12-25",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "assets/thumbs/42f0b4e5ff5b81be814bccc09c32e17d.webp",
+      "comment": "会場: 琴平町223（栗桜軒新店舗） PENNY LANEの創業日記念として、栗桜軒の新店舗でクリスマススペシャルディナーを開催。12月24日・25日の2日間、18時30分オープン、19時スタート。ショコラティーがお届けするデザート付き。",
+      "fee": "8800",
+      "organizer": "PENNY LANE / 栗桜軒",
+      "calendar": [
+        "基本のイベント"
       ],
       "featured": false
     },
@@ -5431,19 +5476,19 @@ window.NOTION_DATA = {
         "🏷 その他"
       ],
       "image": "assets/thumbs/4ef0b4e5ff5b836a8eb2816c13b0f247.webp",
-      "imageKey": "0d957efc6122",
-      "month": "2026-11",
+      "imageKey": "c5c1f2fdd9c0",
+      "month": "2026-12",
       "instagram": "https://www.instagram.com/kotori.kotohira/",
       "x": "https://x.com/kotori_kotohira",
       "facebook": "",
       "threads": "https://www.threads.com/@kotori.kotohira",
       "hp": "https://www.kotori-japan.com/",
-      "sourcePost": "https://www.instagram.com/p/DfRmIixzgIT/",
+      "sourcePost": "https://www.instagram.com/p/Dgjw9LiN3gc/",
       "map": "https://maps.app.goo.gl/ZYGeM7G3zC6kcck67",
       "address": "香川県仲多度郡琴平町720−15",
       "note": "",
       "show": true,
-      "updated": "2026-11-07"
+      "updated": "2026-12-07"
     },
     {
       "id": "dff0b4e5-ff5b-8342-9f87-0151f43c31b6",
@@ -5589,6 +5634,7 @@ window.NOTION_DATA = {
         "facebook": ""
       },
       "instagram": [
+        "https://www.instagram.com/p/Dgi7OthEQYD/",
         "https://www.instagram.com/p/DgeHWoBkyVa/",
         "https://www.instagram.com/p/DgXlgXqmMj4/",
         "https://www.instagram.com/p/DgSLyRKGGRv/?img_index=1",
