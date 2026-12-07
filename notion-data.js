@@ -1,7 +1,20 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-07 11:49",
+  "fetched": "2026-12-07 23:04",
   "news": [
+    {
+      "id": "42f0b4e5-ff5b-81d0-be2a-eafbf063270a",
+      "title": "ことひら English Kickoff セレモニー - 琴平町公式ホームページ",
+      "url": "https://www.town.kotohira.kagawa.jp/soshiki/27/12237.html",
+      "summary": "琴平町が実施する「All Kotohira English Project」のキックオフイベント。町長による英語教育宣言、パックンマックンによる英語・国際交流・異文化理解をテーマとした講演が行われる。",
+      "org": "琴平町公式ホームページ",
+      "media": "行政",
+      "date": "2026-12-07",
+      "thumbnail": "assets/thumbs/42f0b4e5ff5b81d0be2aeafbf063270a.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "42f0b4e5-ff5b-817b-901d-d1ca6a1f5673",
       "title": "PENNY LANE クリスマススペシャルディナー",
@@ -1266,6 +1279,44 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "42f0b4e5-ff5b-8158-a339-c54923758adf",
+      "title": "月次祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-03-06T09:00",
+      "end": "2027-03-06T09:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "嚴魂神社（奥社）",
+      "address": "〒766-8501 香川県仲多度郡琴平町892-1（石段1368段目）",
+      "image": "",
+      "comment": "毎月1・6・10・26日に斎行 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-8144-b03c-d4ceace301e4",
+      "title": "月次祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-03-01T09:00",
+      "end": "2027-03-01T09:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "金刀比羅宮（御本宮）",
+      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
+      "image": "",
+      "comment": "毎月1・6・10・26日に斎行 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
+      ],
+      "featured": false
+    },
+    {
       "id": "4260b4e5-ff5b-81c5-85ce-e4163ee366c7",
       "title": "月次祭",
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
@@ -1492,6 +1543,26 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": true
+    },
+    {
+      "id": "42f0b4e5-ff5b-8132-8818-c28a1d695c01",
+      "title": "ことひら English Kickoff セレモニー - 琴平町公式ホームページ",
+      "url": "https://www.town.kotohira.kagawa.jp/soshiki/27/12237.html",
+      "start": "2027-01-17T13:00",
+      "end": "2027-01-17T15:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "琴平町文化会館",
+      "address": "香川県仲多度郡琴平町758-1",
+      "image": "assets/thumbs/42f0b4e5ff5b81328818c28a1d695c01.webp",
+      "comment": "会場: 琴平町文化会館 大ホール 琴平町が実施する「All Kotohira English Project」のキックオフイベント。町長による英語教育宣言、パックンマックンによる英語・国際交流・異文化理解をテーマとした講演が行われる。",
+      "fee": "0",
+      "organizer": "琴平町（生涯学習課・企画防災課）",
+      "calendar": [
+        "基本のイベント",
+        "こんぴらカレンダー"
+      ],
+      "featured": false
     },
     {
       "id": "42a0b4e5-ff5b-81b2-bda5-e018a8481a8c",
@@ -1779,6 +1850,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "42f0b4e5-ff5b-81b0-9fcf-d80bb8df3a72",
+      "title": "ごみ収集はありません",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-31",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "備考: 12月31日〜1月3日 / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
       "id": "3ea0b4e5-ff5b-8088-a386-c4de0821fba8",
       "title": "【定期】琴平町DAOオンラインミーティング",
       "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
@@ -1794,6 +1884,82 @@ window.NOTION_DATA = {
       "organizer": "",
       "calendar": [
         "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-812a-a806-cbc50314aeff",
+      "title": "可燃ごみ臨時収集あり",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-29",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "備考: 火・金曜日収集地区のみ / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-8170-b4af-e2cc5272c3f9",
+      "title": "不燃ごみ臨時収集あり",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-28",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "備考: 第2・第4月曜日収集地区のみ / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-81cd-8b51-ea197b1f2d74",
+      "title": "可燃ごみ臨時収集あり",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-28",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "備考: 月・木曜日収集地区のみ / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-8160-ae61-f01440b7c8e2",
+      "title": "御用納め",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-28",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "備考: 年始は1月4日から開庁 / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
       ],
       "featured": false
     },
@@ -1817,6 +1983,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "42f0b4e5-ff5b-818e-adce-e5fd22041af2",
+      "title": "こんぴら朝市",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-27T09:00",
+      "end": "2026-12-27T12:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "assets/manual/konpira_asaichi.webp",
+      "comment": "場所: 一之橋公園 / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
       "id": "40f0b4e5-ff5b-8162-90d6-cb690422e82d",
       "title": "月次祭",
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
@@ -1832,6 +2017,25 @@ window.NOTION_DATA = {
       "organizer": "金刀比羅宮",
       "calendar": [
         "金刀比羅宮"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-8101-8c42-c6d859aa8a5a",
+      "title": "バランスの美男美女",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-25T10:00",
+      "end": "2026-12-25T11:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
       ],
       "featured": false
     },
@@ -1855,6 +2059,82 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "42f0b4e5-ff5b-8151-8e7c-c5aa2168a7c4",
+      "title": "ほっとひといき琴平",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-24T10:30",
+      "end": "2026-12-24T11:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-818d-b5ca-e7fd15e5e7b9",
+      "title": "障がい者・児生活支援相談",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-24T09:00",
+      "end": "2026-12-24T12:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-81bb-a11b-ccd4b404d2ad",
+      "title": "おれんじカフェ「わ」",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-23T13:30",
+      "end": "2026-12-23T15:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 楽集館 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-81c2-80f3-f1905cd68ae0",
+      "title": "スマホサロン",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-23T09:00",
+      "end": "2026-12-23T11:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
       "id": "3ea0b4e5-ff5b-8072-acf2-d4ffb938904e",
       "title": "【定期】琴平町DAOオンラインミーティング",
       "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
@@ -1870,6 +2150,44 @@ window.NOTION_DATA = {
       "organizer": "",
       "calendar": [
         "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-81a5-8aa6-daa7c50d046d",
+      "title": "ピヨピヨ広場 ことばと子育て相談",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-22T10:00",
+      "end": "2026-12-22T16:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: ふれあい交流館 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-8138-a6e5-d28442636125",
+      "title": "頭の美男美女",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-21T10:00",
+      "end": "2026-12-21T11:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
       ],
       "featured": false
     },
@@ -1907,7 +2225,8 @@ window.NOTION_DATA = {
       "fee": "0",
       "organizer": "琴平町教育委員会 生涯学習課",
       "calendar": [
-        "基本のイベント"
+        "基本のイベント",
+        "こんぴらカレンダー"
       ],
       "featured": false
     },
@@ -1931,6 +2250,25 @@ window.NOTION_DATA = {
       "featured": true
     },
     {
+      "id": "42f0b4e5-ff5b-817d-86b5-c74d6351502c",
+      "title": "弁護士相談",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-18T13:00",
+      "end": "2026-12-18T15:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 地域福祉ステーション / 要予約 / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
       "id": "4280b4e5-ff5b-818d-ad50-e0a7cef66c88",
       "title": "第19回「ユルッと楽しく着付けレッスン」",
       "url": "https://www.instagram.com/p/DgTT4HMgkaZ/",
@@ -1946,6 +2284,82 @@ window.NOTION_DATA = {
       "organizer": "つるや旅館、こんぴら路地裏着物レンタル藤田屋",
       "calendar": [
         "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-8173-8969-c08ebaf0e0ed",
+      "title": "3歳児健診",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-17T14:15",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 四国こどもとおとなの医療センター / 時間: 14:15〜14:40受付 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-8162-9031-fcd346cecf8a",
+      "title": "1歳6か月児健診",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-17T13:15",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 四国こどもとおとなの医療センター / 時間: 13:15〜13:40受付 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-81ea-93b9-c75ed4c1fa2c",
+      "title": "ほっとひといき琴平",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-17T10:30",
+      "end": "2026-12-17T11:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-8166-8645-e4977651715b",
+      "title": "特設人権相談",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-17T09:00",
+      "end": "2026-12-17T12:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
       ],
       "featured": false
     },
@@ -1969,6 +2383,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "42f0b4e5-ff5b-81ff-902c-d92ca14ce600",
+      "title": "おれんじカフェ「わ」",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-15T13:30",
+      "end": "2026-12-15T15:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 楽集館 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
       "id": "41e0b4e5-ff5b-81f1-a644-c5948c5437f2",
       "title": "今年はどっちが強い？琴平高校で剣道部VSなぎなた部「異種武道大会」",
       "url": "https://topics.smt.docomo.ne.jp/article/ksb/region/ksb-17068383",
@@ -1984,6 +2417,25 @@ window.NOTION_DATA = {
       "organizer": "琴平高校",
       "calendar": [
         "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-8183-a883-ce95e70cf934",
+      "title": "動きの美男美女",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-15T10:00",
+      "end": "2026-12-15T11:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
       ],
       "featured": false
     },
@@ -2018,6 +2470,25 @@ window.NOTION_DATA = {
       "address": "〒766-0006 香川県仲多度郡琴平町上櫛梨241",
       "image": "assets/thumbs/4210b4e5ff5b805989a1f6cf2dd356d9.webp",
       "comment": "",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-8195-9e58-ee53268dc5b2",
+      "title": "こんぴら朝市",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-13T09:00",
+      "end": "2026-12-13T12:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "assets/manual/konpira_asaichi.webp",
+      "comment": "場所: 一之橋公園 / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
       "fee": "",
       "organizer": "",
       "calendar": [
@@ -2083,6 +2554,101 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "42f0b4e5-ff5b-81bd-9d52-c054108be323",
+      "title": "琴中図書館一般開放",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-12T10:00",
+      "end": "2026-12-12T15:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 琴平中学校 / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-8176-848f-e4c708d9e720",
+      "title": "ボッチャ同好会",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-10T13:30",
+      "end": "2026-12-10T15:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-814c-b752-c483dd2836ba",
+      "title": "成年後見相談",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-10T13:00",
+      "end": "2026-12-10T15:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 地域福祉ステーション / 要予約 / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-81bb-997e-d2c4afd9d220",
+      "title": "ほっとひといき琴平",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-10T10:30",
+      "end": "2026-12-10T11:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-81ad-bdd4-ec326b06092a",
+      "title": "姿勢の美男美女",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-10T10:00",
+      "end": "2026-12-10T11:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
       "id": "4260b4e5-ff5b-8022-8696-c0d02d0b142e",
       "title": "12/10 こんぴら十帖",
       "url": "https://www.instagram.com/p/DgRpBxYpD3M/",
@@ -2121,6 +2687,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "42f0b4e5-ff5b-8177-9e18-dd85f1dcad92",
+      "title": "交通事故相談",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-09T10:00",
+      "end": "2026-12-09T15:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 要予約 / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
       "id": "3ea0b4e5-ff5b-8025-ad52-e893b25290c4",
       "title": "【定期】琴平町DAOオンラインミーティング",
       "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
@@ -2136,6 +2721,44 @@ window.NOTION_DATA = {
       "organizer": "",
       "calendar": [
         "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-8110-8633-cc23fff3304c",
+      "title": "行政相談",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-08T10:00",
+      "end": "2026-12-08T12:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-81df-b496-e1f9d92a3cae",
+      "title": "親子のわんわん教室",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-08T09:30",
+      "end": "2026-12-08T11:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: ふれあい交流館 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
       ],
       "featured": false
     },
@@ -2230,7 +2853,8 @@ window.NOTION_DATA = {
       "fee": "",
       "organizer": "ことひら社協",
       "calendar": [
-        "基本のイベント"
+        "基本のイベント",
+        "こんぴらカレンダー"
       ],
       "featured": false
     },
@@ -2287,7 +2911,8 @@ window.NOTION_DATA = {
       "fee": "",
       "organizer": "ことひら社協",
       "calendar": [
-        "基本のイベント"
+        "基本のイベント",
+        "こんぴらカレンダー"
       ],
       "featured": false
     },
@@ -2307,6 +2932,25 @@ window.NOTION_DATA = {
       "organizer": "Sando Sand. Stand",
       "calendar": [
         "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-81c0-ad04-dfad1e911311",
+      "title": "ほっとひといき琴平",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-03T10:30",
+      "end": "2026-12-03T11:30",
+      "status": "終了",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
       ],
       "featured": false
     },
@@ -2364,6 +3008,44 @@ window.NOTION_DATA = {
       "organizer": "",
       "calendar": [
         "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-81fc-b513-ed63ef864bf9",
+      "title": "元気力キープ教室",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-01T11:00",
+      "end": "2026-12-01T11:45",
+      "status": "終了",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "【要確認】誌面の読み取りに自信がない行 場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "42f0b4e5-ff5b-81e5-8aab-e0be1ba75507",
+      "title": "元気力アップ教室",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+      "start": "2026-12-01T10:00",
+      "end": "2026-12-01T10:45",
+      "status": "終了",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
+      "fee": "",
+      "organizer": "",
+      "calendar": [
+        "こんぴらカレンダー"
       ],
       "featured": false
     },
