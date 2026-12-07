@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-29T07:30:28+09:00",
+ "generated": "2026-12-07T14:10:29+09:00",
  "apply": true,
  "days": 90,
  "window": {
-  "from": "2026-11-29",
-  "to": "2027-02-27"
+  "from": "2026-12-07",
+  "to": "2027-03-07"
  },
  "ics_events": 117,
  "ics_rows": 25,
- "notion_rows": 57,
+ "notion_rows": 78,
  "counts": {
   "created": 2,
   "new": 0,
@@ -21,32 +21,6 @@
   "place_pending": 0
  },
  "rows": [
-  {
-   "date": "2026-12-01",
-   "title": "月次祭",
-   "start": "09:00",
-   "end": "09:30",
-   "location": "御本宮・三穂津姫社・旭社・金刀比羅本教総本部",
-   "notion_id": "40f0b4e5-ff5b-8166-9fe1-fd1782847f91",
-   "notion_title": "月次祭",
-   "fills": [],
-   "reason": "exact",
-   "status": "ok",
-   "notion_start": "09:00"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "月次祭",
-   "start": "09:00",
-   "end": "09:30",
-   "location": "厳魂神社（奥社）・金刀比羅本教総本部",
-   "notion_id": "40f0b4e5-ff5b-8115-8bb3-fe9279e1987b",
-   "notion_title": "月次祭",
-   "fills": [],
-   "reason": "exact",
-   "status": "ok",
-   "notion_start": "09:00"
-  },
   {
    "date": "2026-12-10",
    "title": "月次祭",
@@ -326,14 +300,12 @@
    "start": "10:00",
    "end": "10:30",
    "location": "金刀比羅宮 御本宮",
-   "notion_id": null,
-   "notion_title": null,
-   "fills": [
-    "開催場所 金刀比羅宮（御本宮）"
-   ],
-   "reason": null,
-   "status": "created",
-   "page_url": "https://app.notion.com/p/4260b4e5ff5b81abaf21cf9ad797023c"
+   "notion_id": "4260b4e5-ff5b-81ab-af21-cf9ad797023c",
+   "notion_title": "天長祭",
+   "fills": [],
+   "reason": "exact",
+   "status": "ok",
+   "notion_start": "10:00"
   },
   {
    "date": "2027-02-26",
@@ -341,6 +313,19 @@
    "start": "09:00",
    "end": "09:30",
    "location": "御本宮・白峰神社",
+   "notion_id": "4260b4e5-ff5b-81c5-85ce-e4163ee366c7",
+   "notion_title": "月次祭",
+   "fills": [],
+   "reason": "exact",
+   "status": "ok",
+   "notion_start": "09:00"
+  },
+  {
+   "date": "2027-03-01",
+   "title": "月次祭",
+   "start": "09:00",
+   "end": "09:30",
+   "location": "御本宮・三穂津姫社・旭社・金刀比羅本教総本部",
    "notion_id": null,
    "notion_title": null,
    "fills": [
@@ -348,7 +333,22 @@
    ],
    "reason": null,
    "status": "created",
-   "page_url": "https://app.notion.com/p/4260b4e5ff5b81c585cee4163ee366c7"
+   "page_url": "https://app.notion.com/p/42f0b4e5ff5b8144b03cd4ceace301e4"
+  },
+  {
+   "date": "2027-03-06",
+   "title": "月次祭",
+   "start": "09:00",
+   "end": "09:30",
+   "location": "厳魂神社（奥社）・金刀比羅本教総本部",
+   "notion_id": null,
+   "notion_title": null,
+   "fills": [
+    "開催場所 嚴魂神社（奥社）"
+   ],
+   "reason": null,
+   "status": "created",
+   "page_url": "https://app.notion.com/p/42f0b4e5ff5b8158a339c54923758adf"
   }
  ]
 }
