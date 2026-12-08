@@ -1,7 +1,50 @@
 {
-  "generated_date": "2026-12-07",
-  "since": "2026-10-08",
-  "total_events": 1007,
-  "count": 0,
-  "pairs": []
+  "generated_date": "2026-12-08",
+  "since": "2026-10-09",
+  "total_events": 1042,
+  "count": 2,
+  "pairs": [
+    {
+      "score": 0.8,
+      "pages": [
+        {
+          "id": "42f0b4e5-ff5b-81e5-8aab-e0be1ba75507",
+          "title": "元気力アップ教室",
+          "start": "2026-12-01",
+          "created": "2026-12-07",
+          "src": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+          "url": "https://app.notion.com/p/42f0b4e5ff5b81e58aabe0be1ba75507"
+        },
+        {
+          "id": "42f0b4e5-ff5b-81fc-b513-ed63ef864bf9",
+          "title": "元気力キープ教室",
+          "start": "2026-12-01",
+          "created": "2026-12-07",
+          "src": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+          "url": "https://app.notion.com/p/42f0b4e5ff5b81fcb513ed63ef864bf9"
+        }
+      ]
+    },
+    {
+      "score": 0.9,
+      "pages": [
+        {
+          "id": "42f0b4e5-ff5b-8170-b4af-e2cc5272c3f9",
+          "title": "不燃ごみ臨時収集あり",
+          "start": "2026-12-28",
+          "created": "2026-12-07",
+          "src": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+          "url": "https://app.notion.com/p/42f0b4e5ff5b8170b4afe2cc5272c3f9"
+        },
+        {
+          "id": "42f0b4e5-ff5b-81cd-8b51-ea197b1f2d74",
+          "title": "可燃ごみ臨時収集あり",
+          "start": "2026-12-28",
+          "created": "2026-12-07",
+          "src": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
+          "url": "https://app.notion.com/p/42f0b4e5ff5b81cd8b51ea197b1f2d74"
+        }
+      ]
+    }
+  ]
 }

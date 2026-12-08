@@ -1,7 +1,20 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-07 23:04",
+  "fetched": "2026-12-08 12:44",
   "news": [
+    {
+      "id": "42f0b4e5-ff5b-81a1-89f2-c83dd887de00",
+      "title": "「未」の絵馬や新デザインのお守りなど 正月に向け金刀比羅宮が新しい授与品をお披露目 香川・琴平町 - KSBニュース",
+      "url": "https://news.ksb.co.jp/article/17111249",
+      "summary": "香川県琴平町の金刀比羅宮が、正月に向けて新年用の絵馬や新デザインのお守り、御朱印紙などを公開しました。2027年の干支「未」をあしらった土鈴や絵馬、レース生地にリデザインされた「良縁結び守り」などが用意されています。",
+      "org": "KSBニュース",
+      "media": "テレビ",
+      "date": "2026-12-07",
+      "thumbnail": "assets/thumbs/42f0b4e5ff5b81a189f2c83dd887de00.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "42f0b4e5-ff5b-81d0-be2a-eafbf063270a",
       "title": "ことひら English Kickoff セレモニー - 琴平町公式ホームページ",
@@ -1224,19 +1237,6 @@ window.NOTION_DATA = {
       "pickup": false,
       "show": true,
       "thumbGeneric": true
-    },
-    {
-      "id": "3f10b4e5-ff5b-80f8-8655-d7e4be1bb333",
-      "title": "観光地ではなく、\"友達ができる町\"でありたい。挑戦を繰り返すバス会社社長が語る、地域再生の本音【琴平バス株式会社 楠木泰二朗 × LoLLL株式会社 森健志郎】",
-      "url": "https://www.youtube.com/watch?v=HtY95C2mp9o",
-      "summary": "「地域の未来をつくる存在になるためには、何から始めればいいのか。」 続く後編では、琴平町が抱える構造的な課題を解決するための具体的なアクションに迫ります。 年間約200万人以上が訪れる琴平町ですが、実は観光客の8割が日帰りで、滞在時間はわずか2時間。地域にお金が落ちないという構造的な課題がありました。 そこから脱却するため、デジタルノマドをターゲットにしたコワーキング＆ホステル「コトリ」の運営や、地域の足を守るAIオンデマンド交通「琴平mobi」など、これまでの常識にとらわれない独自のアプローチを次々と展開していきます。 「日帰り観光だけでは、地域に豊かさが残りにくい。宿泊を促し、旅の中に『余白』を作ることで地域に友達を作ってもらう」 「都市部だと小石を投げてもさざ波しか立たないが、琴平の規模なら小石を投げたら大波がやってくる」 「最初から大きな存在を目指すのではなく、小さなチャレンジを繰り返した結果として、地域の未来をつくる会社になっている」 一生に一度ではなく、何度も訪れたくなる関係人口の創出。 コンパクトな町の規模を活かし、長期目線で地域の未来を切り拓くための、地域と企業の新しい関係性に迫ります。",
-      "org": "",
-      "media": "",
-      "date": "2026-10-06",
-      "thumbnail": "assets/thumbs/3f10b4e5ff5b80f88655d7e4be1bb333.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2711,7 +2711,7 @@ window.NOTION_DATA = {
       "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
       "start": "2026-12-08T20:00",
       "end": "2026-12-08T21:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "オンライン",
       "place": "",
       "address": "",
@@ -2730,7 +2730,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-08T10:00",
       "end": "2026-12-08T12:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2749,7 +2749,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-08T09:30",
       "end": "2026-12-08T11:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2768,7 +2768,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DftmqyyBXOD/",
       "start": "2026-12-07T13:30",
       "end": "2026-12-07T16:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "高松市",
       "place": "",
       "address": "",
@@ -5848,101 +5848,6 @@ window.NOTION_DATA = {
         "金刀比羅宮"
       ],
       "featured": true
-    },
-    {
-      "id": "40f0b4e5-ff5b-815e-a97f-f5dcda814db2",
-      "title": "胃がん検診",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-09T08:15",
-      "end": "2026-10-09T11:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 要予約 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-81da-9edd-c1d382baf0ae",
-      "title": "歯医者さんの講演会",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-08T14:00",
-      "end": "2026-10-08T15:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 要予約 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8156-b335-e25045abfb23",
-      "title": "ボッチャ同好会",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-08T13:30",
-      "end": "2026-10-08T15:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-819f-88db-edb865ee4a1f",
-      "title": "成年後見相談",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-08T13:00",
-      "end": "2026-10-08T15:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 地域福祉ステーション / 要予約 / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-819a-b6a1-dbc7e4e795dd",
-      "title": "ほっとひといき琴平",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-08T10:30",
-      "end": "2026-10-08T11:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
