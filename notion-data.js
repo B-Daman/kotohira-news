@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-08 12:44",
+  "fetched": "2026-12-09 00:49",
   "news": [
     {
       "id": "42f0b4e5-ff5b-81a1-89f2-c83dd887de00",
@@ -1197,46 +1197,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "3f20b4e5-ff5b-818c-98f0-f748865e7b37",
-      "title": "【限定40枠】金刀比羅宮参道365段　石段オーナー権",
-      "url": "https://tokken.alyawmu.com/product/bbe7c1de-2c0c-4af6-9754-ed3bf9fac3e9",
-      "summary": "金刀比羅宮参道の石段1〜365段から希望番号を選択し、個人名または法人名を5年間掲示できる記名権の販売。限定40枠。申込期間は2026年10月7日〜11月20日。",
-      "org": "TOKKEN",
-      "media": "Webメディア",
-      "date": "2026-10-07T12:00",
-      "thumbnail": "assets/thumbs/3f20b4e5ff5b818c98f0f748865e7b37.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3f20b4e5-ff5b-813c-a317-e9878f47e9a3",
-      "title": "三豊ドリームカーフェスタ2026（ことひら会場）",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-619.html",
-      "summary": "全国から集まったスーパーカーが琴平に終結するイベント。朝9時に高瀬自動車学校をスタートして中西讃地域を周遊した後、琴平小学校に到着。琴平到着時間は未定。",
-      "org": "琴平まるごとNavi / こんぴら観光まちづくり協会",
-      "media": "Webメディア",
-      "date": "2026-10-07",
-      "thumbnail": "assets/thumbs/3f20b4e5ff5b813ca317e9878f47e9a3.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3f10b4e5-ff5b-81f6-a200-eb062d99568c",
-      "title": "金刀比羅宮例大祭",
-      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026100700000002800",
-      "summary": "金刀比羅宮（琴平町）の例大祭が9日から11日まで開催される。10日夜には「みこし渡御」が行われるほか、舞の奉納などの行事が催される。",
-      "org": "四国新聞",
-      "media": "新聞",
-      "date": "2026-10-07",
-      "thumbnail": "assets/thumbs/3f10b4e5ff5b81f6a200eb062d99568c.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true,
-      "thumbGeneric": true
     }
   ],
   "events": [
@@ -2573,6 +2533,44 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4300b4e5-ff5b-8015-9146-c3f23b4d65ef",
+      "title": "Kotori Community Dinner -OKAWARI- コミュニティディナー",
+      "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
+      "start": "2026-12-11T19:00",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/4300b4e5ff5b80159146c3f23b4d65ef.webp",
+      "comment": "会場: コトリ コワーキング＆ホステル琴平 ラウンジ 琴平町のコトリ コワーキング＆ホステル琴平 ラウンジで毎週火〜金に開催されるコミュニティディナー。旅人と地域の人が同じ食卓を囲む交流の場です。大皿のおかずを取り分け、ご飯はおひつからおかわり自由。予約はViatorから。",
+      "fee": "1100",
+      "organizer": "琴平デジタル町民（コトリ コワーキング＆ホステル琴平）",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4300b4e5-ff5b-80b6-abfd-f3f85af0d21f",
+      "title": "Kotori Community Dinner -OKAWARI- コミュニティディナー",
+      "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
+      "start": "2026-12-10T19:00",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/4300b4e5ff5b80b6abfdf3f85af0d21f.webp",
+      "comment": "会場: コトリ コワーキング＆ホステル琴平 ラウンジ 琴平町のコトリ コワーキング＆ホステル琴平 ラウンジで毎週火〜金に開催されるコミュニティディナー。旅人と地域の人が同じ食卓を囲む交流の場です。大皿のおかずを取り分け、ご飯はおひつからおかわり自由。予約はViatorから。",
+      "fee": "1100",
+      "organizer": "琴平デジタル町民（コトリ コワーキング＆ホステル琴平）",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "42f0b4e5-ff5b-8176-848f-e4c708d9e720",
       "title": "ボッチャ同好会",
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
@@ -2687,12 +2685,31 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4300b4e5-ff5b-805f-868b-d10f1c374816",
+      "title": "Kotori Community Dinner -OKAWARI- コミュニティディナー",
+      "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
+      "start": "2026-12-09T19:00",
+      "end": "",
+      "status": "実施中",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/4300b4e5ff5b805f868bd10f1c374816.webp",
+      "comment": "会場: コトリ コワーキング＆ホステル琴平 ラウンジ 琴平町のコトリ コワーキング＆ホステル琴平 ラウンジで毎週火〜金に開催されるコミュニティディナー。旅人と地域の人が同じ食卓を囲む交流の場です。大皿のおかずを取り分け、ご飯はおひつからおかわり自由。予約はViatorから。",
+      "fee": "1100",
+      "organizer": "琴平デジタル町民（コトリ コワーキング＆ホステル琴平）",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "42f0b4e5-ff5b-8177-9e18-dd85f1dcad92",
       "title": "交通事故相談",
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-09T10:00",
       "end": "2026-12-09T15:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2711,7 +2728,7 @@ window.NOTION_DATA = {
       "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
       "start": "2026-12-08T20:00",
       "end": "2026-12-08T21:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "オンライン",
       "place": "",
       "address": "",
@@ -2725,12 +2742,31 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4300b4e5-ff5b-8160-8b14-d9667975f6a4",
+      "title": "Kotori Community Dinner -OKAWARI- コミュニティディナー",
+      "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
+      "start": "2026-12-08T19:00",
+      "end": "",
+      "status": "終了",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/4300b4e5ff5b81608b14d9667975f6a4.webp",
+      "comment": "会場: コトリ コワーキング＆ホステル琴平 ラウンジ 琴平町のコトリ コワーキング＆ホステル琴平 ラウンジで毎週火〜金に開催されるコミュニティディナー。旅人と地域の人が同じ食卓を囲む交流の場です。大皿のおかずを取り分け、ご飯はおひつからおかわり自由。予約はViatorから。",
+      "fee": "1100",
+      "organizer": "琴平デジタル町民（コトリ コワーキング＆ホステル琴平）",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "42f0b4e5-ff5b-8110-8633-cc23fff3304c",
       "title": "行政相談",
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-08T10:00",
       "end": "2026-12-08T12:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2749,7 +2785,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-08T09:30",
       "end": "2026-12-08T11:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -5789,65 +5825,6 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": false
-    },
-    {
-      "id": "3db0b4e5-ff5b-8060-9e12-c8bb3853479d",
-      "title": "台湾文化 × 台湾華語 ミニ講座 第3回 旅行で使える台湾華語",
-      "url": "https://www.instagram.com/p/DdIohwNhWd6/",
-      "start": "2026-10-09T18:00",
-      "end": "2026-10-09T19:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "コトリ コワーキング＆ホステル 琴平",
-      "address": "香川県仲多度郡琴平町720−15",
-      "image": "assets/thumbs/3db0b4e5ff5b80609e12c8bb3853479d.webp",
-      "comment": "台湾出身の琴平町地域おこし協力隊 ケリーが主催する台湾文化・台湾華語の3回連続講座。言葉・食文化・旅行用語を学ぶ内容。会場はKOTORI。",
-      "fee": "0",
-      "organizer": "琴平町地域おこし協力隊ケリー",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3ef0b4e5-ff5b-8171-a9bb-fe6b3992af7d",
-      "title": "例大祭 宵宮祭（御本宮）",
-      "url": "https://www.konpira.or.jp/QR/02/a.html",
-      "start": "2026-10-09T16:00",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "金刀比羅宮（御本宮）",
-      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
-      "image": "",
-      "comment": "金刀比羅宮例大祭の初日。お祭の前日を「宵宮」といい、この日に斎行する祭典。八少女舞を奏進。会場：御本宮",
-      "fee": "0",
-      "organizer": "金刀比羅宮",
-      "calendar": [
-        "基本のイベント",
-        "金刀比羅宮"
-      ],
-      "featured": true
-    },
-    {
-      "id": "3eb0b4e5-ff5b-810c-be8e-f5dd83b3f133",
-      "title": "令和8年 金刀比羅宮例大祭",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/8/12045.html",
-      "start": "2026-10-09T16:00",
-      "end": "2026-10-12T00:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "金刀比羅宮（御本宮）",
-      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
-      "image": "assets/thumbs/3eb0b4e5ff5b810cbe8ef5dd83b3f133.webp",
-      "comment": "会場: 金刀比羅宮 令和8年10月9日(金曜日)から11日(日曜日)まで、金刀比羅宮例大祭が開催されます。例大祭期間中は、奉納行事や奉納演奏、こんぴら舩々おどりなど、さまざまな行事が行われます。",
-      "fee": "0",
-      "organizer": "金刀比羅宮",
-      "calendar": [
-        "基本のイベント",
-        "金刀比羅宮"
-      ],
-      "featured": true
     }
   ],
   "campaigns": [
