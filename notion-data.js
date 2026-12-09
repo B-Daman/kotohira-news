@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-09 15:02",
+  "fetched": "2026-12-10 06:34",
   "news": [
     {
       "id": "42f0b4e5-ff5b-81a1-89f2-c83dd887de00",
@@ -1144,59 +1144,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "3f40b4e5-ff5b-8164-90b0-d55297d7e2dc",
-      "title": "高付加価値NFT販売事業「石段オーナー権利」第一弾完売のお知らせ",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/2/12076.html",
-      "summary": "琴平町が実施していた高付加価値NFT販売事業「石段オーナー権利」の第一弾が、10月7日の申込受付開始から予定枠40枠に達し、本日受付を終了した。第二弾の実施に向けて検討が進められている。",
-      "org": "琴平町公式ホームページ",
-      "media": "行政",
-      "date": "2026-10-08",
-      "thumbnail": "assets/thumbs/3f40b4e5ff5b816490b0d55297d7e2dc.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3f30b4e5-ff5b-810e-b3a1-f68e5b89dfdb",
-      "title": "高松琴平電気鉄道、新型車「2000形」導入",
-      "url": "https://www.sanyonews.jp/article/2001631",
-      "summary": "高松琴平電気鉄道が新型車「2000形」を導入した。瀬戸内海や空をイメージした鮮やかな青色を基調としたデザインで、2編成計4両が琴平線と長尾線を走る。66年ぶりの新型車導入である。",
-      "org": "山陽新聞デジタル",
-      "media": "新聞",
-      "date": "2026-10-08",
-      "thumbnail": "assets/thumbs/3f30b4e5ff5b810eb3a1f68e5b89dfdb.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3f30b4e5-ff5b-8165-9609-f93f061b1715",
-      "title": "令和8年度職員採用試験　高校卒業程度（第1次試験）の合格者について",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/4/12072.html",
-      "summary": "琴平町が令和8年9月20日に実施した職員採用試験（高校卒業程度）の第1次試験合格者を発表した。一般行政、一般行政（障がい者）、建築、技能労務（清掃）の区分で合格者を決定した。",
-      "org": "琴平町公式ホームページ",
-      "media": "行政",
-      "date": "2026-10-08",
-      "thumbnail": "assets/thumbs/3f30b4e5ff5b81659609f93f061b1715.png",
-      "duplicate": false,
-      "pickup": false,
-      "show": true,
-      "thumbGeneric": true
-    },
-    {
-      "id": "3f20b4e5-ff5b-81f5-a07c-c9f56cdc8d89",
-      "title": "琴平町 琴平町文化会館改修 真鍋に設計委託 - 建通新聞",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYVlGUlp3bFFGSWE3eEItS1VKdG5SRGx2Qk45NTgtT1AtcnB1dFRCeGlKa3hyMEJJYnkzbDdHckM1TWxYZERZUmNKTVRqMXh3VEg0NVg2QWc0Rm5WYzNKbUVPU1I3Nk5NdVcxT0pRd09DNUdUcGVHaTdQSXlNVVE3Ng?oc=5",
-      "summary": "琴平町文化会館の改修工事に向けて、設計業務を真鍋令建築設計事務所に委託する。空調設備の更新と照明設備のLED化を主な内容とし、設計納期は2027年3月19日、早ければ27年度に工事実施予定。",
-      "org": "建通新聞",
-      "media": "新聞",
-      "date": "2026-10-08",
-      "thumbnail": "assets/thumbs/3f20b4e5ff5b81f5a07cc9f56cdc8d89.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2171,6 +2118,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4310b4e5-ff5b-815f-b0ba-f727aeb954ba",
+      "title": "子どもドッジボール体験会",
+      "url": "https://www.instagram.com/p/DgrR-7yRm7a/",
+      "start": "2026-12-20T10:00",
+      "end": "2026-12-20T15:15",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "ヴィスポことひら",
+      "address": "〒766-0003 香川県仲多度郡琴平町五條1022-1",
+      "image": "assets/thumbs/4310b4e5ff5b815fb0baf727aeb954ba.webp",
+      "comment": "会場: ヴィスポことひら ヴィスポことひらで、日本ドッジボール協会の指導者によるドッジボール体験会を開催。年齢・経験に応じた2つのクラスで、プロのコーチから基本から実践的なテクニックまで学べる。",
+      "fee": "1650",
+      "organizer": "ヴィスポことひら / 日本ドッジボール協会",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "4110b4e5-ff5b-81f2-8a97-f625cec5a380",
       "title": "琴平町文化財講演会「金刀比羅宮の古文書・地図から『中世』をさぐる」",
       "url": "https://www.instagram.com/p/DfUG2rGKDDt/",
@@ -2628,12 +2594,69 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4310b4e5-ff5b-8165-8f99-fd478c4c9397",
+      "title": "ブレイクタイムに合う本、選書します",
+      "url": "https://www.instagram.com/p/DgsOgdijjHD/",
+      "start": "2026-12-11T13:30",
+      "end": "2026-12-11T19:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "Side B",
+      "address": "〒766-0002 香川県仲多度郡琴平町221-2",
+      "image": "assets/thumbs/4310b4e5ff5b81658f99fd478c4c9397.webp",
+      "comment": "会場: Side B（香川県仲多度郡琴平町川東221-2） 12月11日、Side Bにてブレイクタイムの長さと過ごし方に合わせた本の選書イベントを開催。スタッフがあなたの休憩時間に合う一冊を選びます。予約不要で営業時間内はずっと参加可能。",
+      "fee": "0",
+      "organizer": "Side B",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4310b4e5-ff5b-812a-8366-fa111e25a376",
+      "title": "第4回マエカブ演劇フェスティバル in 琴平 ゲリラ前夜祭",
+      "url": "https://www.instagram.com/p/Dgrsq96Jawz/",
+      "start": "2026-12-10T21:00",
+      "end": "2026-12-10T22:00",
+      "status": "実施中",
+      "city": "琴平町",
+      "place": "HAKOBUNEビル",
+      "address": "香川県仲多度郡琴平町725 HAKOBUNEビル",
+      "image": "assets/thumbs/4310b4e5ff5b812a8366fa111e25a376.webp",
+      "comment": "会場: 琴平町 HAKOBUNEビル 演劇とポールダンスを融合させたパフォーマンスユニット「夢水車」が琴平に登場。公演終了後にはポールダンス体験会も開催される。",
+      "fee": "1000",
+      "organizer": "マエカブ（mae_kabu）",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4310b4e5-ff5b-8104-a413-e8477308ae5f",
+      "title": "ゴーストビルディング SNSモニターツアー（カブフェス琴平前夜祭）",
+      "url": "https://www.instagram.com/p/Dgu0HwNJDWV/",
+      "start": "2026-12-10T20:00",
+      "end": "2026-12-10T20:30",
+      "status": "実施中",
+      "city": "琴平町",
+      "place": "HAKOBUNEビル",
+      "address": "香川県仲多度郡琴平町725 HAKOBUNEビル",
+      "image": "assets/thumbs/4310b4e5ff5b8104a413e8477308ae5f.webp",
+      "comment": "会場: ゴーストビルディング（琴平町） 12月10日に琴平町で開催予定のカブフェス琴平の前夜祭として、ゴーストビルディングのイマーシブシアター体験型SNSモニターツアーを実施。参加は無料で20名予定。",
+      "fee": "0",
+      "organizer": "カブフェス琴平実行委員会",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "4300b4e5-ff5b-80b6-abfd-f3f85af0d21f",
       "title": "Kotori Community Dinner -OKAWARI- コミュニティディナー",
       "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
       "start": "2026-12-10T19:00",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2652,7 +2675,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-10T13:30",
       "end": "2026-12-10T15:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2671,7 +2694,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-10T13:00",
       "end": "2026-12-10T15:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2690,7 +2713,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-10T10:30",
       "end": "2026-12-10T11:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2709,7 +2732,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-10T10:00",
       "end": "2026-12-10T11:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2728,7 +2751,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DgRpBxYpD3M/",
       "start": "2026-12-10",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "町内各所",
       "address": "",
@@ -2747,7 +2770,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
       "start": "2026-12-10T09:00",
       "end": "2026-12-10T09:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "金刀比羅宮（御本宮）",
       "address": "香川県仲多度郡琴平町892-1（石段785段目）",
@@ -2766,7 +2789,7 @@ window.NOTION_DATA = {
       "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
       "start": "2026-12-09T19:00",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2785,7 +2808,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-09T10:00",
       "end": "2026-12-09T15:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -5766,141 +5789,6 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": false
-    },
-    {
-      "id": "3ef0b4e5-ff5b-810f-9dee-e9da968a825a",
-      "title": "例大祭 御神輿 御本宮発御（お下がり：御本宮→御旅所）",
-      "url": "https://www.konpira.or.jp/ARCHIVES/ritual/00_annual-festival/1010rootmap.pdf",
-      "start": "2026-10-10T21:00",
-      "end": "2026-10-10T23:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "年に一度、金刀比羅大神さまが門前町に下りられる「お下がり」。約600名が御本宮から御旅所（神事場）まで約2kmを2時間かけて進む。行列の先頭は乗馬の男子児童2人と駕籠の女子児童2人の「お頭人さん」。10/10 19時〜11日2時は一部道路が歩行者専用。経路地図：https://www.konpira.or.jp/ARCHIVES/ritual/00_annual-festival/1010rootmap.pdf",
-      "fee": "0",
-      "organizer": "金刀比羅宮",
-      "calendar": [
-        "基本のイベント",
-        "金刀比羅宮"
-      ],
-      "featured": true
-    },
-    {
-      "id": "3ef0b4e5-ff5b-813f-b05d-d037123a2da1",
-      "title": "例大祭 例祭（御本宮）",
-      "url": "https://www.konpira.or.jp/QR/02/a.html",
-      "start": "2026-10-10T10:00",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "金刀比羅宮（御本宮）",
-      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
-      "image": "",
-      "comment": "2月の祈年祭・11月の新嘗祭と共に金刀比羅宮の三大祭の一つで、その中でも最も重要な祭典。大和舞を奏進。会場：御本宮",
-      "fee": "0",
-      "organizer": "金刀比羅宮",
-      "calendar": [
-        "基本のイベント",
-        "金刀比羅宮"
-      ],
-      "featured": true
-    },
-    {
-      "id": "40f0b4e5-ff5b-818b-8921-ce8ed9f381b8",
-      "title": "例大祭 行宮着御祭",
-      "url": "https://www.konpira.or.jp/ARCHIVES/ritual/00_annual-festival/article_A.html",
-      "start": "2026-10-10",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "【要確認】場所: 神事場の行宮 / 時刻: 深夜 / 年間行事ページは11日欄に記載、例大祭ページは10日の御神輿渡御の後の「深夜」(日付の明記なし)で食い違い。両方を併記 / 出典: 金刀比羅宮公式サイト（令和8年年間行事）",
-      "fee": "",
-      "organizer": "金刀比羅宮",
-      "calendar": [
-        "金刀比羅宮"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8150-a92b-fda14874c9c5",
-      "title": "例大祭 金幣式",
-      "url": "https://www.konpira.or.jp/ARCHIVES/ritual/00_annual-festival/article_A.html",
-      "start": "2026-10-10",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "金刀比羅宮（御本宮）",
-      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
-      "image": "",
-      "comment": "場所: 御本宮 / 突合で追加。例大祭ページで例祭の後に御本宮でお頭人さんの金幣式を行う。時刻の記載なし / 出典: 金刀比羅宮公式サイト（令和8年年間行事）",
-      "fee": "",
-      "organizer": "金刀比羅宮",
-      "calendar": [
-        "金刀比羅宮"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3f40b4e5-ff5b-8040-ae92-f737d2aa1efe",
-      "title": "大井八幡宮例大祭 1日目",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-528.html",
-      "start": "2026-10-10",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "大井八幡宮",
-      "address": "〒766-0003 香川県仲多度郡琴平町五條302",
-      "image": "assets/thumbs/3f40b4e5ff5b8040ae92f737d2aa1efe.webp",
-      "comment": "",
-      "fee": "0",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3f40b4e5-ff5b-80b5-8b24-fe89257fcc0c",
-      "title": "櫛梨神社 秋祭り（例大祭）1日目",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-528.html",
-      "start": "2026-10-10",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "櫛梨神社",
-      "address": "〒766-0007 香川県仲多度郡琴平町下櫛梨280",
-      "image": "assets/thumbs/3f40b4e5ff5b80b58b24fe89257fcc0c.webp",
-      "comment": "",
-      "fee": "0",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3ea0b4e5-ff5b-8198-9bba-f26abb6d88f5",
-      "title": "10/10 こんぴら十帖",
-      "url": "https://www.instagram.com/p/Dd2qWiEMw1Q/",
-      "start": "2026-10-10",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "町内各所",
-      "address": "",
-      "image": "assets/thumbs/3ea0b4e5ff5b81989bbaf26abb6d88f5.webp",
-      "comment": "会場: 琴平町・こんぴら十帖加盟店舗（複数店） こんぴら十帖に参加する複数店舗が、毎月十日の参詣者向けに限定メニューを提供する。10月のメニューは各店舗で異なり、数量限定・予約制の店舗もある。",
-      "fee": "",
-      "organizer": "こんぴら十帖",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
@@ -6362,6 +6250,7 @@ window.NOTION_DATA = {
         "facebook": "https://www.facebook.com/MataTabi.kagawa/"
       },
       "instagram": [
+        "https://www.instagram.com/p/DguBvPLKdoP/",
         "https://www.instagram.com/p/Dgdrtw_kmNy/",
         "https://www.instagram.com/p/DgUKDY_SX9r/",
         "https://www.instagram.com/p/Df3w2j2S7L2/",
