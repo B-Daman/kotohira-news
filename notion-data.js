@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-09 00:49",
+  "fetched": "2026-12-09 15:02",
   "news": [
     {
       "id": "42f0b4e5-ff5b-81a1-89f2-c83dd887de00",
@@ -2210,6 +2210,25 @@ window.NOTION_DATA = {
       "featured": true
     },
     {
+      "id": "4310b4e5-ff5b-808d-abda-f175713716c9",
+      "title": "Kotori Community Dinner -OKAWARI- コミュニティディナー",
+      "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
+      "start": "2026-12-18T19:00",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/4310b4e5ff5b808dabdaf175713716c9.webp",
+      "comment": "会場: コトリ コワーキング＆ホステル琴平 ラウンジ 琴平町のコトリ コワーキング＆ホステル琴平 ラウンジで毎週火〜金に開催されるコミュニティディナー。旅人と地域の人が同じ食卓を囲む交流の場です。大皿のおかずを取り分け、ご飯はおひつからおかわり自由。予約はViatorから。",
+      "fee": "1100",
+      "organizer": "琴平デジタル町民（コトリ コワーキング＆ホステル琴平）",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "42f0b4e5-ff5b-817d-86b5-c74d6351502c",
       "title": "弁護士相談",
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
@@ -2225,6 +2244,25 @@ window.NOTION_DATA = {
       "organizer": "",
       "calendar": [
         "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4310b4e5-ff5b-805b-aa00-e8af60777e0b",
+      "title": "Kotori Community Dinner -OKAWARI- コミュニティディナー",
+      "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
+      "start": "2026-12-17T19:00",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/4310b4e5ff5b805baa00e8af60777e0b.webp",
+      "comment": "会場: コトリ コワーキング＆ホステル琴平 ラウンジ 琴平町のコトリ コワーキング＆ホステル琴平 ラウンジで毎週火〜金に開催されるコミュニティディナー。旅人と地域の人が同じ食卓を囲む交流の場です。大皿のおかずを取り分け、ご飯はおひつからおかわり自由。予約はViatorから。",
+      "fee": "1100",
+      "organizer": "琴平デジタル町民（コトリ コワーキング＆ホステル琴平）",
+      "calendar": [
+        "基本のイベント"
       ],
       "featured": false
     },
@@ -2324,6 +2362,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4310b4e5-ff5b-8023-8d3e-e46a37b0e883",
+      "title": "Kotori Community Dinner -OKAWARI- コミュニティディナー",
+      "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
+      "start": "2026-12-16T19:00",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/4310b4e5ff5b80238d3ee46a37b0e883.webp",
+      "comment": "会場: コトリ コワーキング＆ホステル琴平 ラウンジ 琴平町のコトリ コワーキング＆ホステル琴平 ラウンジで毎週火〜金に開催されるコミュニティディナー。旅人と地域の人が同じ食卓を囲む交流の場です。大皿のおかずを取り分け、ご飯はおひつからおかわり自由。予約はViatorから。",
+      "fee": "1100",
+      "organizer": "琴平デジタル町民（コトリ コワーキング＆ホステル琴平）",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "3ea0b4e5-ff5b-80ad-be0f-d43d5ca1bf70",
       "title": "【定期】琴平町DAOオンラインミーティング",
       "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
@@ -2337,6 +2394,25 @@ window.NOTION_DATA = {
       "comment": "琴平町DAOは、町民や、琴平町以外にお住まいの方たちが集まり、情報交換や交流をするコミュニティであり、毎週火曜日に定例会をやっています。 琴平町で動いているプロジェクトや、課題、雑談などについてお話しているので、お気軽に参加してみてください(^^)/",
       "fee": "0",
       "organizer": "",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4310b4e5-ff5b-80d7-8755-e1092c62a346",
+      "title": "Kotori Community Dinner -OKAWARI- コミュニティディナー",
+      "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
+      "start": "2026-12-15T19:00",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/4310b4e5ff5b80d78755e1092c62a346.webp",
+      "comment": "会場: コトリ コワーキング＆ホステル琴平 ラウンジ 琴平町のコトリ コワーキング＆ホステル琴平 ラウンジで毎週火〜金に開催されるコミュニティディナー。旅人と地域の人が同じ食卓を囲む交流の場です。大皿のおかずを取り分け、ご飯はおひつからおかわり自由。予約はViatorから。",
+      "fee": "1100",
+      "organizer": "琴平デジタル町民（コトリ コワーキング＆ホステル琴平）",
       "calendar": [
         "基本のイベント"
       ],
