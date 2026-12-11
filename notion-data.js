@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-11 13:38",
+  "fetched": "2026-12-12 07:18",
   "news": [
     {
       "id": "42f0b4e5-ff5b-81a1-89f2-c83dd887de00",
@@ -2471,7 +2471,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DgM0Cu1iLkP/",
       "start": "2026-12-12T15:00",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "町内各所",
       "address": "",
@@ -2490,7 +2490,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DfDMCVLSzRb/",
       "start": "2026-12-12T13:00",
       "end": "2026-12-12T20:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2509,7 +2509,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-12T10:00",
       "end": "2026-12-12T15:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2528,7 +2528,7 @@ window.NOTION_DATA = {
       "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
       "start": "2026-12-11T19:00",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2547,7 +2547,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DgsOgdijjHD/",
       "start": "2026-12-11T13:30",
       "end": "2026-12-11T19:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "Side B",
       "address": "〒766-0002 香川県仲多度郡琴平町221-2",
@@ -5563,44 +5563,6 @@ window.NOTION_DATA = {
       "organizer": "",
       "calendar": [
         "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-81c6-acf5-f12935769f99",
-      "title": "可燃ごみ臨時収集",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-12",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 月・木曜日収集地区 / 備考: スポーツの日 / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-81d4-8731-c505ed2aa1a2",
-      "title": "御幣下神事",
-      "url": "https://www.konpira.or.jp/ARCHIVES/ritual/00_annual-festival/article_A.html",
-      "start": "2026-10-12",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 祝舎 / 時刻: 1:00頃 / 例大祭ページは「10月12日、午前1時頃より祝舎にて」。年間行事ページの欄は12日(スポーツの日と併記、連動の記載なし) ／ 祝日（成人の日・スポーツの日）の欄に記載。年次確認の対象として連動扱い（2026-11-05 Fable 判断） / 出典: 金刀比羅宮公式サイト（令和8年年間行事）",
-      "fee": "",
-      "organizer": "金刀比羅宮",
-      "calendar": [
-        "金刀比羅宮"
       ],
       "featured": false
     }
