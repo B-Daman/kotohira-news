@@ -1,7 +1,46 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-12 07:18",
+  "fetched": "2026-12-12 20:57",
   "news": [
+    {
+      "id": "4340b4e5-ff5b-819e-8ec6-f9e9d8f18ddd",
+      "title": "「良い縁を結ぶお守り」に「悪い縁を断ち切るお守り」　金刀比羅宮が新しいお守りなどを発表　空の旅の安全を祈るアクリル製も【香川】 | 岡山・香川のニュース | 天気 | RSK山陽放送",
+      "url": "https://newsdig.tbs.co.jp/articles/rsk/3150043",
+      "summary": "香川県琴平町の金刀比羅宮が、正月の授与品として「良い縁を結ぶお守り」「悪い縁を断ち切るお守り」などを発表した。12月7日に会見が開かれた。",
+      "org": "RSK山陽放送",
+      "media": "テレビ",
+      "date": "2026-12-11",
+      "thumbnail": "assets/thumbs/4340b4e5ff5b819e8ec6f9e9d8f18ddd.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4340b4e5-ff5b-8124-aadd-c2232dd62a50",
+      "title": "香川県琴平町／統合小・認定こども園建設／藤木工務店ＪＶに – 日刊建設工業新聞",
+      "url": "https://www.decn.co.jp/?p=191016",
+      "summary": "香川県琴平町は、統合小学校及び統合認定こども園の建設工事を56億7600万円で藤木工務店・林建設工業JVに発注することを決めた。工期は2028年10月31日までで、2029年4月の開校・開園を目指す。",
+      "org": "日刊建設工業新聞",
+      "media": "新聞",
+      "date": "2026-12-11",
+      "thumbnail": "assets/thumbs/4340b4e5ff5b8124aaddc2232dd62a50.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4340b4e5-ff5b-81ce-bb4f-f4453cc84a11",
+      "title": "滞在時間「わずか2時間」の通過型観光から、「会いに来る町」へ。琴平バス、早朝・昼・夜の欧米豪向け英語ツアー3本を販売開始",
+      "url": "https://prtimes.jp/main/html/rd/p/000000013.000169805.html",
+      "summary": "琴平バス株式会社は、観光庁の採択事業として欧米豪向けの英語ガイド付きツアー3本を2026年8月1日より販売開始した。早朝・昼・夜の3つのツアーで、地元の製麺所訪問、e-Bike巡礼、夜間の酒蔵貸切体験などを提供し、琴平への滞在時間延長を目指す。",
+      "org": "PR TIMES（琴平バス株式会社プレスリリース）",
+      "media": "Webメディア",
+      "date": "2026-12-10",
+      "thumbnail": "assets/thumbs/4340b4e5ff5b81cebb4ff4453cc84a11.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "42f0b4e5-ff5b-81a1-89f2-c83dd887de00",
       "title": "「未」の絵馬や新デザインのお守りなど 正月に向け金刀比羅宮が新しい授与品をお披露目 香川・琴平町 - KSBニュース",
@@ -1400,6 +1439,25 @@ window.NOTION_DATA = {
       "featured": true
     },
     {
+      "id": "4340b4e5-ff5b-814d-818c-daa8fac76a2f",
+      "title": "台湾華語×台湾文化教室",
+      "url": "https://www.instagram.com/p/DgzD62SzIsH/",
+      "start": "2027-01-19T10:30",
+      "end": "2027-01-19T11:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/4340b4e5ff5b814d818cdaa8fac76a2f.webp",
+      "comment": "会場: KOTORI 3F（香川県仲多度郡琴平町720-15） 琴平町のKOTORI 3Fで台湾華語教室を開催。第1回は1月19日に台湾華語・接客編、第2回は1月26日に商品紹介編を実施。台湾からの観光客とのコミュニケーションに役立つ言語・文化を学ぶ講座。",
+      "fee": "0",
+      "organizer": "琴平町地域おこし協力隊",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "42f0b4e5-ff5b-8132-8818-c28a1d695c01",
       "title": "ことひら English Kickoff セレモニー - 琴平町公式ホームページ",
       "url": "https://www.town.kotohira.kagawa.jp/soshiki/27/12237.html",
@@ -2498,6 +2556,25 @@ window.NOTION_DATA = {
       "comment": "会場: 琴平町・表参道エリア周辺 琴平町の表参道エリアで12月12日・13日に開催される演劇フェスティバル。全国から劇団・アーティストが集まり、短編演劇の上演と町歩きを通じて物語に出会う企画。妖怪人狼、即興演劇バトル、ゴーストビルディングなどが開催される。",
       "fee": "2500",
       "organizer": "株式劇団マエカブ、カブフェス実行委員会",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4340b4e5-ff5b-813e-9b5c-f0682a47acb7",
+      "title": "こくらけい パフォーマンスライブ in 金陵の郷",
+      "url": "https://www.instagram.com/p/Dgy0gMLC8k_/",
+      "start": "2026-12-12T12:00",
+      "end": "2026-12-12T13:00",
+      "status": "実施中",
+      "city": "琴平町",
+      "place": "金陵の郷",
+      "address": "〒766-0001 香川県仲多度郡琴平町 623",
+      "image": "assets/thumbs/4340b4e5ff5b813e9b5cf0682a47acb7.webp",
+      "comment": "会場: 金陵の郷（香川県琴平町） こくらけいによる妖怪歌唱パフォーマンスライブ。12月12日（土）12:00〜13:00に金陵の郷で開催。入場無料。",
+      "fee": "0",
+      "organizer": "カブフェス",
       "calendar": [
         "基本のイベント"
       ],
@@ -5569,6 +5646,23 @@ window.NOTION_DATA = {
   ],
   "campaigns": [
     {
+      "id": "4340b4e5-ff5b-818c-8b8b-e598d70832a6",
+      "title": "2026年 ありがとう くじ引き大会",
+      "url": "https://www.instagram.com/p/Dgv-3KICHQC/",
+      "start": "2026-12-10",
+      "end": "2026-12-22",
+      "status": "実施中",
+      "city": "琴平町",
+      "place": "B-POINT 琴平店",
+      "address": "〒766-0003 香川県仲多度郡琴平町五條205-1",
+      "image": "assets/thumbs/4340b4e5ff5b818c8b8be598d70832a6.webp",
+      "comment": "会場: BPOINT琴平店 BPOINT琴平店の顧客感謝キャンペーン。12月10日〜22日の期間中、5,000円（税抜）以上の買い上げごとに1回くじ引きができる。メガネ直井とカワカミがセレクトをサポート。",
+      "fee": "0",
+      "organizer": "BPOINT琴平店",
+      "calendar": [],
+      "featured": false
+    },
+    {
       "id": "41e0b4e5-ff5b-814b-82f4-e8a2a52d40fc",
       "title": "国営讃岐まんのう公園 ウィンターファンタジー イルミネーションツアー",
       "url": "https://www.instagram.com/p/Df6xvNKBryp/",
@@ -5938,6 +6032,10 @@ window.NOTION_DATA = {
         "facebook": ""
       },
       "instagram": [
+        "https://www.instagram.com/p/Dg1PDMlxueE/",
+        "https://www.instagram.com/p/Dgw4-cCxY7O/",
+        "https://www.instagram.com/p/Dgq_T-bEz74/",
+        "https://www.instagram.com/p/DgofKcJEQlD/",
         "https://www.instagram.com/p/Dgi7OthEQYD/",
         "https://www.instagram.com/p/DgeHWoBkyVa/",
         "https://www.instagram.com/p/DgXlgXqmMj4/",
@@ -6006,6 +6104,27 @@ window.NOTION_DATA = {
         "https://www.instagram.com/p/DbIpNKgz5Wb/",
         "https://www.instagram.com/p/DauldN1E2cQ/",
         "https://www.instagram.com/p/DafS1vgTrlo/"
+      ],
+      "x": [],
+      "items": []
+    },
+    {
+      "id": "4340b4e5-ff5b-80c4-ab4e-d6f0a3b981ff",
+      "name": "こんぴら観光まちづくり協会",
+      "summary": "【こんぴら観光まちづくり協会】 ◆琴平観光、イベント情報を発信中 ◆繁體中文的琴平觀光情報都在這裡喔！ ◆The latest news of kotohira all here",
+      "show": true,
+      "links": {
+        "note": "",
+        "instagram": "https://www.instagram.com/visitkotohira/",
+        "x": "",
+        "website": "https://www.kotohirakankou.jp/",
+        "youtube": "",
+        "ameblo": "",
+        "threads": "https://www.threads.com/@visitkotohira",
+        "facebook": "https://www.facebook.com/kotohirakankou/?ref=embed_page"
+      },
+      "instagram": [
+        "https://www.instagram.com/p/DXsv40ej3Ra/"
       ],
       "x": [],
       "items": []
