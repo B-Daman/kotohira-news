@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-13 13:49",
+  "fetched": "2026-12-14 05:15",
   "news": [
     {
       "id": "4340b4e5-ff5b-819e-8ec6-f9e9d8f18ddd",
@@ -1105,19 +1105,6 @@ window.NOTION_DATA = {
       "pickup": false,
       "show": true,
       "thumbGeneric": true
-    },
-    {
-      "id": "3f70b4e5-ff5b-81f7-bc87-d091402d2e1b",
-      "title": "ジーーーンと四国！しこくーるフォトコンテスト 秋期募集",
-      "url": "https://news.ksb.co.jp/article/16958376",
-      "summary": "四国ツーリズム創造機構が四国の秋らしい風景やスポットの写真を募集するフォトコンテストを開催。12月10日まで作品を募集し、グランプリには「JTBトラベルギフト10万円」が贈られる。",
-      "org": "KSB瀬戸内海放送",
-      "media": "テレビ",
-      "date": "2026-10-12",
-      "thumbnail": "assets/thumbs/3f70b4e5ff5b81f7bc87d091402d2e1b.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2592,7 +2579,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DfDMCVLSzRb/",
       "start": "2026-12-13T11:00",
       "end": "2026-12-13T17:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2611,7 +2598,7 @@ window.NOTION_DATA = {
       "url": "https://www.facebook.com/reel/2573707866448542",
       "start": "2026-12-13T10:00",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "楽集館",
       "address": "〒766-0006 香川県仲多度郡琴平町上櫛梨241",
@@ -2630,7 +2617,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-13T09:00",
       "end": "2026-12-13T12:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2649,7 +2636,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/articles_2026/20260225_annual-events/article.html",
       "start": "2026-12-13",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "金刀比羅宮",
       "address": "仲多度郡琴平町892-1",
@@ -5642,63 +5629,6 @@ window.NOTION_DATA = {
       "address": "",
       "image": "",
       "comment": "場所は公式に記載なし。祝舎の建物を取り壊し、用材や御幣を焼き払う。46日間の例大祭の終了 / 出典: 金刀比羅宮公式サイト（令和8年年間行事）",
-      "fee": "",
-      "organizer": "金刀比羅宮",
-      "calendar": [
-        "金刀比羅宮"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8173-b9f3-ec10c0f5cc30",
-      "title": "交通事故相談",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-14T10:00",
-      "end": "2026-10-14T15:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 要予約 / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-81f7-aa8f-eb0563cf63e8",
-      "title": "スマホサロン",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-14T09:00",
-      "end": "2026-10-14T11:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-819f-bac9-ce9adc98d449",
-      "title": "頭人三日詣",
-      "url": "https://www.konpira.or.jp/ARCHIVES/ritual/00_annual-festival/article_A.html",
-      "start": "2026-10-14",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "出典: 金刀比羅宮公式サイト（令和8年年間行事）",
       "fee": "",
       "organizer": "金刀比羅宮",
       "calendar": [
