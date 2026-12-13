@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-12 20:57",
+  "fetched": "2026-12-13 13:49",
   "news": [
     {
       "id": "4340b4e5-ff5b-819e-8ec6-f9e9d8f18ddd",
@@ -1118,19 +1118,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "3f60b4e5-ff5b-817f-b0ba-f61476dd7c90",
-      "title": "みこし渡御、厳かに　金刀比羅宮例大祭",
-      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026101100000012400",
-      "summary": "金刀比羅宮の例大祭において、10月10日夜に最大の呼び物「みこし渡御」が営まれた。伝統の衣装に身を包んだ総勢約600人の大行列が本宮からの石段をゆっくり下った。",
-      "org": "四国新聞WEB朝刊",
-      "media": "新聞",
-      "date": "2026-10-11",
-      "thumbnail": "assets/thumbs/3f60b4e5ff5b817fb0baf61476dd7c90.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -1150,6 +1137,139 @@ window.NOTION_DATA = {
       "organizer": "",
       "calendar": [
         "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4340b4e5-ff5b-817b-9a36-f4656a982c1e",
+      "title": "全国崇敬者特別大祈願祭 結願祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-03-10T14:00",
+      "end": "2027-03-10T15:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "金刀比羅宮（御本宮）",
+      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
+      "image": "",
+      "comment": "3月8日～10日の3日間、神職一同が御本宮に参籠潔斎し、全国の崇敬者の皆さまより寄せられた『全国崇敬者特別大祈願祭祈念帳』に記されたお願い事を祈祷いたします。8日の朝祭では巫女の「浦安舞」を奏進、9日の朝祭では神職の「東遊」を奏進、10日の結願祭では巫女の独舞「金刀比羅舞」を奏進いたします。 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4340b4e5-ff5b-8164-8ef1-c0e0380c60c4",
+      "title": "月次祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-03-10T09:00",
+      "end": "2027-03-10T09:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "金刀比羅宮（御本宮）",
+      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
+      "image": "",
+      "comment": "毎月1・6・10・26日に斎行 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4340b4e5-ff5b-81bb-b750-eb50e60a2c07",
+      "title": "全国崇敬者特別大祈願祭 朝祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-03-10T09:00",
+      "end": "2027-03-10T09:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "金刀比羅宮（御本宮）",
+      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
+      "image": "",
+      "comment": "3月8日～10日の3日間、神職一同が御本宮に参籠潔斎し、全国の崇敬者の皆さまより寄せられた『全国崇敬者特別大祈願祭祈念帳』に記されたお願い事を祈祷いたします。8日の朝祭では巫女の「浦安舞」を奏進、9日の朝祭では神職の「東遊」を奏進、10日の結願祭では巫女の独舞「金刀比羅舞」を奏進いたします。 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4340b4e5-ff5b-81f5-8616-e64c68ce5a88",
+      "title": "全国崇敬者特別大祈願祭 夕祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-03-09T16:00",
+      "end": "2027-03-09T16:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "金刀比羅宮（御本宮）",
+      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
+      "image": "",
+      "comment": "3月8日～10日の3日間、神職一同が御本宮に参籠潔斎し、全国の崇敬者の皆さまより寄せられた『全国崇敬者特別大祈願祭祈念帳』に記されたお願い事を祈祷いたします。8日の朝祭では巫女の「浦安舞」を奏進、9日の朝祭では神職の「東遊」を奏進、10日の結願祭では巫女の独舞「金刀比羅舞」を奏進いたします。 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4340b4e5-ff5b-81cf-84aa-f3f7709eda69",
+      "title": "全国崇敬者特別大祈願祭 朝祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-03-09T09:00",
+      "end": "2027-03-09T09:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "金刀比羅宮（御本宮）",
+      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
+      "image": "",
+      "comment": "3月8日～10日の3日間、神職一同が御本宮に参籠潔斎し、全国の崇敬者の皆さまより寄せられた『全国崇敬者特別大祈願祭祈念帳』に記されたお願い事を祈祷いたします。8日の朝祭では巫女の「浦安舞」を奏進、9日の朝祭では神職の「東遊」を奏進、10日の結願祭では巫女の独舞「金刀比羅舞」を奏進いたします。 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4340b4e5-ff5b-815c-9389-ce450842c0e4",
+      "title": "全国崇敬者特別大祈願祭 夕祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-03-08T16:00",
+      "end": "2027-03-08T16:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "金刀比羅宮（御本宮）",
+      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
+      "image": "",
+      "comment": "3月8日～10日の3日間、神職一同が御本宮に参籠潔斎し、全国の崇敬者の皆さまより寄せられた『全国崇敬者特別大祈願祭祈念帳』に記されたお願い事を祈祷いたします。8日の朝祭では巫女の「浦安舞」を奏進、9日の朝祭では神職の「東遊」を奏進、10日の結願祭では巫女の独舞「金刀比羅舞」を奏進いたします。 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4340b4e5-ff5b-815f-822f-df9f7c73894c",
+      "title": "全国崇敬者特別大祈願祭 朝祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-03-08T09:00",
+      "end": "2027-03-08T09:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "金刀比羅宮（御本宮）",
+      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
+      "image": "",
+      "comment": "3月8日～10日の3日間、神職一同が御本宮に参籠潔斎し、全国の崇敬者の皆さまより寄せられた『全国崇敬者特別大祈願祭祈念帳』に記されたお願い事を祈祷いたします。8日の朝祭では巫女の「浦安舞」を奏進、9日の朝祭では神職の「東遊」を奏進、10日の結願祭では巫女の独舞「金刀比羅舞」を奏進いたします。 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
       ],
       "featured": false
     },
@@ -1934,6 +2054,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4340b4e5-ff5b-8124-adc7-edd3aab1510e",
+      "title": "国際交流 クリスマスカレー会",
+      "url": "https://www.instagram.com/p/Dg1lzBOkeqo/",
+      "start": "2026-12-25T18:30",
+      "end": "2026-12-25T21:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "HAKOBUNEビル",
+      "address": "香川県仲多度郡琴平町725 HAKOBUNEビル",
+      "image": "assets/thumbs/4340b4e5ff5b8124adc7edd3aab1510e.webp",
+      "comment": "会場: HAKOBUNE（琴平町725-1） 琴平町のHAKOBUNEで、日本のカレーを囲んで国際交流を行うクリスマス特別イベント。参加者で具材を切って調理し、プレゼント交換会も開催される。",
+      "fee": "1500",
+      "organizer": "kotori.kotohira",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "42f0b4e5-ff5b-8101-8c42-c6d859aa8a5a",
       "title": "バランスの美男美女",
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
@@ -2453,7 +2592,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DfDMCVLSzRb/",
       "start": "2026-12-13T11:00",
       "end": "2026-12-13T17:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2472,7 +2611,7 @@ window.NOTION_DATA = {
       "url": "https://www.facebook.com/reel/2573707866448542",
       "start": "2026-12-13T10:00",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "楽集館",
       "address": "〒766-0006 香川県仲多度郡琴平町上櫛梨241",
@@ -2491,7 +2630,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-13T09:00",
       "end": "2026-12-13T12:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2510,7 +2649,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/articles_2026/20260225_annual-events/article.html",
       "start": "2026-12-13",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "金刀比羅宮",
       "address": "仲多度郡琴平町892-1",
@@ -2529,7 +2668,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DgM0Cu1iLkP/",
       "start": "2026-12-12T15:00",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "町内各所",
       "address": "",
@@ -2548,7 +2687,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DfDMCVLSzRb/",
       "start": "2026-12-12T13:00",
       "end": "2026-12-12T20:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2567,7 +2706,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/Dgy0gMLC8k_/",
       "start": "2026-12-12T12:00",
       "end": "2026-12-12T13:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "金陵の郷",
       "address": "〒766-0001 香川県仲多度郡琴平町 623",
@@ -2586,7 +2725,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-12T10:00",
       "end": "2026-12-12T15:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -5566,82 +5705,6 @@ window.NOTION_DATA = {
         "金刀比羅宮"
       ],
       "featured": false
-    },
-    {
-      "id": "3ea0b4e5-ff5b-80f1-a57c-e7b5fd22b0dd",
-      "title": "【定期】琴平町DAOオンラインミーティング",
-      "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
-      "start": "2026-10-13T20:00",
-      "end": "2026-10-13T21:00",
-      "status": "終了",
-      "city": "オンライン",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3ea0b4e5ff5b80f1a57ce7b5fd22b0dd.webp",
-      "comment": "琴平町DAOは、町民や、琴平町以外にお住まいの方たちが集まり、情報交換や交流をするコミュニティであり、毎週火曜日に定例会をやっています。 琴平町で動いているプロジェクトや、課題、雑談などについてお話しているので、お気軽に参加してみてください(^^)/",
-      "fee": "0",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-81c4-a551-dbd58775284c",
-      "title": "健康と生きがいづくりに役立つ笑いの力",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-13T14:00",
-      "end": "2026-10-13T15:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8153-a3ee-e569d92ca1ce",
-      "title": "行政相談",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-13T10:00",
-      "end": "2026-10-13T12:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8187-a23a-ea135b80b83d",
-      "title": "親子のわんわん教室",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-13T09:30",
-      "end": "2026-10-13T11:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
@@ -6124,6 +6187,37 @@ window.NOTION_DATA = {
         "facebook": "https://www.facebook.com/kotohirakankou/?ref=embed_page"
       },
       "instagram": [
+        "https://www.instagram.com/p/DgrVxpwpTPo/",
+        "https://www.instagram.com/p/Df6xvNKBryp/",
+        "https://www.instagram.com/p/Df07MgmpaCE/",
+        "https://www.instagram.com/p/DfzAF5Rkgp6/",
+        "https://www.instagram.com/p/Dfiu59dp6Gz/",
+        "https://www.instagram.com/p/DfZPGedj3_h/",
+        "https://www.instagram.com/p/DfWHtLTvdcP/",
+        "https://www.instagram.com/p/DfOfQOCPaD5/",
+        "https://www.instagram.com/p/DfJVMKOE90o/",
+        "https://www.instagram.com/p/DfB0zR0PLjY/",
+        "https://www.instagram.com/p/DexqXmlE-II/",
+        "https://www.instagram.com/p/Des9e3tgS_D/",
+        "https://www.instagram.com/p/Ded5H8Kj4N3/",
+        "https://www.instagram.com/p/Dea9ShDkx1s/",
+        "https://www.instagram.com/p/DeIsNYSD2IV/",
+        "https://www.instagram.com/p/DdA39K2ptMC/",
+        "https://www.instagram.com/p/Dcz7ujpgZlG/",
+        "https://www.instagram.com/p/DciVH05hmrT/",
+        "https://www.instagram.com/p/DcaeC-7JVel/",
+        "https://www.instagram.com/p/DcNEuUiD5VV/",
+        "https://www.instagram.com/p/DcH_gsnD05o/",
+        "https://www.instagram.com/p/DcEAdr9vsc6/",
+        "https://www.instagram.com/p/DbFl5nIpH3e/",
+        "https://www.instagram.com/p/DacMU9_JCHb/",
+        "https://www.instagram.com/p/DaPRbUvJmei/",
+        "https://www.instagram.com/p/DaJrDr1JMQo/",
+        "https://www.instagram.com/p/DZUEONQPSV8/",
+        "https://www.instagram.com/p/DY36V-2DyxN/",
+        "https://www.instagram.com/p/DYjNmBmDyfD/",
+        "https://www.instagram.com/p/DYMQE3-DzrL/",
+        "https://www.instagram.com/p/DYEUA11v2lO/",
         "https://www.instagram.com/p/DXsv40ej3Ra/"
       ],
       "x": [],
