@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-16 15:53",
+  "fetched": "2026-12-16 15:59",
   "news": [
     {
       "id": "4380b4e5-ff5b-81dd-93cd-e5f5900c0819",
@@ -5902,6 +5902,13 @@ window.NOTION_DATA = {
       "address": "香川県仲多度郡琴平町806",
       "note": "",
       "show": true,
+      "next": {
+        "image": "assets/thumbs/dff0b4e5ff5b83429f870151f43c31b6next.webp",
+        "imageKey": "8ec28d8a8cd8",
+        "month": "2027-01",
+        "sourcePost": "https://www.instagram.com/p/Dg5FuimGO7n/",
+        "updated": "2026-12-16"
+      },
       "updated": "2026-12-01"
     },
     {
