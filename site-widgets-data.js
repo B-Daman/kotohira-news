@@ -20,7 +20,7 @@
    placements は "sidebar"（PCサイドバー）または
    "mobile-inline"（スマートフォン本文内）を配列で指定する。 */
 window.SITE_WIDGETS_DATA = {
-  updated: "2026-11-29",
+  updated: "2026-12-16",
 
   /* 気象庁の香川県短期予報をブラウザで自動取得する。
      dataUrl は気象庁サイト内部で利用される公開JSONのため、画面側では構造検証・
@@ -149,6 +149,21 @@ window.SITE_WIDGETS_DATA = {
       url: "https://clskotohira01.peatix.com/",
       startDate: "",
       endDate: "2026-12-05",
+      order: 1
+    },
+    {
+      id: "kotocos-2026",
+      /* 2026-12-16 本人指示で掲載。内容はNotionイベントDBとチラシの公開内容。開催日の翌日（12/20）から自動で消える */
+      enabled: true,
+      title: "KOTOコス 2026 琴平町コスプレ撮影イベント",
+      dateLabel: "2026年12月19日(土) 10:00〜16:00（雨天決行）",
+      place: "町内各所（受付：琴平町文化会館2階）",
+      note: "参加費2,000円・事前申込が必要",
+      image: "assets/thumbs/4110b4e5ff5b8149952fca53bbca889a.webp",
+      imageAlt: "KOTOコス（2026年12月19日・琴平町コスプレ撮影イベント）の告知画像。「琴平町の素敵なロケーションでコスプレ撮影しよう」",
+      url: "https://www.instagram.com/p/DfZPGedj3_h/",
+      startDate: "",
+      endDate: "2026-12-19",
       order: 1
     }
   ],
