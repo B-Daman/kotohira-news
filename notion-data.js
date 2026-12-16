@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-16 12:54",
+  "fetched": "2026-12-16 15:53",
   "news": [
     {
       "id": "4380b4e5-ff5b-81dd-93cd-e5f5900c0819",
@@ -1969,6 +1969,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4380b4e5-ff5b-811b-9703-f083ff94a563",
+      "title": "松尾寺 大掃除と大忘年会",
+      "url": "https://www.instagram.com/p/Dg5-Z33R9Sn/",
+      "start": "2026-12-29T13:30",
+      "end": "",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "松尾寺",
+      "address": "〒766-0001 香川県仲多度郡琴平町川西973",
+      "image": "assets/thumbs/4380b4e5ff5b811b9703f083ff94a563.webp",
+      "comment": "会場: 松尾寺 松尾寺で12月29日に毎年恒例の大掃除を開催。13:30から17:00まで大掃除のご奉仕、17:00から17:30まで一年の厄払いのお勤め法要、18:00から大忘年会（要予約、会費2,500円＋オプション）が行われます。",
+      "fee": "0",
+      "organizer": "松尾寺 / 琴平デジタル町民",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "42f0b4e5-ff5b-812a-a806-cbc50314aeff",
       "title": "可燃ごみ臨時収集あり",
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
@@ -2248,6 +2267,25 @@ window.NOTION_DATA = {
       "comment": "琴平町DAOは、町民や、琴平町以外にお住まいの方たちが集まり、情報交換や交流をするコミュニティであり、毎週火曜日に定例会をやっています。 琴平町で動いているプロジェクトや、課題、雑談などについてお話しているので、お気軽に参加してみてください(^^)/",
       "fee": "0",
       "organizer": "",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4380b4e5-ff5b-815a-a39d-e33fc64ac514",
+      "title": "Christmas English Salon",
+      "url": "https://www.instagram.com/p/Dg6yuznk6Y5/",
+      "start": "2026-12-22T19:00",
+      "end": "2026-12-22T21:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "Sando Sand. Stand",
+      "address": "香川県仲多度郡琴平町725 HAKOBUNEビル 1F",
+      "image": "assets/thumbs/4380b4e5ff5b815aa39de33fc64ac514.webp",
+      "comment": "会場: Sando Sand. Stand（香川県琴平町） 12月22日19時から、琴平町のSando Sand. Standで開催される英語交流イベント。ゲーム、フリートーク、タピオカミルクティーの提供、慈善募金を予定。参加費無料。",
+      "fee": "0",
+      "organizer": "Living Lab Kotohira",
       "calendar": [
         "基本のイベント"
       ],
@@ -5586,6 +5624,23 @@ window.NOTION_DATA = {
   ],
   "campaigns": [
     {
+      "id": "4380b4e5-ff5b-8124-b4d0-f4a8a859474d",
+      "title": "金刀比羅宮挙式と白書院披露宴 2027.前撮りプレゼント新春キャンペーン",
+      "url": "https://www.instagram.com/p/Dg_NSy3mGHw/",
+      "start": "2026-12-16",
+      "end": "2027-01-31",
+      "status": "実施中",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "assets/thumbs/4380b4e5ff5b8124b4d0f4a8a859474d.webp",
+      "comment": "会場: 金刀比羅宮、白書院 金刀比羅宮挙式と白書院披露宴を検討中のカップルを対象とした新春キャンペーン。2027年1月末までに白書院会場見学を行い契約すると、前撮り（和装・洋装各1点、ヘアメイク着付け撮影料含む）が無料になる。年末年始も会場見学対応可能。",
+      "fee": "0",
+      "organizer": "Japanese Heritage Wedding（Hudson wedding 宇多津店）",
+      "calendar": [],
+      "featured": false
+    },
+    {
       "id": "4340b4e5-ff5b-818c-8b8b-e598d70832a6",
       "title": "2026年 ありがとう くじ引き大会",
       "url": "https://www.instagram.com/p/Dgv-3KICHQC/",
@@ -5972,6 +6027,7 @@ window.NOTION_DATA = {
         "facebook": ""
       },
       "instagram": [
+        "https://www.instagram.com/reel/Dg9w6yqxulw/",
         "https://www.instagram.com/p/Dg1PDMlxueE/",
         "https://www.instagram.com/p/Dgw4-cCxY7O/",
         "https://www.instagram.com/p/Dgq_T-bEz74/",
@@ -6097,6 +6153,25 @@ window.NOTION_DATA = {
         "https://www.instagram.com/p/DYEUA11v2lO/",
         "https://www.instagram.com/p/DXsv40ej3Ra/"
       ],
+      "x": [],
+      "items": []
+    },
+    {
+      "id": "4380b4e5-ff5b-800c-b5f0-c54961fb96a8",
+      "name": "琴平町地域おこし協力隊",
+      "summary": "日本で1番小さな香川県で2番目に小さな町「琴平町」 日々の活動や琴平町の魅力を発信します🧄 YouTube:【琴平町公式チャンネル】 お友達のこんぴーくん: @konpykonpy",
+      "show": true,
+      "links": {
+        "note": "",
+        "instagram": "https://www.instagram.com/kotohiraokoshi",
+        "x": "https://x.com/kotohiraokoshi",
+        "website": "",
+        "youtube": "",
+        "ameblo": "",
+        "threads": "https://www.threads.com/@kotohiraokoshi",
+        "facebook": "https://www.facebook.com/kotohira.chiikiokoshi/"
+      },
+      "instagram": [],
       "x": [],
       "items": []
     },
