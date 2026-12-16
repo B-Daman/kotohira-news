@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-16 15:59",
+  "fetched": "2026-12-17 00:35",
   "news": [
     {
       "id": "4380b4e5-ff5b-81dd-93cd-e5f5900c0819",
@@ -1099,32 +1099,6 @@ window.NOTION_DATA = {
       "media": "Webメディア",
       "date": "2026-10-16",
       "thumbnail": "assets/thumbs/3fb0b4e5ff5b814f986bd7d5af903cf8.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3fb0b4e5-ff5b-810d-857d-dd48e24f9a5a",
-      "title": "ことひらナイト・台湾夜市in琴平",
-      "url": "https://news.yahoo.co.jp/articles/74157af8213b05f6cf15cafb728519bbfbab8536",
-      "summary": "香川県琴平町で台湾グルメと文化が楽しめる「ことひらナイト・台湾夜市in琴平」が開催される。9月5日の開催予定が台風延期により24日に変更。オリジナルコラボカプセルの販売やステージイベントを実施。",
-      "org": "KSB瀬戸内海放送",
-      "media": "テレビ",
-      "date": "2026-10-15",
-      "thumbnail": "assets/thumbs/3fb0b4e5ff5b810d857ddd48e24f9a5a.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3fa0b4e5-ff5b-8171-aa38-cef6f8bc2b2b",
-      "title": "台風で延期した「台湾夜市」 24日開催へ 香川・琴平町（KSB瀬戸内海放送） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBbnU1aXVkbmFfLWt5bEt0QTZfWmtlbEpvOGRldERwR055c1ZUVnJYQ0Y5WllSN2VNTVNnZTg1X2FOd2N6SnZVQzlkRzI5R1RyeXlMU0ZiNHVjVmVRYjZtSEN6cFdDNXpOMk14d2ZUeTJCa2dCeU5yQ1JONXV4UEk?oc=5",
-      "summary": "香川県琴平町で台湾グルメと文化が楽しめる「台湾夜市」が開催される。当初9月5日予定だったが台風により延期されたもの。ステージでは二胡演奏や台湾の伝統文化が紹介される。",
-      "org": "Yahoo!ニュース",
-      "media": "Webメディア",
-      "date": "2026-10-15",
-      "thumbnail": "assets/thumbs/3fa0b4e5ff5b8171aa38cef6f8bc2b2b.webp",
       "duplicate": false,
       "pickup": false,
       "show": true
@@ -2292,6 +2266,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4380b4e5-ff5b-804c-a908-d16b9ac511ba",
+      "title": "第17回 讃岐おでんプロジェクト（メニュー表と、讃岐おでんのキャラクターを考える会）",
+      "url": "https://did-event.vercel.app/events/cmxldsdxg02eochic0psfc1bm?ref=cmo0x2dtb01mmf2fr3e4qsctp",
+      "start": "2026-12-22T13:00",
+      "end": "2026-12-22T15:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/4380b4e5ff5b804ca908d16b9ac511ba.webp",
+      "comment": "香川県の第3のご当地グルメを目指す「讃岐おでん」プロジェクトの試作会。夏向けおでんの研究と試作を行う作戦会議。",
+      "fee": "2000",
+      "organizer": "讃岐おでんプロジェクト",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "42f0b4e5-ff5b-81a5-8aa6-daa7c50d046d",
       "title": "ピヨピヨ広場 ことばと子育て相談",
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
@@ -2450,7 +2443,7 @@ window.NOTION_DATA = {
       "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
       "start": "2026-12-17T19:00",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2469,7 +2462,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DgTT4HMgkaZ/",
       "start": "2026-12-17T18:30",
       "end": "2026-12-17T20:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "つるや旅館",
       "address": "766-0001 香川県仲多度郡琴平町620",
@@ -2488,7 +2481,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-17T14:15",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2507,7 +2500,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-17T13:15",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2526,7 +2519,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-17T10:30",
       "end": "2026-12-17T11:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2545,7 +2538,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-17T09:00",
       "end": "2026-12-17T12:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2564,7 +2557,7 @@ window.NOTION_DATA = {
       "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
       "start": "2026-12-16T19:00",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -5582,44 +5575,6 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8106-b3ed-d37b7153d909",
-      "title": "神嘗奉祝祭",
-      "url": "https://www.konpira.or.jp/articles_2026/20260225_annual-events/article.html",
-      "start": "2026-10-17T09:00",
-      "end": "2026-10-17T10:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "出典: 金刀比羅宮公式サイト（令和8年年間行事）",
-      "fee": "",
-      "organizer": "金刀比羅宮",
-      "calendar": [
-        "金刀比羅宮"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3f40b4e5-ff5b-80fe-a8c9-e367422ff563",
-      "title": "大歳神社秋祭り（秋季大祭）1日目",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-280.html",
-      "start": "2026-10-17",
-      "end": "2026-10-17",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "大歳神社",
-      "address": "〒766-0006 香川県仲多度郡琴平町上櫛梨1261",
-      "image": "assets/thumbs/3f40b4e5ff5b80fea8c9e367422ff563.webp",
-      "comment": "毎年10月の第三週に上櫛梨（象郷地区）の大歳神社で開催される秋祭り。獅子舞や琴平の里神楽が奉納される。地区内外・旅行者の見学も自由。",
-      "fee": "0",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
@@ -6178,7 +6133,12 @@ window.NOTION_DATA = {
         "threads": "https://www.threads.com/@kotohiraokoshi",
         "facebook": "https://www.facebook.com/kotohira.chiikiokoshi/"
       },
-      "instagram": [],
+      "instagram": [
+        "https://www.instagram.com/p/Dg_zZreSNPa/",
+        "https://www.instagram.com/p/Dg_y0Mtyia_/",
+        "https://www.instagram.com/p/Dg9_bdSpx9E/",
+        "https://www.instagram.com/p/DgzD62SzIsH/"
+      ],
       "x": [],
       "items": []
     },
