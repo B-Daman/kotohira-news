@@ -1,7 +1,59 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-15 16:53",
+  "fetched": "2026-12-16 12:54",
   "news": [
+    {
+      "id": "4380b4e5-ff5b-81dd-93cd-e5f5900c0819",
+      "title": "第四十回記念四国こんぴら歌舞伎大芝居のぼり募集について - 琴平町公式ホームページ",
+      "url": "https://www.town.kotohira.kagawa.jp/soshiki/8/12255.html",
+      "summary": "第四十回記念四国こんぴら歌舞伎大芝居を盛り上げるため、讃岐のり染による伝統的工芸品の「歌舞伎のぼり」の寄付募集を行う。受付期間は2026年12月16日から2027年2月26日まで。",
+      "org": "琴平町公式ホームページ",
+      "media": "行政",
+      "date": "2026-12-16",
+      "thumbnail": "assets/thumbs/4380b4e5ff5b81dd93cde5f5900c0819.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4370b4e5-ff5b-816f-8d68-efd37b0df360",
+      "title": "金刀比羅宮の巫女が年末年始の交通安全を呼び掛け　反射シートや啓発チラシ手渡す（KSB瀬戸内海放送） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/39074491c10e1ef2d8736af49879d3edfab1ecba",
+      "summary": "香川県琴平町の金刀比羅宮の巫女が、年末年始の交通安全を呼び掛けるキャンペーンに参加し、反射シートや啓発チラシを手渡した。琴平警察署や交通安全指導員も参加し、プラカードやのぼりを使ってドライバーに安全運転を呼び掛けた。",
+      "org": "KSB瀬戸内海放送",
+      "media": "テレビ",
+      "date": "2026-12-15",
+      "thumbnail": "assets/thumbs/4370b4e5ff5b816f8d68efd37b0df360.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4370b4e5-ff5b-811d-961b-c3b882c781b2",
+      "title": "香川・琴平町で愛犬と一緒に参拝や町歩き、マーケットを満喫！ペットフレンドリーな旅を楽しめる「わん詣2027」開催 - TRILL",
+      "url": "https://trilltrill.jp/articles/5265553",
+      "summary": "香川県琴平町で1月30日・31日の2日間、愛犬と金刀比羅宮への参拝や町歩き、マーケットを楽しむイベント「わん詣2027」が開催される。金陵の郷特別広場を会場に、ペットフレンドリーな町づくりを実践する催事。",
+      "org": "TRILL",
+      "media": "Webメディア",
+      "date": "2026-12-15",
+      "thumbnail": "assets/thumbs/4370b4e5ff5b811d961bc3b882c781b2.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4360b4e5-ff5b-81f5-ac9c-cb19eaefef49",
+      "title": "師走かがわ　迎春準備着々と＝神職ら丁寧に汚れ一掃　金刀比羅宮でもすす払い | BUSINESS LIVE",
+      "url": "https://www.shikoku-np.co.jp/bl/digital_news/article.aspx?id=K2026121500000001900",
+      "summary": "琴平町の金刀比羅宮で12月13日、年末の「すす払い」が行われた。神職らが本宮などのほこりやちりを一日かけて丁寧に払い、新年の準備を進めている。",
+      "org": "四国新聞",
+      "media": "新聞",
+      "date": "2026-12-15",
+      "thumbnail": "assets/thumbs/4360b4e5ff5b81f5ac9ccb19eaefef49.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "4340b4e5-ff5b-819e-8ec6-f9e9d8f18ddd",
       "title": "「良い縁を結ぶお守り」に「悪い縁を断ち切るお守り」　金刀比羅宮が新しいお守りなどを発表　空の旅の安全を祈るアクリル製も【香川】 | 岡山・香川のニュース | 天気 | RSK山陽放送",
@@ -680,8 +732,7 @@ window.NOTION_DATA = {
       "thumbnail": "assets/thumbs/40a0b4e5ff5b8123a1c0e80a4edd81b9.webp",
       "duplicate": false,
       "pickup": false,
-      "show": true,
-      "thumbGeneric": true
+      "show": true
     },
     {
       "id": "40a0b4e5-ff5b-819b-adb7-dc7ddd0305ed",
@@ -957,8 +1008,7 @@ window.NOTION_DATA = {
       "thumbnail": "assets/thumbs/4010b4e5ff5b8117ba87c2105dad4168.webp",
       "duplicate": false,
       "pickup": false,
-      "show": true,
-      "thumbGeneric": true
+      "show": true
     },
     {
       "id": "4040b4e5-ff5b-8171-a96c-e6adf0166187",
@@ -1078,33 +1128,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "3f90b4e5-ff5b-81e9-a558-fc6fcbb94b8f",
-      "title": "特別公演「イタリアルネサンス音楽と雅楽」金丸座",
-      "url": "https://news.ksb.co.jp/article/16963416",
-      "summary": "香川県琴平町の金丸座で11月7日と8日、イタリアの古楽アンサンブル「Ludus Orionis」とバレエダンサー、および雅楽の共演による特別公演が開催される。ルネサンス期からバロック期の音楽と伝統音楽によるイタリアと日本の文化交流を図るもの。",
-      "org": "KSB瀬戸内海放送",
-      "media": "テレビ",
-      "date": "2026-10-14",
-      "thumbnail": "assets/thumbs/3f90b4e5ff5b81e9a558fc6fcbb94b8f.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3f90b4e5-ff5b-8142-9f16-cbf794896fd9",
-      "title": "琴平町、来年度からこども園にALT常勤配置",
-      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026101400000001000",
-      "summary": "琴平町は来年度から町内2カ所の認定こども園に外国語指導助手（ALT）を常勤させる。臨時議会で165万円の関連予算案が可決された。県内の公立こども園でALTが常勤するのは珍しいという。",
-      "org": "四国新聞",
-      "media": "新聞",
-      "date": "2026-10-14",
-      "thumbnail": "assets/thumbs/3f90b4e5ff5b81429f16cbf794896fd9.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true,
-      "thumbGeneric": true
     }
   ],
   "events": [
@@ -1508,6 +1531,25 @@ window.NOTION_DATA = {
       "featured": true
     },
     {
+      "id": "4370b4e5-ff5b-8048-a712-c84f5c0e7ad4",
+      "title": "あなたにもできる AI体験会「琴平町のお話を、AIを使って4コマ漫画にしてみよう」",
+      "url": "https://forms.gle/Kv5QqvWUvNZUTxpo7",
+      "start": "2027-01-26T13:30",
+      "end": "2027-01-26T15:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "カフェ 象山",
+      "address": "香川県仲多度郡琴平町榎井553−1",
+      "image": "assets/thumbs/4370b4e5ff5b8048a712c84f5c0e7ad4.webp",
+      "comment": "琴平町の昔話を、AIを使って4コマ漫画にしてみる体験会。主催は琴平町の地域おこし協力隊 あっきーさん。歴史に詳しくなくても、AIを始めて使う方でも大丈夫。みんなで一緒に作っていきましょう。",
+      "fee": "0",
+      "organizer": "",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "40f0b4e5-ff5b-81a4-b3de-f3d07c5adc34",
       "title": "月次祭",
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
@@ -1598,6 +1640,25 @@ window.NOTION_DATA = {
       "comment": "会場: 高松築港駅〜琴電琴平駅 ことでん（高松琴平電気鉄道）が新型車両2000形の観光列車を2027年1月16日に運行します。高松築港駅から琴電琴平駅まで、弁当やグッズ、入浴券などが含まれた体験ツアーです。",
       "fee": "11000",
       "organizer": "ことでん（高松琴平電気鉄道）",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4370b4e5-ff5b-806e-91ff-feafd80e19f0",
+      "title": "あなたにもできる AI体験会「琴平町のお話を、AIを使って4コマ漫画にしてみよう」",
+      "url": "https://forms.gle/Kv5QqvWUvNZUTxpo7",
+      "start": "2027-01-12T13:30",
+      "end": "2027-01-12T15:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "カフェ 象山",
+      "address": "香川県仲多度郡琴平町榎井553−1",
+      "image": "assets/thumbs/4370b4e5ff5b806e91fffeafd80e19f0.webp",
+      "comment": "琴平町の昔話を、AIを使って4コマ漫画にしてみる体験会。主催は琴平町の地域おこし協力隊 あっきーさん。歴史に詳しくなくても、AIを始めて使う方でも大丈夫。みんなで一緒に作っていきましょう。",
+      "fee": "0",
+      "organizer": "",
       "calendar": [
         "基本のイベント"
       ],
@@ -2465,7 +2526,7 @@ window.NOTION_DATA = {
       "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
       "start": "2026-12-16T19:00",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2484,7 +2545,7 @@ window.NOTION_DATA = {
       "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
       "start": "2026-12-15T20:00",
       "end": "2026-12-15T21:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "オンライン",
       "place": "",
       "address": "",
@@ -2503,7 +2564,7 @@ window.NOTION_DATA = {
       "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
       "start": "2026-12-15T19:00",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2517,12 +2578,31 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4370b4e5-ff5b-80e2-8dea-e75f3b316b04",
+      "title": "あなたにもできる AI体験会「琴平町のお話を、AIを使って4コマ漫画にしてみよう」",
+      "url": "https://forms.gle/Kv5QqvWUvNZUTxpo7",
+      "start": "2026-12-15T13:30",
+      "end": "2026-12-15T15:30",
+      "status": "終了",
+      "city": "琴平町",
+      "place": "カフェ 象山",
+      "address": "香川県仲多度郡琴平町榎井553−1",
+      "image": "assets/thumbs/4370b4e5ff5b80e28deae75f3b316b04.webp",
+      "comment": "琴平町の昔話を、AIを使って4コマ漫画にしてみる体験会。主催は琴平町の地域おこし協力隊 あっきーさん。歴史に詳しくなくても、AIを始めて使う方でも大丈夫。みんなで一緒に作っていきましょう。",
+      "fee": "0",
+      "organizer": "",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "42f0b4e5-ff5b-81ff-902c-d92ca14ce600",
       "title": "おれんじカフェ「わ」",
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-15T13:30",
       "end": "2026-12-15T15:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2541,7 +2621,7 @@ window.NOTION_DATA = {
       "url": "https://topics.smt.docomo.ne.jp/article/ksb/region/ksb-17068383",
       "start": "2026-12-15T13:10",
       "end": "2026-12-15T14:45",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "琴平高校",
       "address": "香川県仲多度郡琴平町五條142-2",
@@ -2560,7 +2640,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-15T10:00",
       "end": "2026-12-15T11:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -5500,63 +5580,6 @@ window.NOTION_DATA = {
       "organizer": "",
       "calendar": [
         "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-811a-bda3-c3e2884c5704",
-      "title": "弁護士相談",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-16T13:00",
-      "end": "2026-10-16T15:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 地域福祉ステーション / 要予約 / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-814c-9c26-d93b1e1587ff",
-      "title": "バランスの美男美女",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-16T10:00",
-      "end": "2026-10-16T11:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8168-95fd-c5accbc2a5ec",
-      "title": "特設人権相談",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-16T09:00",
-      "end": "2026-10-16T12:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
       ],
       "featured": false
     }
