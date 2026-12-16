@@ -668,19 +668,37 @@ def save_shop_images(
     更新日をそのまま使わないのは、「表示対象」のチェックや住所の修正など、
     画像以外の編集でも日付が進んでしまうため。
     取り直しに失敗した時は前回の画像・鍵・日付のまま残し、次回また試す。
+    来月版（item["next"]）も同じ扱いで、別のファイル名（ページID＋next）に保存する。
+    月替わりに来月版が今月分へ移った時は、来月版だった時の updated を引き継ぐ
+    （移す時に画像を入れ直すので、Last-Modified だと移した日になってしまう）。
     (対象件数, 成功件数) を返す。
     """
     prev_by_id = {str(p.get("id", "")): p for p in prev_shops if isinstance(p, dict)}
     total = 0
     success = 0
-    for item in items:
-        edited = edited_date_jst(str(item.pop("edited", "")))
+    # (画像を持つ辞書, 保存名のもと, 前回の同じ枠, ページの更新日, 店名)
+    slots: list[tuple[dict[str, Any], str, dict[str, Any], str, str]] = []
+    for shop in items:
+        edited = edited_date_jst(str(shop.pop("edited", "")))
+        page_id = str(shop.get("id", ""))
+        prev = prev_by_id.get(page_id, {})
+        name = str(shop.get("name", ""))
+        prev_next = prev.get("next") or {}
+        slots.append((shop, page_id, prev, edited, name))
+        if shop.get("next"):
+            slots.append((shop["next"], f"{page_id}next", prev_next, edited, name))
+        if (
+            prev_next.get("updated")
+            and prev.get("month") != shop.get("month")
+            and prev_next.get("month") == shop.get("month")
+            and prev_next.get("sourcePost") == shop.get("sourcePost")
+        ):
+            shop["updated"] = prev_next["updated"]
+    for item, page_id, prev, edited, name in slots:
         url = item.get("image", "")
         if not url or url.startswith("assets/"):
             continue
         total += 1
-        page_id = str(item.get("id", ""))
-        prev = prev_by_id.get(page_id, {})
         key = item.get("imageKey", "")
         unchanged = bool(key) and prev.get("imageKey") == key
         meta: dict[str, str] = {}
@@ -688,14 +706,17 @@ def save_shop_images(
         if ok:
             item["image"] = local_path
             item["updated"] = (
-                (prev.get("updated") if unchanged else "")
+                (prev.get("updated") if unchanged else item.get("updated", ""))
                 or http_date_jst(meta.get("lastModified", ""))
                 or edited
             )
             success += 1
             continue
         fallback = find_local_thumb(page_id.replace("-", ""))
-        print(f"[警告] お店の画像を取得できませんでした: {item.get('name', '')}")
+        print(f"[警告] お店の画像を取得できませんでした: {name}")
+        if page_id.endswith("next") and prev.get("month") != item.get("month"):
+            # 残っているのは別の月の来月版なので使わない（画像なしなら表示側は出さない）
+            fallback = local_path = ""
         item["image"] = fallback or local_path
         item["imageKey"] = prev.get("imageKey", "")
         item["updated"] = prev.get("updated", "")
@@ -964,7 +985,7 @@ def parse_shop(page: dict[str, Any]) -> dict[str, Any]:
     """
     properties = page.get("properties", {})
     image = get_files_url(properties, "今月のカレンダー")
-    return {
+    shop = {
         "id": page.get("id", ""),
         "name": get_title(properties, "店名"),
         "genres": get_multi_select(properties, "ジャンル"),
@@ -985,6 +1006,17 @@ def parse_shop(page: dict[str, Any]) -> dict[str, Any]:
         "note": get_rich_text(properties, "備考"),
         "show": get_checkbox(properties, "表示対象"),
     }
+    # 来月版（届いたお店だけ）。今月分とは別の列に入り、表示側が「来月」タブに出す。
+    # 月替わりに今月分の列へ移すのは konpie-bot（src/utils/shop_calendar.py）
+    next_image = get_files_url(properties, "来月のカレンダー")
+    if next_image:
+        shop["next"] = {
+            "image": next_image,
+            "imageKey": image_source_key(next_image),
+            "month": get_rich_text(properties, "来月の更新月"),
+            "sourcePost": get_url(properties, "来月の元投稿URL"),
+        }
+    return shop
 
 
 def fetch_shops(token: str) -> list[dict[str, Any]]:
@@ -997,7 +1029,11 @@ def fetch_shops(token: str) -> list[dict[str, Any]]:
     sorts = [{"property": "店名", "direction": "ascending"}]
     pages = query_data_source(dsid, token, sorts, SHOP_MAX)
     items = [parse_shop(p) for p in pages]
-    return [item for item in items if item.get("show") and item.get("image")]
+    return [
+        item
+        for item in items
+        if item.get("show") and (item.get("image") or item.get("next"))
+    ]
 
 
 # ===== 団体（registry.json/data.jsからNotion 2DBへ移行。2026-09-05） =====

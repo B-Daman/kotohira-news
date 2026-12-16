@@ -906,6 +906,13 @@
     -webkit-box-orient:vertical;overflow:hidden}
   .shop-card-month{margin-top:4px;font-size:12px;color:var(--sub);font-weight:700}
   .old-flag{color:var(--accent-d);font-weight:900}
+  /* 今月／来月の切り替え（一覧の上のタブと、拡大ビューの中で共用） */
+  .shop-month-tabs{display:flex;gap:8px;margin:0 0 10px}
+  #shopcalListArea .shop-month-tabs{margin-bottom:14px}
+  .shop-month-tab{flex:1 1 0;min-height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;
+    color:var(--sub);font-family:inherit;font-size:14px;font-weight:700;cursor:pointer}
+  .shop-month-tab[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  .shop-month-tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
   /* 拡大ビュー：既存の詳細モーダル（#modalOverlay）をお店のときだけ拡大モードにする（openDetailModalが
      .shop-zoom-modeを付け、closeDetailModalが外す）。箱を画面幅いっぱい近くまで広げ、画像は高さ72vhまで
      containで最大化する。画像を<a>で包まないので別タブは開かない（ピンチ拡大はviewportが許可済み） */
@@ -1334,6 +1341,7 @@ let pinnedNavGroup = null;
 let suppressNavFocusOpen = false;
 let drawerLastFocusedEl = null;   // モバイルドロワーを開く直前のフォーカス先（閉じたら戻す）
 let weatherChipState = null;      // {data, cached}|null  loadWeatherWidgetが取得した予報（チップ・展開パネル共用。取得失敗時はnull）
+let shopMonthTab = "cur";         // 🏪 お店の営業カレンダーの月タブ（"cur"=今月 / "next"=来月。ページ内のみ保持）
 let shopGenreFilter = "";         // 🏪 お店の営業カレンダーのジャンル絞り込み（単一選択。空="すべて"。ページ内のみ保持）
 
 /* ===== 起動 ===== */
@@ -1807,6 +1815,10 @@ function onMainClick(e){
   if(orgRow){ location.hash = "#org=" + encodeURIComponent(orgRow.dataset.orgId); return; }
   const back = e.target.closest("[data-route]");
   if(back){ location.hash = "#" + back.dataset.route; return; }
+  const monthTabBtn = e.target.closest("[data-shop-month-tab]");
+  if(monthTabBtn){ setShopMonthTab(monthTabBtn.dataset.shopMonthTab); return; }
+  const editionBtn = e.target.closest("[data-shop-edition]");
+  if(editionBtn){ showShopEdition(editionBtn); return; }
   const openBtn = e.target.closest("[data-open-detail]");
   if(openBtn){
     const entry = itemRegistry[openBtn.dataset.openDetail];
@@ -4022,8 +4034,19 @@ function shopcalTabHTML(){
    ジャンルチップ切替のたびにこの関数だけ呼び直せばよい（#shopcalListAreaを丸ごと差し替え）。 */
 function shopcalListAreaHTML(shops){
   shops = shops || ND.shops;
+  /* 来月タブは、来月版が届いたお店が1店でもあるときだけ出す。中に並ぶのもそのお店だけ */
+  const nextShops = shops.filter(s => shopEditions(s).length > 1);
+  if(!nextShops.length) shopMonthTab = "cur";
+  const thisM = new Date().getMonth() + 1;
+  const monthTabsHtml = nextShops.length
+    ? `<div class="shop-month-tabs" role="group" aria-label="見る月を選ぶ">${[
+        ["cur", `今月（${thisM}月）`], ["next", `来月（${thisM % 12 + 1}月）`]
+      ].map(([key,label]) => `<button type="button" class="shop-month-tab" data-shop-month-tab="${key}" aria-pressed="${shopMonthTab===key}">${label}</button>`).join("")}</div>`
+    : "";
+  if(shopMonthTab === "next") shops = nextShops;
   const genreSet = new Set();
   shops.forEach(s => (Array.isArray(s.genres) ? s.genres : []).forEach(g => genreSet.add(g)));
+  if(!genreSet.has(shopGenreFilter)) shopGenreFilter = "";  // 月を切り替えた先に無いジャンルは「すべて」に戻す
   const chipKeys = [""].concat(Array.from(genreSet));
   const chipsHtml = chipKeys.map(key=>{
     const on = shopGenreFilter === key;
@@ -4033,19 +4056,34 @@ function shopcalListAreaHTML(shops){
   const gridHtml = filtered.length
     ? `<div class="shop-grid">${filtered.map(shopCardHTML).join("")}</div>`
     : emptyMsg("該当するお店がありません。");
-  return `<div class="genre-chips" role="group" aria-label="ジャンルで絞り込む">${chipsHtml}</div>
+  return `${monthTabsHtml}<div class="genre-chips" role="group" aria-label="ジャンルで絞り込む">${chipsHtml}</div>
     ${gridHtml}`;
 }
 function shopMonthLabel(month){
   const mm = ("" + (month||"")).match(/^(\d{4})-(\d{2})$/);
   return mm ? `${+mm[1]}年${+mm[2]}月版` : "";
 }
-function isShopMonthOld(month){
-  const mm = ("" + (month||"")).match(/^(\d{4})-(\d{2})$/);
-  if(!mm) return false;
+function shopThisMonth(){
   const now = new Date();
-  const thisMonth = `${now.getFullYear()}-${pad2(now.getMonth()+1)}`;
-  return month < thisMonth;
+  return `${now.getFullYear()}-${pad2(now.getMonth()+1)}`;
+}
+function isShopMonthOld(month){
+  return /^\d{4}-\d{2}$/.test("" + (month||"")) && month < shopThisMonth();
+}
+/* いま見せるカレンダーを、先に見せる順で返す（1件か2件）。来月版（shop.next）が届いていれば
+   今月版と両方。来月版の月になったら、データの更新を待たずにその月の版だけにする */
+function shopEditions(shop){
+  const next = shop.next;
+  if(!next || !safeUrl(next.image) || !/^\d{4}-\d{2}$/.test("" + (next.month||""))) return [shop];
+  const now = new Date(), nm = new Date(now.getFullYear(), now.getMonth() + 1, 1);
+  if(next.month > `${nm.getFullYear()}-${pad2(nm.getMonth()+1)}`) return [shop];   // 再来月以降の版は、来月になるまで出さない
+  if(safeUrl(shop.image) && next.month <= ("" + (shop.month||""))) return [shop];  // 今月版の方が新しい（来月分の消し残り）
+  return (next.month <= shopThisMonth() || !safeUrl(shop.image)) ? [next] : [shop, next];
+}
+/* いま選んでいる月タブで見せる版 */
+function shopEditionForTab(shop){
+  const eds = shopEditions(shop);
+  return (shopMonthTab === "next" && eds[1]) || eds[0];
 }
 /* updated＝画像を差し替えた時のNotionの更新日（YYYY-MM-DD。fetch_notion.py の save_shop_images が付ける）。
    「いつ時点の情報か」を見る人に伝えるための表示（2026-12-03 本人指示）。 */
@@ -4059,9 +4097,10 @@ function shopUpdatedLabel(updated){
    画像のalt""は、同じボタン内の店名テキストが読み上げられるため重複を避ける意図。 */
 function shopCardHTML(shop){
   const slug = registerItem(shop, "shop");
-  const imgSrc = safeUrl(shop.image);
-  const monthLabel = shopMonthLabel(shop.month);
-  const isOld = isShopMonthOld(shop.month);
+  const main = shopEditionForTab(shop);
+  const imgSrc = safeUrl(main.image);
+  const monthLabel = shopMonthLabel(main.month);
+  const isOld = isShopMonthOld(main.month);
   return `<button type="button" class="shop-card" data-open-detail="${esc(slug)}" aria-haspopup="dialog">
     ${imgSrc ? `<img class="shop-card-img" src="${esc(imgSrc)}" alt="" loading="lazy" onerror="this.style.display='none'">` : ""}
     <div class="shop-card-body">
@@ -4080,6 +4119,15 @@ function setShopGenreFilter(key){
   const btn = Array.from(host.querySelectorAll("[data-shop-genre]")).find(b => b.dataset.shopGenre === key);
   if(btn) try{ btn.focus({preventScroll:true}); }catch(e){ btn.focus(); }
 }
+/* 今月／来月タブの切り替え（onMainClickの[data-shop-month-tab]から呼ばれる） */
+function setShopMonthTab(key){
+  shopMonthTab = key;
+  const host = document.getElementById("shopcalListArea");
+  if(!host) return;
+  host.innerHTML = shopcalListAreaHTML();
+  const btn = host.querySelector(`[data-shop-month-tab="${shopMonthTab}"]`);
+  if(btn) btn.focus({preventScroll:true});
+}
 /* お店詳細モーダルのSNSバッジ。field=お店データのキー、cls=既存.lkバッジのクラス名（linksタブ・
    団体タブと共用。hpだけ.lk.websiteに寄せる）、label=表示テキスト */
 const SHOP_SNS = [
@@ -4094,10 +4142,13 @@ const SHOP_SNS = [
    リンク類（元の投稿＝既存.modal-link大ボタン・SNSバッジ・地図）は画像の下にまとめる。 */
 function shopModalHTML(shop){
   const genres = Array.isArray(shop.genres) ? shop.genres : [];
-  const imgSrc = safeUrl(shop.image);
-  const monthLabel = shopMonthLabel(shop.month);
-  const isOld = isShopMonthOld(shop.month);
-  const updatedLabel = shopUpdatedLabel(shop.updated);
+  const editions = shopEditions(shop);
+  const shown = editions.indexOf(shopEditionForTab(shop));  // 選んでいる月タブの版から見せる
+  const tabsHtml = editions.length > 1
+    ? `<div class="shop-month-tabs" role="group" aria-label="見る月を選ぶ">${editions.map((ed,i)=>
+        `<button type="button" class="shop-month-tab" data-shop-edition="${i}" aria-pressed="${i===shown}">${esc(shopMonthLabel(ed.month) || "今月版")}</button>`).join("")}</div>`
+    : "";
+  const monthLabel = editions.length > 1 ? "" : shopMonthLabel(editions[0].month);
   const metaHtml = (genres.length || monthLabel)
     ? `<div class="shop-zoom-meta">${genres.map(g=>`<span class="modal-badge status-upcoming">${esc(g)}</span>`).join("")}${monthLabel ? `<span class="shop-zoom-month">${esc(monthLabel)}</span>` : ""}</div>`
     : "";
@@ -4105,11 +4156,9 @@ function shopModalHTML(shop){
     const u = safeUrl(shop[s.field]);
     return u ? `<a class="lk ${s.cls}" href="${esc(u)}">${s.label}↗</a>` : "";
   }).filter(Boolean).join("");
-  const sourcePost = safeUrl(shop.sourcePost);
   const mapUrl = safeUrl(shop.map);
-  const linksHtml = (sourcePost || snsHtml || mapUrl)
+  const linksHtml = (snsHtml || mapUrl)
     ? `<div class="shop-zoom-links">
-      ${sourcePost ? `<a class="modal-link" href="${esc(sourcePost)}" target="_blank" rel="noopener">元の投稿を見る ↗</a>` : ""}
       ${snsHtml ? `<div class="links shop-sns">${snsHtml}</div>` : ""}
       ${mapUrl ? `<div style="margin-top:10px"><a class="modal-link secondary" href="${esc(mapUrl)}" target="_blank" rel="noopener">地図を見る ↗</a></div>` : ""}
     </div>`
@@ -4117,11 +4166,26 @@ function shopModalHTML(shop){
   return `
     <h3 class="modal-title" id="modalTitle">${esc(shop.name)}</h3>
     ${metaHtml}
-    ${imgSrc ? `<img class="shop-zoom-img" src="${esc(imgSrc)}" alt="${esc(shop.name)}の営業カレンダー${monthLabel ? "（"+esc(monthLabel)+"）" : ""}" onerror="this.style.display='none'">` : ""}
+    ${tabsHtml}
+    ${editions.map((ed,i)=>`<div data-shop-pane="${i}"${i===shown ? "" : " hidden"}>${shopEditionHTML(shop.name, ed)}</div>`).join("")}
+    ${linksHtml}`;
+}
+/* 拡大ビューのうち、月ごとに変わる部分（画像・いつ時点の情報か・元の投稿） */
+function shopEditionHTML(name, ed){
+  const imgSrc = safeUrl(ed.image);
+  const monthLabel = shopMonthLabel(ed.month);
+  const updatedLabel = shopUpdatedLabel(ed.updated);
+  const sourcePost = safeUrl(ed.sourcePost);
+  return `${imgSrc ? `<img class="shop-zoom-img" src="${esc(imgSrc)}" alt="${esc(name)}の営業カレンダー${monthLabel ? "（"+esc(monthLabel)+"）" : ""}" onerror="this.style.display='none'">` : ""}
     ${updatedLabel
       ? `<div class="towncal-notice" style="margin-top:8px">${esc(updatedLabel)}時点の情報です。最新はお店のSNSでご確認ください。</div>`
-      : (isOld ? `<div class="towncal-notice" style="margin-top:8px">この画像は${esc(monthLabel)}です。最新はお店のSNSでご確認ください。</div>` : "")}
-    ${linksHtml}`;
+      : (isShopMonthOld(ed.month) ? `<div class="towncal-notice" style="margin-top:8px">この画像は${esc(monthLabel)}です。最新はお店のSNSでご確認ください。</div>` : "")}
+    ${sourcePost ? `<div class="shop-zoom-links"><a class="modal-link" href="${esc(sourcePost)}" target="_blank" rel="noopener">元の投稿を見る ↗</a></div>` : ""}`;
+}
+function showShopEdition(btn){
+  const body = document.getElementById("modalBody");
+  body.querySelectorAll("[data-shop-edition]").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+  body.querySelectorAll("[data-shop-pane]").forEach(p => { p.hidden = p.dataset.shopPane !== btn.dataset.shopEdition; });
 }
 
 /* ===== 🔗 リンクタブ（公式サイトへのリンク集。links-data.js 由来・コード直書き） ===== */
