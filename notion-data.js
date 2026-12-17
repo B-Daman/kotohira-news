@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-17 17:46",
+  "fetched": "2026-12-18 00:59",
   "news": [
     {
       "id": "4380b4e5-ff5b-81fb-8c98-d8bc224103ba",
@@ -1118,46 +1118,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "3ff0b4e5-ff5b-817e-98b2-d45fcf1acc7a",
-      "title": "琴平町ふるさと住民登録制度におけるプライバシーポリシーについて",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/0/12082.html",
-      "summary": "琴平町は総務省所管の「ふるさと住民登録制度モデル事業」のモニター実証事業を実施しており、実証モニターが試用版アプリを使用してアンケートに回答する際の個人情報取得について、プライバシーポリシーを作成・公開した。",
-      "org": "琴平町公式ホームページ",
-      "media": "行政",
-      "date": "2026-10-16",
-      "thumbnail": "assets/thumbs/3ff0b4e5ff5b817e98b2d45fcf1acc7a.png",
-      "duplicate": false,
-      "pickup": false,
-      "show": true,
-      "thumbGeneric": true
-    },
-    {
-      "id": "3fb0b4e5-ff5b-816d-9292-c91fdffc72db",
-      "title": "２７年春の「四国こんぴら歌舞伎大芝居」に片岡仁左衛門さんの出演が決定",
-      "url": "https://topics.smt.docomo.ne.jp/article/ohk/region/ohk-33537?fm=latestnews",
-      "summary": "香川県琴平町の金丸座で２０２７年４月９日から２５日まで開催される「第四十回記念 四国こんぴら歌舞伎大芝居」に、片岡仁左衛門さんが出演することが決定した。１０月１６日にこんぴら歌舞伎のオフィシャルサイトで発表された。",
-      "org": "岡山香川ニュースOHK",
-      "media": "テレビ",
-      "date": "2026-10-16",
-      "thumbnail": "assets/thumbs/3fb0b4e5ff5b816d9292c91fdffc72db.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "3fb0b4e5-ff5b-814f-986b-d7d5af903cf8",
-      "title": "琴平観光物産展 in 台湾瑞芳",
-      "url": "https://www.kotohirakankou.jp/news/entry-631.html",
-      "summary": "琴平町とこんぴら観光まちづくり協会が、台湾新北市瑞芳区にて琴平町の観光・特産品を紹介する物産展を開催。商談会、試食販売、文化交流を目的とする。",
-      "org": "こんぴら観光まちづくり協会",
-      "media": "Webメディア",
-      "date": "2026-10-16",
-      "thumbnail": "assets/thumbs/3fb0b4e5ff5b814f986bd7d5af903cf8.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2127,7 +2087,8 @@ window.NOTION_DATA = {
       "fee": "",
       "organizer": "",
       "calendar": [
-        "こんぴらカレンダー"
+        "こんぴらカレンダー",
+        "基本のイベント"
       ],
       "featured": false
     },
@@ -2499,7 +2460,7 @@ window.NOTION_DATA = {
       "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
       "start": "2026-12-18T19:00",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2518,7 +2479,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-18T13:00",
       "end": "2026-12-18T15:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2537,7 +2498,7 @@ window.NOTION_DATA = {
       "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
       "start": "2026-12-17T19:00",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2556,7 +2517,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DgTT4HMgkaZ/",
       "start": "2026-12-17T18:30",
       "end": "2026-12-17T20:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "つるや旅館",
       "address": "766-0001 香川県仲多度郡琴平町620",
@@ -2575,7 +2536,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-17T14:15",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2594,7 +2555,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-17T13:15",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2613,7 +2574,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-17T10:30",
       "end": "2026-12-17T11:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2632,7 +2593,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-17T09:00",
       "end": "2026-12-17T12:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -5629,44 +5590,6 @@ window.NOTION_DATA = {
       "organizer": "",
       "calendar": [
         "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3d50b4e5-ff5b-8152-9bb6-f6ff0c82f387",
-      "title": "みんなで楽しむインクルーシブスポーツ ボッチャ教室＆交流大会",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/25/11981.html",
-      "start": "2026-10-18T10:00",
-      "end": "2026-10-18T12:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "琴平町総合センター",
-      "address": "〒766-0004 香川県仲多度郡琴平町榎井817−9",
-      "image": "",
-      "comment": "会場: 総合センター 2階大ホール 東京パラリンピックで注目を集めた「ボッチャ」の教室と交流大会を開催します。香川県リハビリテーションセンターから講師を招き、障がいのある方もない方も、年齢や性別を問わず参加できます。",
-      "fee": "0",
-      "organizer": "琴平町福祉課・生涯学習課",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3f40b4e5-ff5b-8012-8e2d-f7593297f163",
-      "title": "大歳神社秋祭り（秋季大祭）2日目",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-528.html",
-      "start": "2026-10-18",
-      "end": "2026-10-18",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "大歳神社",
-      "address": "〒766-0006 香川県仲多度郡琴平町上櫛梨1261",
-      "image": "assets/thumbs/3f40b4e5ff5b80128e2df7593297f163.webp",
-      "comment": "毎年10月の第三週に上櫛梨（象郷地区）の大歳神社で開催される秋祭り。獅子舞や琴平の里神楽が奉納される。地区内外・旅行者の見学も自由。",
-      "fee": "0",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
       ],
       "featured": false
     }
