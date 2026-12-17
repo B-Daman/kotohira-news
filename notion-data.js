@@ -1,7 +1,34 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-17 00:35",
+  "fetched": "2026-12-17 10:53",
   "news": [
+    {
+      "id": "4380b4e5-ff5b-81fb-8c98-d8bc224103ba",
+      "title": "コスプレで琴平散策を　１９日に催し、写真撮影も｜四国新聞WEB朝刊 - 四国新聞",
+      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026121700000001700",
+      "summary": "アニメやゲーム、漫画のキャラクターでコスプレして琴平町の町並みを散策するイベント。金刀比羅宮表参道周辺で開催される。",
+      "org": "四国新聞",
+      "media": "新聞",
+      "date": "2026-12-16",
+      "thumbnail": "assets/thumbs/4380b4e5ff5b81fb8c98d8bc224103ba.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true,
+      "thumbGeneric": true
+    },
+    {
+      "id": "4380b4e5-ff5b-81c1-9204-f4b39b025c07",
+      "title": "田んぼで年齢不詳の男性の遺体が見つかる　身元と死因を調査中　香川・琴平町 - Infoseek",
+      "url": "https://news.infoseek.co.jp/article/ksb_17138498/",
+      "summary": "香川県琴平町苗田の田んぼ内で16日午後4時30分ごろ、犬の散歩中の男性が遺体を発見しました。身元や死因について警察が調査中です。",
+      "org": "Infoseek",
+      "media": "Webメディア",
+      "date": "2026-12-16",
+      "thumbnail": "assets/thumbs/4380b4e5ff5b81c19204f4b39b025c07.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "4380b4e5-ff5b-81dd-93cd-e5f5900c0819",
       "title": "第四十回記念四国こんぴら歌舞伎大芝居のぼり募集について - 琴平町公式ホームページ",
@@ -11,6 +38,19 @@ window.NOTION_DATA = {
       "media": "行政",
       "date": "2026-12-16",
       "thumbnail": "assets/thumbs/4380b4e5ff5b81dd93cde5f5900c0819.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4380b4e5-ff5b-818b-ab76-f687e90f5e20",
+      "title": "「剣道」VS「なぎなた」の熱い戦い 2026年の勝者は？琴平高校で年末恒例の異種武道大会 香川 - KSBニュース",
+      "url": "https://news.ksb.co.jp/article/17133348",
+      "summary": "琴平高校で毎年12月に開催される年末恒例の異種武道大会。2026年は剣道部となぎなた部が対戦し、なぎなた部が2年ぶりの勝利を収めた。",
+      "org": "KSBニュース",
+      "media": "テレビ",
+      "date": "2026-12-15",
+      "thumbnail": "assets/thumbs/4380b4e5ff5b818bab76f687e90f5e20.webp",
       "duplicate": false,
       "pickup": false,
       "show": true
@@ -53,6 +93,20 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
+    },
+    {
+      "id": "4370b4e5-ff5b-8101-9107-dce1ac149e8e",
+      "title": "来春採用の職員を募集　琴平町｜四国新聞WEB朝刊 - 四国新聞",
+      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026121500000002400",
+      "summary": "琴平町は来春採用の職員を募集している。一般行政（大卒程度）が若干名、建築が2人程度で、受け付けは12月20日まで。",
+      "org": "四国新聞",
+      "media": "新聞",
+      "date": "2026-12-14",
+      "thumbnail": "assets/thumbs/4370b4e5ff5b81019107dce1ac149e8e.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true,
+      "thumbGeneric": true
     },
     {
       "id": "4340b4e5-ff5b-819e-8ec6-f9e9d8f18ddd",
@@ -732,7 +786,8 @@ window.NOTION_DATA = {
       "thumbnail": "assets/thumbs/40a0b4e5ff5b8123a1c0e80a4edd81b9.webp",
       "duplicate": false,
       "pickup": false,
-      "show": true
+      "show": true,
+      "thumbGeneric": true
     },
     {
       "id": "40a0b4e5-ff5b-819b-adb7-dc7ddd0305ed",
@@ -1008,7 +1063,8 @@ window.NOTION_DATA = {
       "thumbnail": "assets/thumbs/4010b4e5ff5b8117ba87c2105dad4168.webp",
       "duplicate": false,
       "pickup": false,
-      "show": true
+      "show": true,
+      "thumbGeneric": true
     },
     {
       "id": "4040b4e5-ff5b-8171-a96c-e6adf0166187",
