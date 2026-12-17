@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-17 10:53",
+  "fetched": "2026-12-17 17:46",
   "news": [
     {
       "id": "4380b4e5-ff5b-81fb-8c98-d8bc224103ba",
@@ -2398,6 +2398,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4390b4e5-ff5b-80e6-a791-c8ee05b08816",
+      "title": "mokuno POP UP exhibition「感情を纏う、もうひとつのクローゼット」2日目",
+      "url": "https://www.instagram.com/p/DhAxOehHzcP/",
+      "start": "2026-12-20T11:00",
+      "end": "2026-12-20T16:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "Sando Sand. Stand",
+      "address": "香川県仲多度郡琴平町725 HAKOBUNEビル 1F",
+      "image": "assets/thumbs/4390b4e5ff5b80e6a791c8ee05b08816.webp",
+      "comment": "会場: Sando Sand. Stand 編みもの作家mokunoによる新作コレクション展示会を開催。12月19日（土）・20日（日）の2日間、Sando Sand. Standで「EMOTIONAL WARDROBE」をテーマにした作品展示を行う。",
+      "fee": "",
+      "organizer": "Sando Sand. Stand / mokuno",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "4310b4e5-ff5b-815f-b0ba-f727aeb954ba",
       "title": "子どもドッジボール体験会",
       "url": "https://www.instagram.com/p/DgrR-7yRm7a/",
@@ -2433,6 +2452,25 @@ window.NOTION_DATA = {
       "calendar": [
         "基本のイベント",
         "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4390b4e5-ff5b-817e-97fa-c8dabc18d727",
+      "title": "mokuno POP UP exhibition「感情を纏う、もうひとつのクローゼット」1日目",
+      "url": "https://www.instagram.com/p/DhAxOehHzcP/",
+      "start": "2026-12-19T11:00",
+      "end": "2026-12-19T16:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "Sando Sand. Stand",
+      "address": "香川県仲多度郡琴平町725 HAKOBUNEビル 1F",
+      "image": "assets/thumbs/4390b4e5ff5b817e97fac8dabc18d727.webp",
+      "comment": "会場: Sando Sand. Stand 編みもの作家mokunoによる新作コレクション展示会を開催。12月19日（土）・20日（日）の2日間、Sando Sand. Standで「EMOTIONAL WARDROBE」をテーマにした作品展示を行う。",
+      "fee": "",
+      "organizer": "Sando Sand. Stand / mokuno",
+      "calendar": [
+        "基本のイベント"
       ],
       "featured": false
     },
@@ -6045,6 +6083,7 @@ window.NOTION_DATA = {
         "facebook": ""
       },
       "instagram": [
+        "https://www.instagram.com/p/DhAVp3sGHi-/",
         "https://www.instagram.com/reel/Dg9w6yqxulw/",
         "https://www.instagram.com/p/Dg1PDMlxueE/",
         "https://www.instagram.com/p/Dgw4-cCxY7O/",
@@ -6190,6 +6229,9 @@ window.NOTION_DATA = {
         "facebook": "https://www.facebook.com/kotohira.chiikiokoshi/"
       },
       "instagram": [
+        "https://www.instagram.com/reel/DhB3YgDSmza/",
+        "https://www.instagram.com/reel/DhB284JSAZY/",
+        "https://www.instagram.com/reel/DhB0t6_yC0u/",
         "https://www.instagram.com/p/Dg_zZreSNPa/",
         "https://www.instagram.com/p/Dg_y0Mtyia_/",
         "https://www.instagram.com/p/Dg9_bdSpx9E/",
