@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-18 00:59",
+  "fetched": "2026-12-19 04:11",
   "news": [
     {
       "id": "4380b4e5-ff5b-81fb-8c98-d8bc224103ba",
@@ -2402,7 +2402,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DfUG2rGKDDt/",
       "start": "2026-12-19T13:30",
       "end": "2026-12-19T15:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "琴平町総合センター",
       "address": "〒766-0004 香川県仲多度郡琴平町榎井817−9",
@@ -2422,7 +2422,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DhAxOehHzcP/",
       "start": "2026-12-19T11:00",
       "end": "2026-12-19T16:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "Sando Sand. Stand",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル 1F",
@@ -2441,7 +2441,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DfZPGedj3_h/",
       "start": "2026-12-19T10:00",
       "end": "2026-12-19T16:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "町内各所",
       "address": "",
@@ -2460,7 +2460,7 @@ window.NOTION_DATA = {
       "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
       "start": "2026-12-18T19:00",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2479,7 +2479,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-18T13:00",
       "end": "2026-12-18T15:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
