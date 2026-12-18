@@ -2,13 +2,13 @@
 
 表示部（`index.html`）のサイト名は **「ことひらいふ」**（サブコピー「香川県琴平町の“今”をお届け」。2026-07-09〜10に改称。旧名称「琴平町 発信ダッシュボード」／旧サブコピー「団体ごとの発信を1か所に」）。
 香川県琴平町のニュース・イベント・キャンペーン・体験/滞在・うどん店・駐車場情報と、町を盛り上げる複数団体（またたびプロジェクト／こんぴら観光まちづくり協会 ほか）の複数媒体（note・X・Instagram・HP等）の発信、公式窓口へのリンクを1か所に集約する静的サイト。
-毎週の琴平町DAO定例の「今週のことひらニュース」収集を楽にすることが動機で始まり、現在は9タブ構成の表示部として再設計済み（将来は一般公開）。
+毎週の琴平町DAO定例の「今週のことひらニュース」収集を楽にすることが動機で始まり、現在はナビ2階層（5グループ・11ページ）の表示部として公開済み（https://kotohilife.com/ ）。
 
 ## 構成
 
 ```
 kotohira-news/
-├── index.html         表示部の正本（上部固定9タブ＋ハッシュルーティング）
+├── index.html         表示部の正本（ナビ2階層・5グループ11ページ＋ハッシュルーティング）
 ├── index-legacy.html   旧・表示部（4タブ版。履歴として保持）
 ├── data.js             団体×SNS発信の表示データ（/kotohira-news スキルが再生成。手編集しない）
 ├── notion-data.js      ニュース/イベント/キャンペーン/体験・滞在の表示データ（scripts/fetch_notion.py が再生成。手編集しない）
@@ -18,7 +18,7 @@ kotohira-news/
 ├── links-data.js       🔗リンクタブのデータ（Notion連携ではなく手編集運用）
 ├── registry.json       団体×媒体の元データ（正本。ここを編集して育てる）
 ├── scripts/
-│   ├── fetch_notion.py  Notion 3DB（+体験・滞在DB）→ notion-data.js 生成（pip依存なし）
+│   ├── fetch_notion.py  Notion 7DB（ニュース/イベント/キャンペーン/お店/団体/関連団体の投稿/会場）→ notion-data.js 生成（pip依存なし）
 │   └── README.md
 ├── assets/
 │   ├── thumbs/          ニュース/イベント等のサムネ（Notion署名URL失効対策でローカル保存）
@@ -48,7 +48,7 @@ kotohira-news/
 2. `index.html` をブラウザで開けば最新が反映される
 
 **ニュース／イベント／キャンペーン／体験・滞在（notion-data.js）**
-1. Notion 3DB（+体験・滞在DB）が最新であること（収集は別リポジトリ konpie-bot が常時実施）
+1. Notion の各DBが最新であること（収集は別リポジトリ konpie-bot が常時実施）
 2. `python scripts/fetch_notion.py` を実行 → `notion-data.js` を再生成（サムネは `assets/thumbs/` に保存）
 
 **🔗リンクタブ（links-data.js）**
@@ -71,10 +71,10 @@ kotohira-news/
 ロジックはグローバルスキルに置く（このリポジトリには含めない）:
 `C:\Users\user\.claude\skills\kotohira-news\SKILL.md`
 
-## 公開（予定・案2）
+## 公開
 
-GitHub Pages でリポジトリ直下を配信 → `https://<your-id>.github.io/kotohira-news/`。
-将来は GitHub Actions で定期的に `data.js` を自動更新する構成へ拡張可能。
+Cloudflare Pages（push で自動デプロイ）→ https://kotohilife.com/ 。GitHub Pages（リポジトリ直下の配信）も残してある。
+データは GitHub Actions が自動更新する（`update-notion-data.yml`＝毎時30分、`update-dam-data.yml`＝毎日 JST 12:00）。
 
 ## 安全
 

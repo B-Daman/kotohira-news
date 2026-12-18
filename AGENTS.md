@@ -1,12 +1,12 @@
 # kotohira-news
 
-表示名「ことひらいふ」。琴平町のニュース・イベント・キャンペーン・グルメ等を集約する静的サイト。将来のGitHub Pages公開を想定している（現時点では予定段階、README記載）。
+表示名「ことひらいふ」。琴平町のニュース・イベント・キャンペーン・グルメ等を集約する静的サイト。2026-07-19 に GitHub Pages で公開し、2026-08-26 に https://kotohilife.com/ （Cloudflare Pages。push で自動デプロイ）へ移行した。GitHub Pages も残してある。
 
 ## Scope And Sources of Truth
 
 - 表示部の正本は `index.html`。`index-legacy.html` / `index-redesign.html` / `index-redesign2.html` / `index-before-portal-sidebar-20260714.html` は旧版・比較用であり、通常の作業対象ではない。
 - データは複数系統あり、それぞれ生成経路が異なる。**手編集せず生成元を経由する**:
-  - Notion 3DB（イベント/キャンペーン/ニュース）→ `scripts/fetch_notion.py` 経由で `notion-data.js` を再生成（GitHub Actions `.github/workflows/update-notion-data.yml` が毎日15:00 UTC＝JST 0:00に自動実行し、コミット・pushまで行う）
+  - Notion（イベント/キャンペーン/ニュース ほか。お店・団体・投稿・会場を含め計7DB）→ `scripts/fetch_notion.py` 経由で `notion-data.js` を再生成（GitHub Actions `.github/workflows/update-notion-data.yml` が毎時30分〈JST 6:30〜翌0:30。cron `30 21-23,0-15 * * *` UTC〉に自動実行し、内容が変わった回だけコミット・pushまで行う）
   - 早明浦ダム貯水率（香川県「かがわの水」。2026-11-29 に国交省の旧取得元の廃止を受けて切り替え）→ `scripts/fetch_dam.py` 経由で `dam-data.js` を再生成（GitHub Actions `.github/workflows/update-dam-data.yml` が1日1回＝03:00 UTC〈JST 12:00〉に自動実行し、県のページが替わっていればコミット・pushまで行う。平日更新の0時現在の値でリアルタイム値ではないため、表示側は必ず日時を明示する。国交省「川の防災情報」は定期的な自動収集を控えるよう明記しているので取得に使わない）
   - 琴平町お店DB（お店の営業カレンダー）→ Notion 3DBと同じ `scripts/fetch_notion.py` 経由で `notion-data.js` の `shops` キーを再生成（表示対象✓かつ画像ありのみ。画像はNotionネイティブアップロードのためassets/thumbsへローカル保存）。来月版は別の3列（来月のカレンダー／来月の更新月／来月の元投稿URL）→ `shops[].next` に入り、サイトの「来月」タブに出る。月替わりに今月分の列へ移すのは konpie-bot
   - 団体（2026-09-05にNotionへ移行）→ 団体DB「琴平町関連団体」＋投稿DB「関連団体の投稿」の2DBを同じ `scripts/fetch_notion.py` 経由で取得し、`notion-data.js` の `orgs` キーを再生成する。団体DBの表示対象✓のみ、投稿DBは全行対象（表示対象列が無い）で投稿URLのドメインからinstagram/x等を自動判定、note等のテキスト記事は団体DBのnoteプロフィールURLから自動導出したRSSで別途取得する。表示側（`index.html`のND定義）は`notion-data.js`の`orgs`があればそれを正とし、無ければ`registry.json`→`data.js`（**レガシー・フォールバック。以後は凍結し、新規団体の追加はNotion側でのみ行う**）に落ちる
@@ -25,7 +25,7 @@
 ## Live Operations
 
 - GitHub Actions によるNotionデータの自動取得・自動コミット・自動pushは無人で動いている。手動での `git push` は既存の自動更新と衝突しないよう `git status` / `git log` を確認してから行う。
-- GitHub Pages公開後は、公開リポジトリに個人情報・未公開の数値をコミットしないよう特に注意する（現時点では公開は予定段階）。
+- 公開リポジトリに個人情報・未公開の数値をコミットしないよう特に注意する（公開済み）。
 
 ## Project Shape
 

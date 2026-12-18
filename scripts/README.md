@@ -1,6 +1,6 @@
 # scripts/fetch_notion.py
 
-Notionの「ニュースDB」「イベントDB」「キャンペーンDB」の3つを読み取り、
+Notionの「ニュースDB」「イベントDB」「キャンペーンDB」など（現在は お店・団体・関連団体の投稿・会場 を含む7DB）を読み取り、
 ダッシュボード表示用の `notion-data.js`（`window.NOTION_DATA`）を生成するスクリプトです。
 
 pip依存なし（Python標準ライブラリのみ）で動作します。
@@ -56,7 +56,9 @@ python scripts/compress_thumbs.py             # 実行（何度実行しても�
    （更新・挿入・削除の権限は付けない。konpie-bot側の書き込み用トークンとは別物にする）
 3. 発行された Internal Integration Secret（`ntn_...` など）を控える
 
-### 2. 3つのDBへコネクト
+### 2. 各DBへコネクト
+
+（以下は最初の3DBの例。現在はお店・団体・関連団体の投稿・会場の各DBにも同じコネクトが必要）
 
 Notion上で以下の3つのデータベースをそれぞれ開き、右上「...」メニュー →
 「コネクト」から、手順1で作成したインテグレーションを追加する。
@@ -110,8 +112,8 @@ python scripts/fetch_notion.py
 
 `notion-data.js` はダッシュボード（`index.html`）が読み込む静的データファイルです。
 
-**2026-07-19以降は GitHub Actions（`.github/workflows/update-notion-data.yml`）が毎日
-00:00 JST に本スクリプトを自動実行し、差分があればコミット・push（=GitHub Pages反映）します。**
+**GitHub Actions（`.github/workflows/update-notion-data.yml`）が毎時30分（JST 6:30〜翌0:30）に本スクリプトを自動実行し、
+差分があればコミット・push（=Cloudflare Pages 反映）します。**（2026-07-19 に毎日 00:00 JST で開始、2026-10-05 に毎時へ変更）
 トークンはリポジトリSecret `KOTOHIRA_DASHBOARD_NOTION_TOKEN` から渡されます。
 ローカルでの手動実行（.env利用）は、即時反映やデバッグ時の手段として引き続き使えます。
 （`data.js` はSNS由来の別データで、本スクリプトの対象外です）
