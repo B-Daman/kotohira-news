@@ -40,7 +40,7 @@
 - `scripts/fetch_towncal.py` — 🗓 こんぴらカレンダー月次更新スクリプト。町HPのPDF/画像URLからカレンダー面を取得し、
   assets/towncal/YYYY-MM.webp に変換保存、towncal-data.js の issues[] に追加する（--auto で広報一覧から自動判定）。`scripts/towncal_csv.py` は誌面画像から行事CSVを転記
 - `assets/` — サムネイル・リンク・体験・手動画像
-- `docs/` — 要件定義書・設計書・ロードマップ・運用手順・各種調査・統合カレンダー要件定義
+- 書類の置き場 — 要件定義書・設計書・ロードマップ・運用手順・各種調査・統合カレンダー要件定義は、このリポジトリの外（`..\kotohilife\site-docs\`・非公開）にある。2026-12-18 に `docs/` から移した。本書や各ファイルのコメントにある `docs/○○.md` はそこを指す。`docs/data/` だけはこのリポジトリに残る。**書類をこのリポジトリへ戻さない（公開されるため）**
 - `docs/開発ダッシュボード.base.html` — 開発ダッシュボードの**編集元**（各文書タブ＝原本md注入マーカー「本文」＋手書きの「追補」）。
   `python scripts/build_dashboard.py` で `docs/開発ダッシュボード.html`（生成物・直接編集しない）を生成する
 - `scripts/build_dashboard.py` — 開発ダッシュボードのビルド（pip依存なし。base内の `@MD`/`@CODE`/`@BUILT`/`@MTIME` マーカーへ原本・更新日を注入）

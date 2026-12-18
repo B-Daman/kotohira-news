@@ -2,6 +2,7 @@
 """
 開発ダッシュボードのビルド（pip依存なし）
 
+  （書類の置き場＝../kotohilife/site-docs/。マーカーの docs/X はそこを指す。docs/data/ だけはこのリポジトリ）
   docs/開発ダッシュボード.base.html   … 手編集する正本（前半の編集済みタブ＋注入マーカー）
   docs/開発ダッシュボード.html        … 生成物（直接編集しない。次回ビルドで上書きされる）
 
@@ -29,8 +30,17 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = ROOT / "docs" / "開発ダッシュボード.base.html"
-OUT = ROOT / "docs" / "開発ダッシュボード.html"
+# 書類の置き場（非公開）。2026-12-18 に公開リポジトリの docs/ から移した。docs/data/ だけはこのリポジトリに残る。
+DOCS = ROOT.parent / "kotohilife" / "site-docs"
+BASE = DOCS / "開発ダッシュボード.base.html"
+OUT = DOCS / "開発ダッシュボード.html"
+
+
+def src_path(rel: str) -> Path:
+    """マーカーの相対パスを実体へ。'docs/X' は書類の置き場、'docs/data/…' とそれ以外はこのリポジトリ。"""
+    if rel.startswith("docs/") and not rel.startswith("docs/data/"):
+        return DOCS / rel[len("docs/"):]
+    return ROOT / rel
 
 MARK_MD = re.compile(r"<!--@MD\s+(.+?)\s*-->")
 MARK_CODE = re.compile(r"<!--@CODE\s+(.+?)\s*-->")
@@ -233,7 +243,7 @@ def mtime_str(path: Path) -> str:
 
 
 def render_md(rel: str) -> str:
-    path = ROOT / rel
+    path = src_path(rel)
     md = path.read_text(encoding="utf-8")
     title = path.stem
     m = re.search(r"^#\s+(.+?)\s*$", md, re.M)
@@ -245,17 +255,17 @@ def render_md(rel: str) -> str:
         '<div class="section-title" id="doc-%s">%s<span class="sub">%s・更新 %s</span></div>\n'
         '<div class="doc-src">原本: <a href="%s">%s</a>（本タブは原本の写し。編集は原本側で）</div>\n'
         '<div class="doc">\n%s\n</div>'
-        % (slug(path), html.escape(title), html.escape(rel), mtime_str(path), file_url(path), html.escape(rel), body)
+        % (slug(ROOT / rel), html.escape(title), html.escape(rel), mtime_str(path), file_url(path), html.escape(rel), body)
     )
 
 
 def render_code(rel: str) -> str:
-    path = ROOT / rel
+    path = src_path(rel)
     return (
         '<div class="section-title" id="doc-%s">%s<span class="sub">更新 %s</span></div>\n'
         '<div class="doc-src">原本: <a href="%s">%s</a></div>\n'
         '<pre class="src"><code>%s</code></pre>'
-        % (slug(path), html.escape(path.name), mtime_str(path), file_url(path), html.escape(rel),
+        % (slug(ROOT / rel), html.escape(path.name), mtime_str(path), file_url(path), html.escape(rel),
            html.escape(path.read_text(encoding="utf-8")))
     )
 
@@ -269,21 +279,21 @@ def build() -> int:
 
     def sub_md(m):
         rel = m.group(1).strip()
-        if not (ROOT / rel).exists():
+        if not src_path(rel).exists():
             missing.append(rel)
             return '<div class="note warn">原本が見つかりません: %s</div>' % html.escape(rel)
         return render_md(rel)
 
     def sub_code(m):
         rel = m.group(1).strip()
-        if not (ROOT / rel).exists():
+        if not src_path(rel).exists():
             missing.append(rel)
             return '<div class="note warn">原本が見つかりません: %s</div>' % html.escape(rel)
         return render_code(rel)
 
     def sub_mtime(m):
         rel = m.group(1).strip()
-        return mtime_str(ROOT / rel) if (ROOT / rel).exists() else "\u2014"
+        return mtime_str(src_path(rel)) if src_path(rel).exists() else "\u2014"
 
     out = MARK_MD.sub(sub_md, src)
     out = MARK_CODE.sub(sub_code, out)
