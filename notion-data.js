@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-20 02:51",
+  "fetched": "2026-12-20 08:58",
   "news": [
     {
       "id": "43b0b4e5-ff5b-8149-b1bb-f2ca54e9e4be",
@@ -1163,6 +1163,44 @@ window.NOTION_DATA = {
       "organizer": "",
       "calendar": [
         "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "43b0b4e5-ff5b-81b6-8d94-c5f9115ef90a",
+      "title": "春季大霊神祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-03-20T10:00",
+      "end": "2027-03-20T11:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "",
+      "comment": "金刀比羅宮の氏子・崇敬者の皆さまが集い、祭壇に並べられた木主に感謝の祈りを捧げ、先祖を敬う祭典です。 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
+      ],
+      "featured": false
+    },
+    {
+      "id": "43b0b4e5-ff5b-81be-8537-d080cbd93b46",
+      "title": "春分祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-03-20T09:00",
+      "end": "2027-03-20T09:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "金刀比羅宮（御本宮）",
+      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
+      "image": "",
+      "comment": "春の彼岸の中日であり、「国民の祝日に関する法律」により〝自然をたたえ、生物をいつくしみ、先祖を敬う日〟と定められた祝日「春分の日」に斎行する祭典です。祭典の後、歴代天皇・皇族の御霊がまつられている皇霊殿（こうれいでん）を遥拝いたします。 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
       ],
       "featured": false
     },
