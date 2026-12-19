@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-13T07:30:38+09:00",
+ "generated": "2026-12-20T07:30:37+09:00",
  "apply": true,
  "days": 90,
  "window": {
-  "from": "2026-12-13",
-  "to": "2027-03-13"
+  "from": "2026-12-20",
+  "to": "2027-03-20"
  },
  "ics_events": 117,
- "ics_rows": 31,
- "notion_rows": 73,
+ "ics_rows": 33,
+ "notion_rows": 69,
  "counts": {
-  "created": 7,
+  "created": 2,
   "new": 0,
   "filled": 0,
-  "ok": 24,
+  "ok": 31,
   "held": 0,
   "conflict": 0,
   "skipped": 0,
@@ -339,14 +339,12 @@
    "start": "09:00",
    "end": "09:30",
    "location": "金刀比羅宮 御本宮",
-   "notion_id": null,
-   "notion_title": null,
-   "fills": [
-    "開催場所 金刀比羅宮（御本宮）"
-   ],
-   "reason": null,
-   "status": "created",
-   "page_url": "https://app.notion.com/p/4340b4e5ff5b815f822fdf9f7c73894c"
+   "notion_id": "4340b4e5-ff5b-815f-822f-df9f7c73894c",
+   "notion_title": "全国崇敬者特別大祈願祭 朝祭",
+   "fills": [],
+   "reason": "exact",
+   "status": "ok",
+   "notion_start": "09:00"
   },
   {
    "date": "2027-03-08",
@@ -354,14 +352,12 @@
    "start": "16:00",
    "end": "16:30",
    "location": "金刀比羅宮 御本宮",
-   "notion_id": null,
-   "notion_title": null,
-   "fills": [
-    "開催場所 金刀比羅宮（御本宮）"
-   ],
-   "reason": null,
-   "status": "created",
-   "page_url": "https://app.notion.com/p/4340b4e5ff5b815c9389ce450842c0e4"
+   "notion_id": "4340b4e5-ff5b-815c-9389-ce450842c0e4",
+   "notion_title": "全国崇敬者特別大祈願祭 夕祭",
+   "fills": [],
+   "reason": "exact",
+   "status": "ok",
+   "notion_start": "16:00"
   },
   {
    "date": "2027-03-09",
@@ -369,14 +365,12 @@
    "start": "09:00",
    "end": "09:30",
    "location": "金刀比羅宮 御本宮",
-   "notion_id": null,
-   "notion_title": null,
-   "fills": [
-    "開催場所 金刀比羅宮（御本宮）"
-   ],
-   "reason": null,
-   "status": "created",
-   "page_url": "https://app.notion.com/p/4340b4e5ff5b81cf84aaf3f7709eda69"
+   "notion_id": "4340b4e5-ff5b-81cf-84aa-f3f7709eda69",
+   "notion_title": "全国崇敬者特別大祈願祭 朝祭",
+   "fills": [],
+   "reason": "exact",
+   "status": "ok",
+   "notion_start": "09:00"
   },
   {
    "date": "2027-03-09",
@@ -384,14 +378,12 @@
    "start": "16:00",
    "end": "16:30",
    "location": "金刀比羅宮 御本宮",
-   "notion_id": null,
-   "notion_title": null,
-   "fills": [
-    "開催場所 金刀比羅宮（御本宮）"
-   ],
-   "reason": null,
-   "status": "created",
-   "page_url": "https://app.notion.com/p/4340b4e5ff5b81f58616e64c68ce5a88"
+   "notion_id": "4340b4e5-ff5b-81f5-8616-e64c68ce5a88",
+   "notion_title": "全国崇敬者特別大祈願祭 夕祭",
+   "fills": [],
+   "reason": "exact",
+   "status": "ok",
+   "notion_start": "16:00"
   },
   {
    "date": "2027-03-10",
@@ -399,14 +391,12 @@
    "start": "09:00",
    "end": "09:30",
    "location": "金刀比羅宮 御本宮",
-   "notion_id": null,
-   "notion_title": null,
-   "fills": [
-    "開催場所 金刀比羅宮（御本宮）"
-   ],
-   "reason": null,
-   "status": "created",
-   "page_url": "https://app.notion.com/p/4340b4e5ff5b81bbb750eb50e60a2c07"
+   "notion_id": "4340b4e5-ff5b-81bb-b750-eb50e60a2c07",
+   "notion_title": "全国崇敬者特別大祈願祭 朝祭",
+   "fills": [],
+   "reason": "exact",
+   "status": "ok",
+   "notion_start": "09:00"
   },
   {
    "date": "2027-03-10",
@@ -414,20 +404,31 @@
    "start": "09:00",
    "end": "09:30",
    "location": "御本宮・金刀比羅本教総本部",
-   "notion_id": null,
-   "notion_title": null,
-   "fills": [
-    "開催場所 金刀比羅宮（御本宮）"
-   ],
-   "reason": null,
-   "status": "created",
-   "page_url": "https://app.notion.com/p/4340b4e5ff5b81648ef1c0e0380c60c4"
+   "notion_id": "4340b4e5-ff5b-8164-8ef1-c0e0380c60c4",
+   "notion_title": "月次祭",
+   "fills": [],
+   "reason": "exact",
+   "status": "ok",
+   "notion_start": "09:00"
   },
   {
    "date": "2027-03-10",
    "title": "全国崇敬者特別大祈願祭 結願祭",
    "start": "14:00",
    "end": "15:00",
+   "location": "金刀比羅宮 御本宮",
+   "notion_id": "4340b4e5-ff5b-817b-9a36-f4656a982c1e",
+   "notion_title": "全国崇敬者特別大祈願祭 結願祭",
+   "fills": [],
+   "reason": "exact",
+   "status": "ok",
+   "notion_start": "14:00"
+  },
+  {
+   "date": "2027-03-20",
+   "title": "春分祭",
+   "start": "09:00",
+   "end": "09:30",
    "location": "金刀比羅宮 御本宮",
    "notion_id": null,
    "notion_title": null,
@@ -436,7 +437,20 @@
    ],
    "reason": null,
    "status": "created",
-   "page_url": "https://app.notion.com/p/4340b4e5ff5b817b9a36f4656a982c1e"
+   "page_url": "https://app.notion.com/p/43b0b4e5ff5b81be8537d080cbd93b46"
+  },
+  {
+   "date": "2027-03-20",
+   "title": "春季大霊神祭",
+   "start": "10:00",
+   "end": "11:00",
+   "location": "",
+   "notion_id": null,
+   "notion_title": null,
+   "fills": [],
+   "reason": null,
+   "status": "created",
+   "page_url": "https://app.notion.com/p/43b0b4e5ff5b81b68d94c5f9115ef90a"
   }
  ]
 }
