@@ -1,7 +1,46 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-19 04:11",
+  "fetched": "2026-12-20 02:51",
   "news": [
+    {
+      "id": "43b0b4e5-ff5b-8149-b1bb-f2ca54e9e4be",
+      "title": "「四国まんなか千年ものがたり」が瀬戸大橋を渡ります！ - ラブすぽ",
+      "url": "https://love-spo.com/article/%E3%80%8C%E5%9B%9B%E5%9B%BD%E3%81%BE%E3%82%93%E3%81%AA%E3%81%8B%E5%8D%83%E5%B9%B4%E3%82%82%E3%81%AE%E3%81%8C%E3%81%9F%E3%82%8A%E3%80%8D%E3%81%8C%E7%80%AC%E6%88%B8%E5%A4%A7%E6%A9%8B%E3%82%92%E6%B8%A1/",
+      "summary": "観光列車「四国まんなか千年ものがたり」が2027年4月の運行開始10周年を前に、特別企画として瀬戸大橋を渡る特別運行を実施。高松駅から琴平駅、瀬戸大橋を経て児島駅へ向かい、高松駅に戻るコース。琴平と児島での観光体験と特別食事が組まれる。",
+      "org": "ラブすぽ（JR四国・JTB・T-LIFEホールディングス発表）",
+      "media": "Webメディア",
+      "date": "2026-12-19",
+      "thumbnail": "assets/thumbs/43b0b4e5ff5b8149b1bbf2ca54e9e4be.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "43b0b4e5-ff5b-81c1-8f1f-fdca39d7b03f",
+      "title": "琴平町の田んぼで見つかった遺体 町内の無職の男性（81）と判明 香川（KSB瀬戸内海放送） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/ceb4591b1c4df83b107a55518484b541ee2ae80c",
+      "summary": "2026年12月16日午後4時30分ごろ、香川県琴平町の田んぼで男性の遺体が見つかった。琴平警察署が18日、亡くなっていたのは琴平町の無職男性（81）と判明し、死因は低体温症と推定されている。",
+      "org": "Yahoo!ニュース",
+      "media": "Webメディア",
+      "date": "2026-12-19",
+      "thumbnail": "assets/thumbs/43b0b4e5ff5b81c18f1ffdca39d7b03f.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "43a0b4e5-ff5b-8142-8ad8-c1feacf987ed",
+      "title": "滞在時間増へ新企画　琴平バス、観光庁が事業採択　欧米豪向けへ知恵絞る｜四国新聞WEB朝刊 - 四国新聞",
+      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026121900000001700",
+      "summary": "琴平バスが観光庁の採択事業として、金刀比羅宮を訪れるインバウンド観光客の滞在時間を延ばすための新企画に乗り出した。欧州、北米、豪州からの訪日客をターゲットに、夜間や早朝にしか体験できない特別メニューを開発するとともに、観光ガイドも養成する。",
+      "org": "四国新聞",
+      "media": "新聞",
+      "date": "2026-12-18",
+      "thumbnail": "assets/thumbs/43a0b4e5ff5b81428ad8c1feacf987ed.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "4380b4e5-ff5b-81fb-8c98-d8bc224103ba",
       "title": "コスプレで琴平散策を　１９日に催し、写真撮影も｜四国新聞WEB朝刊 - 四国新聞",
@@ -1105,19 +1144,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "3fd0b4e5-ff5b-8113-b87d-e212e568ba3f",
-      "title": "讃果園 SABORES『Voice de GO』の収録取材を受ける",
-      "url": "https://www.instagram.com/p/DeojIARE0wU/?img_index=1",
-      "summary": "山陽放送のグルメ番組『Voice de GO』の収録が行われ、福田アナが訪問。さぬきゴールドのジェラートやソーダーを試食。番組は11月11日午後7時にオンエア予定。",
-      "org": "山陽放送",
-      "media": "テレビ",
-      "date": "2026-10-18",
-      "thumbnail": "assets/thumbs/3fd0b4e5ff5b8113b87de212e568ba3f.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -1576,6 +1602,25 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": true
+    },
+    {
+      "id": "43b0b4e5-ff5b-8184-8603-d63865a63c38",
+      "title": "歴史文化講座「一生に一度は金毘羅参り」",
+      "url": "https://www.instagram.com/p/DhEvPIDkfJB/",
+      "start": "2027-01-23T13:30",
+      "end": "2027-01-23T15:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "assets/thumbs/43b0b4e5ff5b81848603d63865a63c38.webp",
+      "comment": "会場: 高松市市民活動センター 会議室（瓦町FLAG 8階） 琴平町立歴史民俗資料館の文化財専門員・北山健一郎による講座。江戸時代の金毘羅参りがなぜ多くの人々を惹きつけたのか、当時の旅のにぎわいや信仰の背景について解説します。",
+      "fee": "500",
+      "organizer": "高松市市民活動センター",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
     },
     {
       "id": "4340b4e5-ff5b-814d-818c-daa8fac76a2f",
@@ -2345,7 +2390,7 @@ window.NOTION_DATA = {
       "url": "https://www.threads.com/@toshimasa_tai/post/DfLoOJKlJNZ",
       "start": "2026-12-20T14:15",
       "end": "2026-12-20T16:40",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "琴平中学校",
       "address": "香川県仲多度郡琴平町五條654-1",
@@ -2359,12 +2404,31 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "43b0b4e5-ff5b-81b5-bd49-d4f8359f3aa4",
+      "title": "クリスマスパーティー in 琴平町公会堂 大ホール",
+      "url": "https://www.instagram.com/p/DhFPehsqyXF/",
+      "start": "2026-12-20T14:00",
+      "end": "",
+      "status": "実施中",
+      "city": "琴平町",
+      "place": "琴平町公会堂",
+      "address": "〒766-0001 香川県仲多度郡琴平町975−1",
+      "image": "assets/thumbs/43b0b4e5ff5b81b5bd49d4f8359f3aa4.webp",
+      "comment": "会場: 琴平町公会堂 大ホール 415のわ主催のクリスマス会。琴平高校吹奏楽部の演奏会、おはなし会、サンタさんからのプレゼント、工作コーナーなど多数のプログラムが予定されている。雨天でも開催。",
+      "fee": "0",
+      "organizer": "415のわ",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "4390b4e5-ff5b-80e6-a791-c8ee05b08816",
       "title": "mokuno POP UP exhibition「感情を纏う、もうひとつのクローゼット」2日目",
       "url": "https://www.instagram.com/p/DhAxOehHzcP/",
       "start": "2026-12-20T11:00",
       "end": "2026-12-20T16:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "Sando Sand. Stand",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル 1F",
@@ -2383,7 +2447,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DgrR-7yRm7a/",
       "start": "2026-12-20T10:00",
       "end": "2026-12-20T15:15",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "ヴィスポことひら",
       "address": "〒766-0003 香川県仲多度郡琴平町五條1022-1",
@@ -2397,12 +2461,31 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "43b0b4e5-ff5b-81f3-a382-c1673bf06798",
+      "title": "1日限定 モーニングセット〜おにぎり喫茶",
+      "url": "https://www.instagram.com/p/DhHrzCMz2Kn/",
+      "start": "2026-12-20T07:00",
+      "end": "2026-12-20T10:00",
+      "status": "実施中",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/43b0b4e5ff5b81f3a382c1673bf06798.webp",
+      "comment": "会場: コトリ（コトリ.コトヒラ） 12月20日（日）朝7時から10時まで、琴平町のコトリにておにぎりモーニング喫茶が開店。好みのおにぎり2種類と飲み物を選べるセット（500円）で、テイクアウトも可能。",
+      "fee": "500",
+      "organizer": "コトリ",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "4110b4e5-ff5b-81f2-8a97-f625cec5a380",
       "title": "琴平町文化財講演会「金刀比羅宮の古文書・地図から『中世』をさぐる」",
       "url": "https://www.instagram.com/p/DfUG2rGKDDt/",
       "start": "2026-12-19T13:30",
       "end": "2026-12-19T15:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "琴平町総合センター",
       "address": "〒766-0004 香川県仲多度郡琴平町榎井817−9",
@@ -2422,7 +2505,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DhAxOehHzcP/",
       "start": "2026-12-19T11:00",
       "end": "2026-12-19T16:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "Sando Sand. Stand",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル 1F",
@@ -2441,7 +2524,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DfZPGedj3_h/",
       "start": "2026-12-19T10:00",
       "end": "2026-12-19T16:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "町内各所",
       "address": "",
@@ -5459,139 +5542,6 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": false
-    },
-    {
-      "id": "3ea0b4e5-ff5b-8097-a313-f7c75e664fda",
-      "title": "【定期】琴平町DAOオンラインミーティング",
-      "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
-      "start": "2026-10-20T20:00",
-      "end": "2026-10-20T21:00",
-      "status": "終了",
-      "city": "オンライン",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3ea0b4e5ff5b8097a313f7c75e664fda.webp",
-      "comment": "琴平町DAOは、町民や、琴平町以外にお住まいの方たちが集まり、情報交換や交流をするコミュニティであり、毎週火曜日に定例会をやっています。 琴平町で動いているプロジェクトや、課題、雑談などについてお話しているので、お気軽に参加してみてください(^^)/",
-      "fee": "0",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8178-b331-c79085650e49",
-      "title": "国保健康教室（骨折予防）",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-20T14:00",
-      "end": "2026-10-20T15:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-816a-8bf6-f955f765058b",
-      "title": "おれんじカフェ「わ」",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-20T13:30",
-      "end": "2026-10-20T15:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 楽集館 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3ef0b4e5-ff5b-8030-8a16-f006c24aa1d3",
-      "title": "あなたにもできる AI体験会「琴平町のお話を、AIを使って4コマ漫画にしてみよう」",
-      "url": "https://forms.gle/Kv5QqvWUvNZUTxpo7",
-      "start": "2026-10-20T13:30",
-      "end": "2026-10-20T15:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "カフェ 象山",
-      "address": "香川県仲多度郡琴平町榎井553−1",
-      "image": "",
-      "comment": "琴平町の地域おこし協力隊 あっきーさんが、毎週行っている無料のAIセミナー。今週は生成AIの基礎から気軽に学べます。",
-      "fee": "0",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3fb0b4e5-ff5b-8159-b6b9-d8c4212af449",
-      "title": "琴平観光物産展 in 台湾瑞芳（1日目）",
-      "url": "https://www.kotohirakankou.jp/news/entry-631.html",
-      "start": "2026-10-20T12:00",
-      "end": "2026-10-20T16:00",
-      "status": "終了",
-      "city": "台湾 新北市瑞芳区",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3fb0b4e5ff5b8159b6b9d8c4212af449.webp",
-      "comment": "会場: 新北市瑞芳區區民廣場（台湾新北市瑞芳区明燈路三段） 琴平町とこんぴら観光まちづくり協会が、台湾新北市瑞芳区にて琴平町の観光・特産品を紹介する物産展を開催。商談会、試食販売、文化交流を目的とする。",
-      "fee": "0",
-      "organizer": "琴平町商工会、琴平町、こんぴら観光まちづくり協会",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-81a3-8a53-eca3e326cc2a",
-      "title": "行政相談",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-20T10:00",
-      "end": "2026-10-20T12:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 文化会館 / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8138-bc64-cf0ca69860e8",
-      "title": "動きの美男美女",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-20T10:00",
-      "end": "2026-10-20T11:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
@@ -6152,6 +6102,10 @@ window.NOTION_DATA = {
         "facebook": "https://www.facebook.com/kotohira.chiikiokoshi/"
       },
       "instagram": [
+        "https://www.instagram.com/reel/DhEl3g9yheV/",
+        "https://www.instagram.com/reel/DhEllp_y6F-/",
+        "https://www.instagram.com/reel/DhElOk6SX0P/",
+        "https://www.instagram.com/reel/DhEk0GjSS0I/",
         "https://www.instagram.com/reel/DhB3YgDSmza/",
         "https://www.instagram.com/reel/DhB284JSAZY/",
         "https://www.instagram.com/reel/DhB0t6_yC0u/",
