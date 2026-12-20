@@ -1,7 +1,33 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-20 14:31",
+  "fetched": "2026-12-20 21:46",
   "news": [
+    {
+      "id": "43c0b4e5-ff5b-81ed-9a1e-f0b22133cb28",
+      "title": "【2027年】香川県の初詣おすすめ8選♡神社・お寺のご利益と参拝情報 - DRESSY【公式】ウェディングドレス・ファッション・エンタメニュース",
+      "url": "https://dressy.pla-cole.wedding/kagawa-hatsumoude/",
+      "summary": "2027年の初詣におすすめの香川県の神社・お寺8か所を紹介する記事。金刀比羅宮、総本山善通寺、田村神社など各施設のご利益、参拝時間、アクセス情報をまとめている。年末年始の交通規制や参拝時間変更についても掲載。",
+      "org": "DRESSY【公式】ウェディングドレス・ファッション・エンタメニュース",
+      "media": "Webメディア",
+      "date": "2026-12-20",
+      "thumbnail": "assets/thumbs/43c0b4e5ff5b81ed9a1ef0b22133cb28.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "43c0b4e5-ff5b-8105-9326-dd164820b921",
+      "title": "琴平町苗田付近の国道319号で2026年12月21日(月)に片側規制が行われる。工事のため",
+      "url": "https://www.marugame2.jp/topics/136477",
+      "summary": "琴平町苗田付近の国道319号で2026年12月21日(月)に工事のため片側規制が行われる。迂回路の案内は公式情報では確認できていない。",
+      "org": "まるごと・中讃つーしん",
+      "media": "Webメディア",
+      "date": "2026-12-20",
+      "thumbnail": "assets/thumbs/43c0b4e5ff5b81059326dd164820b921.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "43c0b4e5-ff5b-8185-918d-c63f1ec86176",
       "title": "本から会話が生まれる！？琴平にできた探求ラウンジ「Side B」が面白い理由",
