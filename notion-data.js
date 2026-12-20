@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-20 21:46",
+  "fetched": "2026-12-21 02:54",
   "news": [
     {
       "id": "43c0b4e5-ff5b-81ed-9a1e-f0b22133cb28",
@@ -1170,19 +1170,6 @@ window.NOTION_DATA = {
       "pickup": false,
       "show": true,
       "thumbGeneric": true
-    },
-    {
-      "id": "3ff0b4e5-ff5b-81a8-b62e-cc0933ed35db",
-      "title": "ALL KOTOHIRA ENGLISH PROJECT 企画書",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/2/12087.html",
-      "summary": "琴平町は人口減少・若年層流出に対応するため、英語教育を町の強みとして活かす総合的なプロジェクトを実施する。ことひら English Kickoff セレモニー開催業や English Lesson 事業など、子どもから高齢者まで世代を問わず英語学習を推進する。",
-      "org": "琴平町",
-      "media": "行政",
-      "date": "2026-10-19",
-      "thumbnail": "assets/thumbs/3ff0b4e5ff5b81a8b62ecc0933ed35db.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2202,8 +2189,8 @@ window.NOTION_DATA = {
       "end": "2026-12-27T12:00",
       "status": "実施前",
       "city": "琴平町",
-      "place": "",
-      "address": "",
+      "place": "一之橋公園",
+      "address": "〒766-0001 香川県仲多度郡琴平町722",
       "image": "assets/manual/konpira_asaichi.webp",
       "comment": "場所: 一之橋公園 / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
       "fee": "",
@@ -2386,6 +2373,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4380b4e5-ff5b-804c-a908-d16b9ac511ba",
+      "title": "第17回 讃岐おでんプロジェクト（メニュー表と、讃岐おでんのキャラクターを考える会）",
+      "url": "https://did-event.vercel.app/events/cmxldsdxg02eochic0psfc1bm?ref=cmo0x2dtb01mmf2fr3e4qsctp",
+      "start": "2026-12-22T19:00",
+      "end": "2026-12-22T21:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/4380b4e5ff5b804ca908d16b9ac511ba.webp",
+      "comment": "香川県の第3のご当地グルメを目指す「讃岐おでん」プロジェクトの試作会。夏向けおでんの研究と試作を行う作戦会議。",
+      "fee": "2000",
+      "organizer": "讃岐おでんプロジェクト",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "4380b4e5-ff5b-815a-a39d-e33fc64ac514",
       "title": "Christmas English Salon",
       "url": "https://www.instagram.com/p/Dg6yuznk6Y5/",
@@ -2399,25 +2405,6 @@ window.NOTION_DATA = {
       "comment": "会場: Sando Sand. Stand（香川県琴平町） 12月22日19時から、琴平町のSando Sand. Standで開催される英語交流イベント。ゲーム、フリートーク、タピオカミルクティーの提供、慈善募金を予定。参加費無料。",
       "fee": "0",
       "organizer": "Living Lab Kotohira",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "4380b4e5-ff5b-804c-a908-d16b9ac511ba",
-      "title": "第17回 讃岐おでんプロジェクト（メニュー表と、讃岐おでんのキャラクターを考える会）",
-      "url": "https://did-event.vercel.app/events/cmxldsdxg02eochic0psfc1bm?ref=cmo0x2dtb01mmf2fr3e4qsctp",
-      "start": "2026-12-22T13:00",
-      "end": "2026-12-22T15:00",
-      "status": "実施前",
-      "city": "琴平町",
-      "place": "コトリ コワーキング＆ホステル 琴平",
-      "address": "香川県仲多度郡琴平町720−15",
-      "image": "assets/thumbs/4380b4e5ff5b804ca908d16b9ac511ba.webp",
-      "comment": "香川県の第3のご当地グルメを目指す「讃岐おでん」プロジェクトの試作会。夏向けおでんの研究と試作を行う作戦会議。",
-      "fee": "2000",
-      "organizer": "讃岐おでんプロジェクト",
       "calendar": [
         "基本のイベント"
       ],
@@ -2448,7 +2435,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-21T10:00",
       "end": "2026-12-21T11:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2467,7 +2454,7 @@ window.NOTION_DATA = {
       "url": "https://www.threads.com/@toshimasa_tai/post/DfLoOJKlJNZ",
       "start": "2026-12-20T14:15",
       "end": "2026-12-20T16:40",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "琴平中学校",
       "address": "香川県仲多度郡琴平町五條654-1",
@@ -2486,7 +2473,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DhFPehsqyXF/",
       "start": "2026-12-20T14:00",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "琴平町公会堂",
       "address": "〒766-0001 香川県仲多度郡琴平町975−1",
@@ -2505,7 +2492,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DhAxOehHzcP/",
       "start": "2026-12-20T11:00",
       "end": "2026-12-20T16:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "Sando Sand. Stand",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル 1F",
@@ -2524,7 +2511,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DgrR-7yRm7a/",
       "start": "2026-12-20T10:00",
       "end": "2026-12-20T15:15",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "ヴィスポことひら",
       "address": "〒766-0003 香川県仲多度郡琴平町五條1022-1",
@@ -2543,7 +2530,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DhHrzCMz2Kn/",
       "start": "2026-12-20T07:00",
       "end": "2026-12-20T10:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2945,8 +2932,8 @@ window.NOTION_DATA = {
       "end": "2026-12-13T12:00",
       "status": "終了",
       "city": "琴平町",
-      "place": "",
-      "address": "",
+      "place": "一之橋公園",
+      "address": "〒766-0001 香川県仲多度郡琴平町722",
       "image": "assets/manual/konpira_asaichi.webp",
       "comment": "場所: 一之橋公園 / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年12月号 こんぴらカレンダー",
       "fee": "",
@@ -5600,25 +5587,6 @@ window.NOTION_DATA = {
         "こんぴらカレンダー"
       ],
       "featured": false
-    },
-    {
-      "id": "3fb0b4e5-ff5b-80ba-abab-d9d30b61066f",
-      "title": "琴平観光物産展 in 台湾瑞芳（2日目）",
-      "url": "https://www.kotohirakankou.jp/news/entry-631.html",
-      "start": "2026-10-21T10:00",
-      "end": "2026-10-21T15:00",
-      "status": "終了",
-      "city": "台湾 新北市瑞芳区",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3fb0b4e5ff5b80baababd9d30b61066f.webp",
-      "comment": "会場: 新北市瑞芳區區民廣場（台湾新北市瑞芳区明燈路三段） 琴平町とこんぴら観光まちづくり協会が、台湾新北市瑞芳区にて琴平町の観光・特産品を紹介する物産展を開催。商談会、試食販売、文化交流を目的とする。",
-      "fee": "0",
-      "organizer": "琴平町商工会、琴平町、こんぴら観光まちづくり協会",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
@@ -5755,23 +5723,6 @@ window.NOTION_DATA = {
       "comment": "会場: 琴参バス琴平線（丸亀市内バス停発着区間） 丸亀市は、丸亀駅⇔琴平駅方面のJR通勤・通学定期券を持つ人を対象に、琴参バスの琴平線を無料で利用できる実証実験を10月1日～12月28日に実施する。鉄道とバスの組み合わせ利用による利便性向上と定住促進が目的。",
       "fee": "0",
       "organizer": "丸亀市、善通寺市、琴平町、多度津町、まんのう町",
-      "calendar": [],
-      "featured": false
-    },
-    {
-      "id": "3ef0b4e5-ff5b-8161-9dd5-d2b67cfebd18",
-      "title": "GOKAN KOTOHIRA 公式サイト予約限定キャンペーン",
-      "url": "https://www.instagram.com/p/Dd549U3SmjH/",
-      "start": "2026-09-25",
-      "end": "2026-12-20",
-      "status": "実施中",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3ef0b4e5ff5b81619dd5d2b67cfebd18.webp",
-      "comment": "会場: GOKAN KOTOHIRA（琴平町） GOKAN KOTOHIRAが公式サイト経由の予約に対し、宿泊料金15%OFFのキャンペーンを実施。対象期間は2026年9月25日〜12月20日（一部連休を除く）。クーポンコード「Shikoku15」を使用。",
-      "fee": "",
-      "organizer": "GOKAN KOTOHIRA",
       "calendar": [],
       "featured": false
     }
