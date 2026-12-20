@@ -1,7 +1,20 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-20 08:58",
+  "fetched": "2026-12-20 14:31",
   "news": [
+    {
+      "id": "43c0b4e5-ff5b-8185-918d-c63f1ec86176",
+      "title": "本から会話が生まれる！？琴平にできた探求ラウンジ「Side B」が面白い理由",
+      "url": "https://pugkko.com/event/play/post-57324",
+      "summary": "琴平町の新町商店街に、本を通じた交流スペース「Side B」が2026年12月6日にオープン。約600冊の本と棚主制度により、肩書きを超えた人間関係を築く場所として機能している。",
+      "org": "ガーカガワ",
+      "media": "Webメディア",
+      "date": "2026-12-20",
+      "thumbnail": "assets/thumbs/43c0b4e5ff5b8185918dc63f1ec86176.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "43b0b4e5-ff5b-8149-b1bb-f2ca54e9e4be",
       "title": "「四国まんなか千年ものがたり」が瀬戸大橋を渡ります！ - ラブすぽ",
