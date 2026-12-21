@@ -1,7 +1,33 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-21 02:54",
+  "fetched": "2026-12-21 16:46",
   "news": [
+    {
+      "id": "43d0b4e5-ff5b-81ec-8ca2-d3f44a0270e1",
+      "title": "広報ことひら1月号 - 琴平町公式ホームページ",
+      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/12294.html",
+      "summary": "琴平町の広報紙2027年1月号がPDFで公開されました。町政情報、お知らせ、イベント情報など各種情報を掲載しています。",
+      "org": "琴平町公式ホームページ",
+      "media": "行政",
+      "date": "2026-12-21",
+      "thumbnail": "assets/thumbs/43d0b4e5ff5b81ec8ca2d3f44a0270e1.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "43d0b4e5-ff5b-812e-9892-e3f60b7cd831",
+      "title": "師走かがわ＝大しめ縄、最後の奉納　金刀比羅宮　担い手高齢化、７０年節目で｜四国新聞WEB朝刊",
+      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026122100000001500",
+      "summary": "琴平町の金刀比羅宮で12月20日、大しめ縄のかけ替え作業が行われた。70年間にわたり「金刀比羅宮大注連縄会」が担ってきたが、会員の高齢化により今年が最後の奉納となる。",
+      "org": "四国新聞",
+      "media": "新聞",
+      "date": "2026-12-21",
+      "thumbnail": "assets/thumbs/43d0b4e5ff5b812e9892e3f60b7cd831.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "43c0b4e5-ff5b-81ed-9a1e-f0b22133cb28",
       "title": "【2027年】香川県の初詣おすすめ8選♡神社・お寺のご利益と参拝情報 - DRESSY【公式】ウェディングドレス・ファッション・エンタメニュース",
@@ -68,6 +94,20 @@ window.NOTION_DATA = {
       "show": true
     },
     {
+      "id": "43d0b4e5-ff5b-815b-ac79-cb6847bc5d27",
+      "title": "令和9年度町立認定こども園・私立保育所の申込について - 琴平町公式ホームページ",
+      "url": "https://www.town.kotohira.kagawa.jp/site/child/12213.html",
+      "summary": "琴平町立認定こども園・私立保育所の令和9年度入園申込受付が令和8年12月21日（月曜日）までとなることが通知された。申込用紙は各施設及び子ども・保健課窓口で配布されており、ダウンロードも可能である。",
+      "org": "琴平町公式ホームページ",
+      "media": "行政",
+      "date": "2026-12-18",
+      "thumbnail": "assets/thumbs/43d0b4e5ff5b815bac79cb6847bc5d27.png",
+      "duplicate": false,
+      "pickup": false,
+      "show": true,
+      "thumbGeneric": true
+    },
+    {
       "id": "43a0b4e5-ff5b-8142-8ad8-c1feacf987ed",
       "title": "滞在時間増へ新企画　琴平バス、観光庁が事業採択　欧米豪向けへ知恵絞る｜四国新聞WEB朝刊 - 四国新聞",
       "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026121900000001700",
@@ -79,6 +119,20 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
+    },
+    {
+      "id": "43d0b4e5-ff5b-81a0-9c29-da22c4cf303f",
+      "title": "地籍調査完了のお知らせ（苗田字金竹、上櫛梨字上村、久保、薬師地区） - 琴平町公式ホームページ",
+      "url": "https://www.town.kotohira.kagawa.jp/site/chiseki/10212.html",
+      "summary": "令和6年度に実施した苗田字金竹、上櫛梨字上村・久保・薬師地区の一筆地調査が完了し、成果を高松法務局丸亀支局へ送付した。地籍調査の成果に基づく登記簿は法務局窓口で取得可能。",
+      "org": "琴平町公式ホームページ",
+      "media": "行政",
+      "date": "2026-12-17",
+      "thumbnail": "assets/thumbs/43d0b4e5ff5b81a09c29da22c4cf303f.png",
+      "duplicate": false,
+      "pickup": false,
+      "show": true,
+      "thumbGeneric": true
     },
     {
       "id": "4380b4e5-ff5b-81fb-8c98-d8bc224103ba",
