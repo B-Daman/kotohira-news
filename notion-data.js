@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-21 16:46",
+  "fetched": "2026-12-22 03:08",
   "news": [
     {
       "id": "43d0b4e5-ff5b-81ec-8ca2-d3f44a0270e1",
@@ -2413,7 +2413,7 @@ window.NOTION_DATA = {
       "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
       "start": "2026-12-22T20:00",
       "end": "2026-12-22T21:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "オンライン",
       "place": "",
       "address": "",
@@ -2432,7 +2432,7 @@ window.NOTION_DATA = {
       "url": "https://did-event.vercel.app/events/cmxldsdxg02eochic0psfc1bm?ref=cmo0x2dtb01mmf2fr3e4qsctp",
       "start": "2026-12-22T19:00",
       "end": "2026-12-22T21:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2451,7 +2451,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/Dg6yuznk6Y5/",
       "start": "2026-12-22T19:00",
       "end": "2026-12-22T21:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "Sando Sand. Stand",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル 1F",
@@ -2470,7 +2470,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-22T10:00",
       "end": "2026-12-22T16:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2489,7 +2489,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-21T10:00",
       "end": "2026-12-21T11:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -5559,82 +5559,6 @@ window.NOTION_DATA = {
       "address": "",
       "image": "",
       "comment": "区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3ea0b4e5-ff5b-80f7-bc2a-fe81311889bc",
-      "title": "第15回 讃岐おでん試作会～夏おでん意見交換回～",
-      "url": "https://did-event.vercel.app/c/kotohira/events/cmrwqxytw0031ceefwkupzoui",
-      "start": "2026-10-22T19:00",
-      "end": "2026-10-22T21:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "コトリ コワーキング＆ホステル 琴平",
-      "address": "香川県仲多度郡琴平町720−15",
-      "image": "assets/thumbs/3ea0b4e5ff5b80f7bc2afe81311889bc.webp",
-      "comment": "香川県の第3のご当地グルメを目指す「讃岐おでん」プロジェクトの試作会。夏向けおでんの研究と試作を行う作戦会議。",
-      "fee": "2000",
-      "organizer": "讃岐おでんプロジェクト",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3f40b4e5-ff5b-816d-882d-f84b213f7419",
-      "title": "第17回「ユルッと楽しく着付けレッスン」",
-      "url": "https://www.instagram.com/p/DeJzOLEADgo/",
-      "start": "2026-10-22T18:30",
-      "end": "2026-10-22T20:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "つるや旅館",
-      "address": "766-0001 香川県仲多度郡琴平町620",
-      "image": "assets/thumbs/3f40b4e5ff5b816d882df84b213f7419.webp",
-      "comment": "会場: つるや旅館 琴平町のつるや旅館で開催される着付けレッスン。初心者向けで、着物の自装を学べます。ドリンクとおやつ付き。",
-      "fee": "1000",
-      "organizer": "つるや旅館、藤田屋",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-811e-88d5-c94b7b2d7c8d",
-      "title": "ほっとひといき琴平",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-22T10:30",
-      "end": "2026-10-22T11:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8169-b88c-f743fec7572f",
-      "title": "障がい者・児童生活支援相談",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-22T09:00",
-      "end": "2026-10-22T12:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
       "fee": "",
       "organizer": "",
       "calendar": [
