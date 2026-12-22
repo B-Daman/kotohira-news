@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-22 03:08",
+  "fetched": "2026-12-23 03:10",
   "news": [
     {
       "id": "43d0b4e5-ff5b-81ec-8ca2-d3f44a0270e1",
@@ -1197,33 +1197,6 @@ window.NOTION_DATA = {
       "pickup": false,
       "show": true,
       "thumbGeneric": true
-    },
-    {
-      "id": "4040b4e5-ff5b-8171-a96c-e6adf0166187",
-      "title": "七五三スペシャルイベント撮影会",
-      "url": "https://www.instagram.com/p/DewCVaYoE_g/",
-      "summary": "12/5に開催される藤田屋・MIYUKI・蔵六写真館による1日限定の七五三撮影イベント。金陵の郷周辺（琴平）の風情ある街並みでお着物・ヘアメイク・撮影を楽しめます。",
-      "org": "Instagram（kura_roku）",
-      "media": "Webメディア",
-      "date": "2026-10-21",
-      "thumbnail": "assets/thumbs/4040b4e5ff5b8171a96ce6adf0166187.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "4000b4e5-ff5b-8187-aec7-df7468989641",
-      "title": "ふるさとチョイスへの不正アクセスに伴う個人情報流出と注意喚起",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/0/12099.html",
-      "summary": "ふるさと納税ポータルサイト「ふるさとチョイス」を運営する株式会社トラストバンクが不正アクセスを受け、会員情報約445万件が流出したことが公表されました。琴平町は関連サイトへのアクセスができない状況と、パスワード変更や不審なメール警戒を呼びかけています。",
-      "org": "琴平町公式ホームページ",
-      "media": "行政",
-      "date": "2026-10-21",
-      "thumbnail": "assets/thumbs/4000b4e5ff5b8187aec7df7468989641.png",
-      "duplicate": false,
-      "pickup": false,
-      "show": true,
-      "thumbGeneric": true
     }
   ],
   "events": [
@@ -2375,7 +2348,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-23T13:30",
       "end": "2026-12-23T15:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2394,7 +2367,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-23T09:00",
       "end": "2026-12-23T11:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2413,7 +2386,7 @@ window.NOTION_DATA = {
       "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
       "start": "2026-12-22T20:00",
       "end": "2026-12-22T21:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "オンライン",
       "place": "",
       "address": "",
@@ -2432,7 +2405,7 @@ window.NOTION_DATA = {
       "url": "https://did-event.vercel.app/events/cmxldsdxg02eochic0psfc1bm?ref=cmo0x2dtb01mmf2fr3e4qsctp",
       "start": "2026-12-22T19:00",
       "end": "2026-12-22T21:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2451,7 +2424,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/Dg6yuznk6Y5/",
       "start": "2026-12-22T19:00",
       "end": "2026-12-22T21:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "Sando Sand. Stand",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル 1F",
@@ -2470,7 +2443,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-22T10:00",
       "end": "2026-12-22T16:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -5546,25 +5519,6 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": true
-    },
-    {
-      "id": "40f0b4e5-ff5b-81fe-b8ec-fe6daee06c57",
-      "title": "街ガチャ第2弾 発売",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-23",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
@@ -5591,7 +5545,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/Dgv-3KICHQC/",
       "start": "2026-12-10",
       "end": "2026-12-22",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "B-POINT 琴平店",
       "address": "〒766-0003 香川県仲多度郡琴平町五條205-1",
