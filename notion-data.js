@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-23 18:00",
+  "fetched": "2026-12-24 01:49",
   "news": [
     {
       "id": "43f0b4e5-ff5b-81e2-8501-e5ed1d6b29ab",
@@ -1182,34 +1182,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "4010b4e5-ff5b-8197-83b7-e448eb243783",
-      "title": "セキュリティ対策に伴うホームページメンテナンスのお知らせ",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/0/12112.html",
-      "summary": "琴平町公式ホームページは、プログラミング言語「PHP」のセキュリティ脆弱性に対応するため、一部機能を一時停止してメンテナンスを実施しています。安全性の確認が完了するまで、メールお問い合わせ、アンケート機能、イベントカレンダーなどのサービスが利用できません。",
-      "org": "琴平町公式ホームページ",
-      "media": "行政",
-      "date": "2026-10-22",
-      "thumbnail": "assets/thumbs/4010b4e5ff5b819783b7e448eb243783.png",
-      "duplicate": false,
-      "pickup": false,
-      "show": true,
-      "thumbGeneric": true
-    },
-    {
-      "id": "4010b4e5-ff5b-8117-ba87-c2105dad4168",
-      "title": "第4回台湾夜市in琴平",
-      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026102200000001000",
-      "summary": "台湾の食や文化を紹介するイベント「第4回台湾夜市in琴平」が琴平町の金陵の郷で開催される。台湾出身の地域おこし協力隊員が企画した催事で、台湾旅行の気分を味わえる。",
-      "org": "四国新聞",
-      "media": "新聞",
-      "date": "2026-10-22",
-      "thumbnail": "assets/thumbs/4010b4e5ff5b8117ba87c2105dad4168.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true,
-      "thumbGeneric": true
     }
   ],
   "events": [
@@ -2299,12 +2271,31 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "43f0b4e5-ff5b-80c5-8a01-dc107223e24c",
+      "title": "Kotori Community Dinner -OKAWARI- コミュニティディナー",
+      "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
+      "start": "2026-12-24T19:00",
+      "end": "",
+      "status": "実施中",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/43f0b4e5ff5b80c58a01dc107223e24c.webp",
+      "comment": "会場: コトリ コワーキング＆ホステル琴平 ラウンジ 琴平町のコトリ コワーキング＆ホステル琴平 ラウンジで毎週火〜金に開催されるコミュニティディナー。旅人と地域の人が同じ食卓を囲む交流の場です。大皿のおかずを取り分け、ご飯はおひつからおかわり自由。予約はViatorから。",
+      "fee": "1100",
+      "organizer": "琴平デジタル町民（コトリ コワーキング＆ホステル琴平）",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "42f0b4e5-ff5b-81be-814b-ccc09c32e17d",
       "title": "PENNY LANE クリスマススペシャルディナー",
       "url": "https://www.instagram.com/p/DgmcQ0UvzCR/",
       "start": "2026-12-24T18:30",
       "end": "2026-12-25",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2323,7 +2314,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-24T10:30",
       "end": "2026-12-24T11:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2342,7 +2333,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-24T09:00",
       "end": "2026-12-24T12:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2356,12 +2347,31 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "43f0b4e5-ff5b-8047-8bc3-f6284a38f9bc",
+      "title": "Kotori Community Dinner -OKAWARI- コミュニティディナー",
+      "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
+      "start": "2026-12-23T19:00",
+      "end": "",
+      "status": "終了",
+      "city": "琴平町",
+      "place": "コトリ コワーキング＆ホステル 琴平",
+      "address": "香川県仲多度郡琴平町720−15",
+      "image": "assets/thumbs/43f0b4e5ff5b80478bc3f6284a38f9bc.webp",
+      "comment": "会場: コトリ コワーキング＆ホステル琴平 ラウンジ 琴平町のコトリ コワーキング＆ホステル琴平 ラウンジで毎週火〜金に開催されるコミュニティディナー。旅人と地域の人が同じ食卓を囲む交流の場です。大皿のおかずを取り分け、ご飯はおひつからおかわり自由。予約はViatorから。",
+      "fee": "1100",
+      "organizer": "琴平デジタル町民（コトリ コワーキング＆ホステル琴平）",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "42f0b4e5-ff5b-81bb-a11b-ccd4b404d2ad",
       "title": "おれんじカフェ「わ」",
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-23T13:30",
       "end": "2026-12-23T15:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2380,7 +2390,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-23T09:00",
       "end": "2026-12-23T11:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -5513,25 +5523,6 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": false
-    },
-    {
-      "id": "3d70b4e5-ff5b-80e1-861d-f79bddb0619b",
-      "title": "第4回 台湾フェス・台湾夜市 in 琴平（第四届琴平台湾節・台湾夜市）",
-      "url": "https://www.instagram.com/p/DdDKu6ahjmA/",
-      "start": "2026-10-24T15:00",
-      "end": "2026-10-24T20:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "金陵の郷",
-      "address": "〒766-0001 香川県仲多度郡琴平町 623",
-      "image": "assets/thumbs/3d70b4e5ff5b80e1861df79bddb0619b.webp",
-      "comment": "琴平町の金陵の郷で開催される台湾グルメ・文化イベント。台湾屋台グルメの出店、ステージイベント（電音三太子・二胡演奏・トークショー）、町内コラボメニュースタンプラリー、限定ガチャガチャなどが予定されている。",
-      "fee": "0",
-      "organizer": "琴平町",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": true
     }
   ],
   "campaigns": [
