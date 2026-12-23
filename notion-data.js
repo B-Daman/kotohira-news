@@ -1,7 +1,20 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-23 03:10",
+  "fetched": "2026-12-23 18:00",
   "news": [
+    {
+      "id": "43f0b4e5-ff5b-81e2-8501-e5ed1d6b29ab",
+      "title": "先週は妖怪、今週はキャラクター。琴平の参道で、いったい何が起きているのか？ | 特派員ブログ | こんぴら観光まちづくり協会オフィシャル 特派員ブログ | 琴平まるごとNavi | こんぴら観光まちづくり協会",
+      "url": "https://www.kotohirakankou.jp/blog/staff/entry-688.html",
+      "summary": "琴平の街並みを舞台にしたコスプレと撮影を楽しむイベント。12月19日の土曜日に琴平町内の複数の場所（公会堂、金丸座、金陵の郷、一之橋公園）で開催された。県内外からコスプレイヤーが参加し、琴平の歴史的な街並みとキャラクターを組み合わせた撮影が行われた。",
+      "org": "こんぴら観光まちづくり協会オフィシャル 特派員ブログ",
+      "media": "Webメディア",
+      "date": "2026-12-23",
+      "thumbnail": "assets/thumbs/43f0b4e5ff5b81e28501e5ed1d6b29ab.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "43d0b4e5-ff5b-81ec-8ca2-d3f44a0270e1",
       "title": "広報ことひら1月号 - 琴平町公式ホームページ",
