@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-24 18:12",
+  "fetched": "2026-12-25 01:45",
   "news": [
     {
       "id": "43f0b4e5-ff5b-81a9-904d-c8ae0de10c16",
@@ -1169,32 +1169,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "4020b4e5-ff5b-8194-b775-f66527e55f59",
-      "title": "JR四国冬の臨時列車運転 金刀比羅宮初詣列車・サンライズ瀬戸延長運転",
-      "url": "https://news.yahoo.co.jp/articles/3c08780e930a72a3edb3de7314c2631c73f2247f",
-      "summary": "JR四国は12月から2月の冬期間、年末年始の帰省に便利な臨時列車を運転する。金刀比羅宮への初詣に便利な臨時普通列車が元日に高松～琴平間で3本運転される。また寝台特急「サンライズ瀬戸」も同期間の金曜日・休前日に琴平駅まで延長運転される。",
-      "org": "OHK岡山放送",
-      "media": "テレビ",
-      "date": "2026-10-23",
-      "thumbnail": "assets/thumbs/4020b4e5ff5b8194b775f66527e55f59.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "4020b4e5-ff5b-8199-afc5-ff3ed2e6fcf8",
-      "title": "香川琴平の魅力の新たな発信拠点 「ビームス ジャパン 琴平」が10月31日（土）にオープン",
-      "url": "https://www.pref.kagawa.lg.jp/kensanpin/hanro/beamsjapan20261023.html",
-      "summary": "",
-      "org": "香川県庁",
-      "media": "行政",
-      "date": "2026-10-23",
-      "thumbnail": "assets/thumbs/4020b4e5ff5b8199afc5ff3ed2e6fcf8.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2251,7 +2225,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/Dg1lzBOkeqo/",
       "start": "2026-12-25T18:30",
       "end": "2026-12-25T21:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "HAKOBUNEビル",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル",
@@ -2270,7 +2244,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-25T10:00",
       "end": "2026-12-25T11:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2289,7 +2263,7 @@ window.NOTION_DATA = {
       "url": "https://www.viator.com/ja-JP/tours/Kagawa-Prefecture/Kagawa-Community-Dinner-with-Locals-in-Kotohira-OKAWARI/d50181-169397P26",
       "start": "2026-12-24T19:00",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "コトリ コワーキング＆ホステル 琴平",
       "address": "香川県仲多度郡琴平町720−15",
@@ -2327,7 +2301,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-24T10:30",
       "end": "2026-12-24T11:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2346,7 +2320,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-24T09:00",
       "end": "2026-12-24T12:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -5477,63 +5451,6 @@ window.NOTION_DATA = {
       "organizer": "",
       "calendar": [
         "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3f10b4e5-ff5b-8110-8722-d15e9fa0d5ae",
-      "title": "ハロウィンパーティー",
-      "url": "https://www.instagram.com/p/DeExJGbREmz/",
-      "start": "2026-10-25T14:00",
-      "end": "2026-10-25T16:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "琴平町公会堂",
-      "address": "〒766-0001 香川県仲多度郡琴平町975−1",
-      "image": "assets/thumbs/3f10b4e5ff5b81108722d15e9fa0d5ae.webp",
-      "comment": "会場: 琴平町公会堂 大ホール 子育て応援ボランティアグループ415のわが主催するハロウィンパーティー。季節のおはなし会、トリックオアトリートスタンプラリー、フリータイム、ママカフェなどが行われる。仮装有無を問わず参加可能。",
-      "fee": "0",
-      "organizer": "子育て応援ボランティアグループ415のわ",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-81d4-8120-d880f5c9d594",
-      "title": "こんぴら朝市",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-25T09:00",
-      "end": "2026-10-25T12:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "assets/manual/konpira_asaichi.webp",
-      "comment": "場所: 一之橋公園 / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3f40b4e5-ff5b-8166-a406-e8fc93903987",
-      "title": "石井八幡宮（象郷・苗田）秋祭り",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-620.html",
-      "start": "2026-10-25",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "石井八幡宮",
-      "address": "〒766-0005 香川県仲多度郡琴平町苗田932-1",
-      "image": "assets/thumbs/3f40b4e5ff5b8166a406e8fc93903987.webp",
-      "comment": "会場: 石井八幡宮（象郷・苗田） 10月の最終土日の週末に、苗田（象郷地区）の石井八幡宮で獅子舞、神楽などが奉納される秋祭が開催される。本年は第四週の週末が対象。",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
       ],
       "featured": false
     }
