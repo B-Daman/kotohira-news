@@ -1,7 +1,20 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-24 01:49",
+  "fetched": "2026-12-24 10:45",
   "news": [
+    {
+      "id": "43f0b4e5-ff5b-81a9-904d-c8ae0de10c16",
+      "title": "剣道×なぎなた　強豪の意地かけ熱戦　琴平高で異種武道大会｜四国新聞WEB朝刊 - 四国新聞",
+      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026122400000001600",
+      "summary": "琴平町の琴平高校で剣道部となぎなた部が対戦する「異種武道大会」が開催された。県内を代表する強豪部同士が3本勝負の10試合を行う団体戦を展開した。毎年冬の恒例行事である。",
+      "org": "四国新聞",
+      "media": "新聞",
+      "date": "2026-12-24",
+      "thumbnail": "assets/thumbs/43f0b4e5ff5b81a9904dc8ae0de10c16.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "43f0b4e5-ff5b-81e2-8501-e5ed1d6b29ab",
       "title": "先週は妖怪、今週はキャラクター。琴平の参道で、いったい何が起きているのか？ | 特派員ブログ | こんぴら観光まちづくり協会オフィシャル 特派員ブログ | 琴平まるごとNavi | こんぴら観光まちづくり協会",
