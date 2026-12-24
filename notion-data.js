@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-24 10:45",
+  "fetched": "2026-12-24 18:12",
   "news": [
     {
       "id": "43f0b4e5-ff5b-81a9-904d-c8ae0de10c16",
@@ -6079,6 +6079,8 @@ window.NOTION_DATA = {
         "facebook": "https://www.facebook.com/kotohira.chiikiokoshi/"
       },
       "instagram": [
+        "https://www.instagram.com/reel/DhOz3c4yhOG/",
+        "https://www.instagram.com/reel/DhOzivSSsJ3/",
         "https://www.instagram.com/reel/DhEl3g9yheV/",
         "https://www.instagram.com/reel/DhEllp_y6F-/",
         "https://www.instagram.com/reel/DhElOk6SX0P/",
@@ -6110,6 +6112,7 @@ window.NOTION_DATA = {
         "facebook": "https://www.facebook.com/MataTabi.kagawa/"
       },
       "instagram": [
+        "https://www.instagram.com/p/DhSKG45yl32/",
         "https://www.instagram.com/p/DguBvPLKdoP/",
         "https://www.instagram.com/p/Dgdrtw_kmNy/",
         "https://www.instagram.com/p/DgUKDY_SX9r/",
