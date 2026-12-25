@@ -1,7 +1,20 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-25 18:24",
+  "fetched": "2026-12-26 01:47",
   "news": [
+    {
+      "id": "4410b4e5-ff5b-810f-ad1c-c4da5d821581",
+      "title": "【お知らせ】令和9年度新春金刀比羅宮初詣交通規制（琴平町市街地内）ならびに臨時駐車場設置のお知らせ | お知らせ | 琴平まるごとNavi | こんぴら観光まちづくり協会",
+      "url": "https://www.kotohirakankou.jp/news/entry-696.html",
+      "summary": "令和9年（2027年）の新春初詣シーズンにおいて、琴平町市街地内で交通規制が実施されます。12月31日から1月3日まで、榎井小学校・琴平小学校に臨時駐車場が設置される予定です。",
+      "org": "琴平まるごとNavi（こんぴら観光まちづくり協会）",
+      "media": "Webメディア",
+      "date": "2026-12-25",
+      "thumbnail": "assets/thumbs/4410b4e5ff5b810fad1cc4da5d821581.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "4410b4e5-ff5b-81f0-a0d1-d84987bcff4b",
       "title": "【お知らせ】金刀比羅宮登録商標のライセンス事業に関するお知ら せ | お知らせ | 琴平まるごとNavi | こんぴら観光まちづくり協会",
@@ -1195,32 +1208,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "4030b4e5-ff5b-8175-a885-d396b3f45015",
-      "title": "第2弾街ガチャin琴平町 販売開始",
-      "url": "https://www.shikoku-np.co.jp/dg/amp/article.aspx?id=K2026102400000003700",
-      "summary": "善通寺一高校の生徒が琴平町内の観光名所や琴平らしい意匠をカプセルトイにした「第2弾街ガチャin琴平町」の販売が10月23日にスタート。町内の名物や名店の看板など11種類のチャームを用意している。",
-      "org": "四国新聞",
-      "media": "新聞",
-      "date": "2026-10-24",
-      "thumbnail": "assets/thumbs/4030b4e5ff5b8175a885d396b3f45015.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "4030b4e5-ff5b-8168-bcb2-e002080d1021",
-      "title": "第４回台湾夜市 in 琴平",
-      "url": "https://www.kotohirakankou.jp/news/entry-639.html",
-      "summary": "琴平町の金陵の郷で台湾夜市が開催されます。台湾グルメや文化体験が楽しめる秋の定例行事で、入場料は無料です。",
-      "org": "琴平まるごとNavi / こんぴら観光まちづくり協会",
-      "media": "Webメディア",
-      "date": "2026-10-24",
-      "thumbnail": "assets/thumbs/4030b4e5ff5b8168bcb2e002080d1021.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2258,7 +2245,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
       "start": "2026-12-26T09:00",
       "end": "2026-12-26T09:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "金刀比羅宮（御本宮）",
       "address": "香川県仲多度郡琴平町892-1（石段785段目）",
@@ -2277,7 +2264,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/Dg1lzBOkeqo/",
       "start": "2026-12-25T18:30",
       "end": "2026-12-25T21:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "HAKOBUNEビル",
       "address": "香川県仲多度郡琴平町725 HAKOBUNEビル",
@@ -2296,7 +2283,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-25T10:00",
       "end": "2026-12-25T11:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2334,7 +2321,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/DgmcQ0UvzCR/",
       "start": "2026-12-24T18:30",
       "end": "2026-12-25",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -5442,63 +5429,6 @@ window.NOTION_DATA = {
       "address": "",
       "image": "",
       "comment": "場所: ふれあい交流館 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3f40b4e5-ff5b-81e8-a76c-f9841fc0a08b",
-      "title": "あゆな酢スタンド限定フードイベント",
-      "url": "https://www.instagram.com/p/DeRPJtctLuk/",
-      "start": "2026-10-26T17:00",
-      "end": "2026-10-26T22:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "呑象ブリューイング",
-      "address": "香川県仲多度郡琴平町182-2",
-      "image": "assets/thumbs/3f40b4e5ff5b81e8a76cf9841fc0a08b.webp",
-      "comment": "会場: 呑象ブリューイング 呑象ブリューイングにおいて、お酢を使ったフードメニューとクラフトビールを楽しむ1日限定イベント。秋の晩酌プレートやお酢のビアカクテルなど特別メニューが登場。予約制。",
-      "fee": "2000",
-      "organizer": "呑象ブリューイング / あゆな酢スタンド",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8187-af70-cc791758876a",
-      "title": "地域づくり懇談会（榎井）",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-26T15:30",
-      "end": "2026-10-26T16:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8152-9b60-da14084c91b9",
-      "title": "頭の美男美女",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-26T10:00",
-      "end": "2026-10-26T11:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
       "fee": "",
       "organizer": "",
       "calendar": [
