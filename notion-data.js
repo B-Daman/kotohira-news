@@ -1,7 +1,59 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-25 01:45",
+  "fetched": "2026-12-25 18:24",
   "news": [
+    {
+      "id": "4410b4e5-ff5b-81f0-a0d1-d84987bcff4b",
+      "title": "【お知らせ】金刀比羅宮登録商標のライセンス事業に関するお知ら せ | お知らせ | 琴平まるごとNavi | こんぴら観光まちづくり協会",
+      "url": "https://www.kotohirakankou.jp/news/entry-690.html",
+      "summary": "金刀比羅宮登録商標のライセンス事業が2027年4月1日から開始される予定であることが発表されました。詳細は発表されたPDFを参照してください。 https://kotohiraboil.jp/free/kotohiragu-trademark-licensing",
+      "org": "こんぴら観光まちづくり協会",
+      "media": "Webメディア",
+      "date": "2026-12-25",
+      "thumbnail": "assets/thumbs/4410b4e5ff5b81f0a0d1d84987bcff4b.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4410b4e5-ff5b-8163-8b9a-e7e1c8849023",
+      "title": "電子地域通貨KOTOCAサービス再開のお知らせ - 琴平町公式ホームページ",
+      "url": "https://www.town.kotohira.kagawa.jp/soshiki/8/12305.html",
+      "summary": "琴平町の電子地域通貨KOTOCAは、セキュリティ対策のため12月13日から一時停止していたが、12月24日夕刻より再開した。新規アカウント登録は引き続き一時停止中。",
+      "org": "琴平町公式ホームページ",
+      "media": "行政",
+      "date": "2026-12-25",
+      "thumbnail": "assets/thumbs/4410b4e5ff5b81638b9ae7e1c8849023.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4410b4e5-ff5b-8106-a5e0-e3ae1006bf6f",
+      "title": "愛犬と一緒に金刀比羅宮を初詣 琴平町で1月30日・31日に「わん詣」 香川（KSB瀬戸内海放送）",
+      "url": "https://news.ksb.co.jp/article/17163047",
+      "summary": "香川県琴平町の金刀比羅宮で、愛犬と一緒に参拝し町歩きを楽しむ「わん詣」が2027年1月30日・31日に開催される。江戸時代の「こんぴら狗」にちなんだイベントで、スタンプラリー、ペット関連マーケット、キッチンカーなどが楽しめる。",
+      "org": "KSB瀬戸内海放送",
+      "media": "Webメディア",
+      "date": "2026-12-25",
+      "thumbnail": "assets/thumbs/4410b4e5ff5b8106a5e0e3ae1006bf6f.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4410b4e5-ff5b-810d-8797-facb9e703faf",
+      "title": "琴平バス、貸切バスの予約サイト「コトバスチャーターズ」をリニューアル - PR TIMES",
+      "url": "https://prtimes.com/main/html/rd/p/000000014.000169805.html",
+      "summary": "琴平バス株式会社は2026年12月25日、貸切バスの予約サイト「コトバスチャーターズ」をリニューアルした。AIが行き先や人数から旅程と概算運賃を約1分で提案する機能を備え、日本語・英語・中国語・韓国語に対応している。",
+      "org": "PR TIMES",
+      "media": "Webメディア",
+      "date": "2026-12-25",
+      "thumbnail": "assets/thumbs/4410b4e5ff5b810d8797facb9e703faf.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "43f0b4e5-ff5b-81a9-904d-c8ae0de10c16",
       "title": "剣道×なぎなた　強豪の意地かけ熱戦　琴平高で異種武道大会｜四国新聞WEB朝刊 - 四国新聞",
