@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-20T07:30:37+09:00",
+ "generated": "2026-12-27T07:30:30+09:00",
  "apply": true,
  "days": 90,
  "window": {
-  "from": "2026-12-20",
-  "to": "2027-03-20"
+  "from": "2026-12-27",
+  "to": "2027-03-27"
  },
  "ics_events": 117,
  "ics_rows": 33,
- "notion_rows": 69,
+ "notion_rows": 54,
  "counts": {
-  "created": 2,
+  "created": 1,
   "new": 0,
   "filled": 0,
-  "ok": 31,
+  "ok": 32,
   "held": 0,
   "conflict": 0,
   "skipped": 0,
@@ -21,19 +21,6 @@
   "place_pending": 0
  },
  "rows": [
-  {
-   "date": "2026-12-26",
-   "title": "月次祭",
-   "start": "09:00",
-   "end": "09:30",
-   "location": "御本宮・白峰神社",
-   "notion_id": "40f0b4e5-ff5b-8162-90d6-cb690422e82d",
-   "notion_title": "月次祭",
-   "fills": [],
-   "reason": "exact",
-   "status": "ok",
-   "notion_start": "09:00"
-  },
   {
    "date": "2026-12-31",
    "title": "大祓式・道饗祭・鎮火祭・除夜祭",
@@ -430,14 +417,12 @@
    "start": "09:00",
    "end": "09:30",
    "location": "金刀比羅宮 御本宮",
-   "notion_id": null,
-   "notion_title": null,
-   "fills": [
-    "開催場所 金刀比羅宮（御本宮）"
-   ],
-   "reason": null,
-   "status": "created",
-   "page_url": "https://app.notion.com/p/43b0b4e5ff5b81be8537d080cbd93b46"
+   "notion_id": "43b0b4e5-ff5b-81be-8537-d080cbd93b46",
+   "notion_title": "春分祭",
+   "fills": [],
+   "reason": "exact",
+   "status": "ok",
+   "notion_start": "09:00"
   },
   {
    "date": "2027-03-20",
@@ -445,12 +430,27 @@
    "start": "10:00",
    "end": "11:00",
    "location": "",
+   "notion_id": "43b0b4e5-ff5b-81b6-8d94-c5f9115ef90a",
+   "notion_title": "春季大霊神祭",
+   "fills": [],
+   "reason": "exact",
+   "status": "ok",
+   "notion_start": "10:00"
+  },
+  {
+   "date": "2027-03-26",
+   "title": "月次祭",
+   "start": "09:00",
+   "end": "09:30",
+   "location": "御本宮・白峰神社",
    "notion_id": null,
    "notion_title": null,
-   "fills": [],
+   "fills": [
+    "開催場所 金刀比羅宮（御本宮）"
+   ],
    "reason": null,
    "status": "created",
-   "page_url": "https://app.notion.com/p/43b0b4e5ff5b81b68d94c5f9115ef90a"
+   "page_url": "https://app.notion.com/p/4420b4e5ff5b8190aee1fe32e27a46e2"
   }
  ]
 }
