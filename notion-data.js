@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-26 17:57",
+  "fetched": "2026-12-27 00:50",
   "news": [
     {
       "id": "4420b4e5-ff5b-813a-851d-f3597352f212",
@@ -1195,32 +1195,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "4040b4e5-ff5b-81fa-8184-fc4c329ba366",
-      "title": "ことウラさんぽ モニター参加者募集",
-      "url": "https://www.instagram.com/p/DerDE-6kUdE/",
-      "summary": "香川大学地域マネジメント研究科による琴平町の実証実験プロジェクト。参加者は事前に琴平文具店でカスタマイズしたノートを受け取り、琴平のB面（知られざる魅力）を街歩きしながらノートに記録し、最後に感想をシェアする体験イベント。参加費無料、3000円相当の特製ノートをプレゼント。",
-      "org": "香川大学大学院 地域マネジメント研究科",
-      "media": "Webメディア",
-      "date": "2026-10-25",
-      "thumbnail": "assets/thumbs/4040b4e5ff5b81fa8184fc4c329ba366.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "4040b4e5-ff5b-81ba-9464-ed2e00037de7",
-      "title": "第52回ことひら社協チャリティー作品即売展（Bazar）",
-      "url": "https://www.kotohirakankou.jp/event/normal-event/entry-519.html",
-      "summary": "琴平町の冬の一大イベント。チャリティー作品の即売会が12月5日（土）と6日（日）に琴平町役場前駐車場と琴平町総合センターで開催される。",
-      "org": "琴平まるごとNavi（こんぴら観光まちづくり協会）",
-      "media": "Webメディア",
-      "date": "2026-10-25",
-      "thumbnail": "assets/thumbs/4040b4e5ff5b81ba9464ed2e00037de7.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2238,7 +2212,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-27T09:00",
       "end": "2026-12-27T12:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "一之橋公園",
       "address": "〒766-0001 香川県仲多度郡琴平町722",
@@ -2258,7 +2232,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
       "start": "2026-12-26T09:00",
       "end": "2026-12-26T09:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "金刀比羅宮（御本宮）",
       "address": "香川県仲多度郡琴平町892-1（石段785段目）",
@@ -2615,7 +2589,7 @@ window.NOTION_DATA = {
     },
     {
       "id": "43b0b4e5-ff5b-81f3-a382-c1673bf06798",
-      "title": "1日限定 モーニングセット〜おにぎり喫茶",
+      "title": "1日限定 モーニングセット〜おにぎり喫茶～",
       "url": "https://www.instagram.com/p/DhHrzCMz2Kn/",
       "start": "2026-12-20T07:00",
       "end": "2026-12-20T10:00",
@@ -5366,82 +5340,6 @@ window.NOTION_DATA = {
       "address": "",
       "image": "",
       "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3ea0b4e5-ff5b-80d1-954f-f65d907696d6",
-      "title": "【定期】琴平町DAOオンラインミーティング",
-      "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
-      "start": "2026-10-27T20:00",
-      "end": "2026-10-27T21:00",
-      "status": "終了",
-      "city": "オンライン",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3ea0b4e5ff5b80d1954ff65d907696d6.webp",
-      "comment": "琴平町DAOは、町民や、琴平町以外にお住まいの方たちが集まり、情報交換や交流をするコミュニティであり、毎週火曜日に定例会をやっています。 琴平町で動いているプロジェクトや、課題、雑談などについてお話しているので、お気軽に参加してみてください(^^)/",
-      "fee": "0",
-      "organizer": "",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-81ba-a767-d2ee0900b713",
-      "title": "地域づくり懇談会（琴平）",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-27T14:00",
-      "end": "2026-10-27T15:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 文化会館 / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8127-bd52-d9998680dc61",
-      "title": "ことばと子育て相談",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-27T10:00",
-      "end": "2026-10-27T16:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: ふれあい交流館 / 区分: 相談（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-814c-a8e7-cc38f4a66d19",
-      "title": "ピヨピヨ広場",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-27T10:00",
-      "end": "2026-10-27T16:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: ふれあい交流館 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
       "fee": "",
       "organizer": "",
       "calendar": [
