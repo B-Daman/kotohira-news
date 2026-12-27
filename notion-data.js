@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-27 09:59",
+  "fetched": "2026-12-28 00:35",
   "news": [
     {
       "id": "4420b4e5-ff5b-813a-851d-f3597352f212",
@@ -1169,32 +1169,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "4050b4e5-ff5b-81ea-9d72-ece21a835a01",
-      "title": "広報ことひら11月号",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/12119.html",
-      "summary": "琴平町の公式広報誌2026年11月号（vol.591）が公開されました。PDFファイルで町からのお知らせや情報が掲載されています。",
-      "org": "琴平町公式ホームページ",
-      "media": "行政",
-      "date": "2026-10-26",
-      "thumbnail": "assets/thumbs/4050b4e5ff5b81ea9d72ece21a835a01.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "4050b4e5-ff5b-81c2-88d3-f6dc7e22291e",
-      "title": "「石段オーナー」大人気、金刀比羅宮参道2日で完売",
-      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026102600000002400",
-      "summary": "琴平町が金刀比羅宮へ向かう石段に個人や法人の名前を掲示できる「石段オーナー権利」を販売し、受け付けた40枠がわずか2日で完売した。5万円で5年間の記名権が得られる。",
-      "org": "四国新聞",
-      "media": "新聞",
-      "date": "2026-10-26",
-      "thumbnail": "assets/thumbs/4050b4e5ff5b81c288d3f6dc7e22291e.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2155,7 +2129,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-28",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2174,7 +2148,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-28",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2193,7 +2167,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-28",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2212,7 +2186,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/articles_2026/20260225_annual-events/article.html",
       "start": "2026-12-28",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "金刀比羅宮",
       "address": "仲多度郡琴平町892-1",
@@ -2231,7 +2205,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-27T09:00",
       "end": "2026-12-27T12:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "一之橋公園",
       "address": "〒766-0001 香川県仲多度郡琴平町722",
@@ -5308,63 +5282,6 @@ window.NOTION_DATA = {
         "こんぴらカレンダー"
       ],
       "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-811f-ad50-d2de58b2edda",
-      "title": "地域づくり懇談会（五條）",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-28T13:30",
-      "end": "2026-10-28T15:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 南部開拓 / 備考: 会場名は誌面の文字が小さく要確認 / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-815c-baba-f45076a8fbd9",
-      "title": "おれんじカフェ「わ」",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-28T13:30",
-      "end": "2026-10-28T15:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 楽集館 / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-815e-8189-eb1c6810b203",
-      "title": "スマホサロン",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-28T09:00",
-      "end": "2026-10-28T11:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: 福祉・保健（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
@@ -5546,6 +5463,13 @@ window.NOTION_DATA = {
       "address": "〒766-0002 香川県仲多度郡琴平町220-1",
       "note": "https://note.com/sideb_kotohira",
       "show": true,
+      "next": {
+        "image": "assets/thumbs/4260b4e5ff5b80029a8ad2e3845cc994next.webp",
+        "imageKey": "874528d6fb3d",
+        "month": "2027-01",
+        "sourcePost": "https://www.instagram.com/p/DhaCRcuD2_J/",
+        "updated": "2026-12-27"
+      },
       "updated": "2026-11-30"
     },
     {
@@ -5609,6 +5533,13 @@ window.NOTION_DATA = {
       "address": "香川県仲多度郡琴平町720−15",
       "note": "",
       "show": true,
+      "next": {
+        "image": "assets/thumbs/4ef0b4e5ff5b836a8eb2816c13b0f247next.webp",
+        "imageKey": "921fbce03624",
+        "month": "2027-01",
+        "sourcePost": "https://www.instagram.com/p/DhZ5WpZtdCE/",
+        "updated": "2026-12-27"
+      },
       "updated": "2026-12-07"
     },
     {
@@ -5856,6 +5787,7 @@ window.NOTION_DATA = {
         "facebook": "https://www.facebook.com/kotohirakankou/?ref=embed_page"
       },
       "instagram": [
+        "https://www.instagram.com/reel/DhbueC1pX9g/",
         "https://www.instagram.com/p/DgrVxpwpTPo/",
         "https://www.instagram.com/p/Df6xvNKBryp/",
         "https://www.instagram.com/p/Df07MgmpaCE/",
