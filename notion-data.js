@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-27 00:50",
+  "fetched": "2026-12-27 09:59",
   "news": [
     {
       "id": "4420b4e5-ff5b-813a-851d-f3597352f212",
@@ -1198,6 +1198,25 @@ window.NOTION_DATA = {
     }
   ],
   "events": [
+    {
+      "id": "4420b4e5-ff5b-8190-aee1-fe32e27a46e2",
+      "title": "月次祭",
+      "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
+      "start": "2027-03-26T09:00",
+      "end": "2027-03-26T09:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "金刀比羅宮（御本宮）",
+      "address": "香川県仲多度郡琴平町892-1（石段785段目）",
+      "image": "",
+      "comment": "毎月1・6・10・26日に斎行 / 出典: 金刀比羅宮公式カレンダー（こんぴらさんカレンダー）",
+      "fee": "",
+      "organizer": "金刀比羅宮",
+      "calendar": [
+        "金刀比羅宮"
+      ],
+      "featured": false
+    },
     {
       "id": "4220b4e5-ff5b-80df-93cf-d85075dfa177",
       "title": "象郷地区 未来検討会",
