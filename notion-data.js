@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-28 19:13",
+  "fetched": "2026-12-29 06:03",
   "news": [
     {
       "id": "4440b4e5-ff5b-81c8-b6da-ccda0f7d185e",
@@ -2175,7 +2175,7 @@ window.NOTION_DATA = {
       "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
       "start": "2026-12-29T20:00",
       "end": "2026-12-29T21:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "オンライン",
       "place": "",
       "address": "",
@@ -2194,7 +2194,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/Dg5-Z33R9Sn/",
       "start": "2026-12-29T13:30",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "松尾寺",
       "address": "〒766-0001 香川県仲多度郡琴平町川西973",
@@ -2213,7 +2213,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-29",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2232,7 +2232,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-28",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2251,7 +2251,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-28",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2270,7 +2270,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-28",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -2289,7 +2289,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/articles_2026/20260225_annual-events/article.html",
       "start": "2026-12-28",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "金刀比羅宮",
       "address": "仲多度郡琴平町892-1",
@@ -5366,25 +5366,6 @@ window.NOTION_DATA = {
         "こんぴらカレンダー"
       ],
       "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-8126-99d7-c94ddce0af7c",
-      "title": "地域づくり懇談会（象郷）",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-29T14:00",
-      "end": "2026-10-29T15:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 農業構造改善センター / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
@@ -5504,23 +5485,6 @@ window.NOTION_DATA = {
       "comment": "会場: JR琴平駅改札口 JR四国と金刀比羅宮のコラボ企画。対象商品を利用した方にオリジナルデザインの「御朱印帳」をプレゼント。琴平駅改札口で引き換え可能。",
       "fee": "0",
       "organizer": "JR四国、金刀比羅宮、桜の抄",
-      "calendar": [],
-      "featured": false
-    },
-    {
-      "id": "3be0b4e5-ff5b-81f3-8528-f7d075a2da22",
-      "title": "JR定期券で琴参バス琴平線が無料に　丸亀市が実証実験",
-      "url": "https://news.yahoo.co.jp/articles/ae9bedcdfdc64fb512406b960bc1bf164ac0757b",
-      "start": "2026-10-01",
-      "end": "2026-12-28",
-      "status": "実施中",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "assets/thumbs/3be0b4e5ff5b81f38528f7d075a2da22.webp",
-      "comment": "会場: 琴参バス琴平線（丸亀市内バス停発着区間） 丸亀市は、丸亀駅⇔琴平駅方面のJR通勤・通学定期券を持つ人を対象に、琴参バスの琴平線を無料で利用できる実証実験を10月1日～12月28日に実施する。鉄道とバスの組み合わせ利用による利便性向上と定住促進が目的。",
-      "fee": "0",
-      "organizer": "丸亀市、善通寺市、琴平町、多度津町、まんのう町",
       "calendar": [],
       "featured": false
     }
