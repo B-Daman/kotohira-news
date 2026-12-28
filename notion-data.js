@@ -1,7 +1,72 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-28 00:35",
+  "fetched": "2026-12-28 19:13",
   "news": [
+    {
+      "id": "4440b4e5-ff5b-81c8-b6da-ccda0f7d185e",
+      "title": "#1 【琴平のために】 利益１割の事業にリソースを割く地方バス会社は何を目指す？｜アタックNo.2",
+      "url": "https://www.youtube.com/watch?v=GOoFAgMD8bc",
+      "summary": "琴平町に関連するバス事業について取り上げたYouTube動画。利益1割の事業にリソースを割く経営戦略について扱うYouTube動画。チャンネル「アタックNo.2」による企画シリーズ第1回。",
+      "org": "アタックNo.2",
+      "media": "Webメディア",
+      "date": "2026-12-28",
+      "thumbnail": "assets/thumbs/4440b4e5ff5b81c8b6daccda0f7d185e.jpg",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4440b4e5-ff5b-8101-a320-d99766f6e141",
+      "title": "地元の精肉店メニュー、レストラン看板…町ぐるみで作る“街ガチャ”：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDL12J2VDLDIFI00DM.html",
+      "summary": "香川県琴平町が2026年10月に「街ガチャin琴平町アクリルめじるしチャーム」を発売しました。地元の精肉店メニューやレストラン看板などを商品化したもので、高校生や町職員、デザイナーが企画・制作に関わり、町が機械と商品を購入して設置しています。",
+      "org": "朝日新聞",
+      "media": "新聞",
+      "date": "2026-12-28",
+      "thumbnail": "assets/thumbs/4440b4e5ff5b8101a320d99766f6e141.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4440b4e5-ff5b-8114-98e0-d6de355cdf66",
+      "title": "金刀比羅宮初詣・参拝に便利　元日に臨時列車運行　「サンライズ瀬戸」の延長運転も実施　JR四国 | KSBニュース | KSB瀬戸内海放送",
+      "url": "https://news.ksb.co.jp/article/17168693",
+      "summary": "JR四国が2027年1月1日、金刀比羅宮への初詣利用を想定した臨時列車を高松駅～琴平駅間で運行する。上り2本、下り1本が予定されている。同時に寝台特急「サンライズ瀬戸」の琴平駅への延長運転も12月31日、1月1日、1月2日に実施される。",
+      "org": "KSB瀬戸内海放送",
+      "media": "テレビ",
+      "date": "2026-12-28",
+      "thumbnail": "assets/thumbs/4440b4e5ff5b811498e0d6de355cdf66.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4440b4e5-ff5b-81dd-b94d-fcb2c10ae77d",
+      "title": "応挙の障壁画、御朱印に　金刀比羅宮、元旦から　限定数、小判型お守りも｜四国新聞WEB朝刊",
+      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026122800000001800",
+      "summary": "琴平町の金刀比羅宮は1月1日午前0時から、江戸時代の絵師・円山応挙と岸岱の作品をモチーフにした御朱印紙や小判型のお守りなどを限定授与する。本宮の御神木を使った御朱印紙・お守りの授与も行われている。",
+      "org": "四国新聞",
+      "media": "新聞",
+      "date": "2026-12-28",
+      "thumbnail": "assets/thumbs/4440b4e5ff5b81ddb94dfcb2c10ae77d.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4440b4e5-ff5b-81f6-bb54-c9a6d171a1a5",
+      "title": "FUNE FUNE（フネフネ）- こんぴら船々グッズ販売開始予定",
+      "url": "https://www.instagram.com/p/DhXGOgREuZV/",
+      "summary": "琴平町の伝統遊び「こんぴら船々」をテーマにした木製キーホルダー「FUNE FUNE」の企画をHAKOBUNEが進めています。HAKOBUNEビルの改装で余った木の端材を活用し、年明けの販売開始に向けて準備中。完成品販売に加えてワークショップも企画しており、同じ焼印のキーホルダーを持つ人と出会ったらいつでもどこでもこんぴら船々で遊べる仕組みです。",
+      "org": "Instagram @hakobune_project",
+      "media": "Webメディア",
+      "date": "2026-12-26",
+      "thumbnail": "assets/thumbs/4440b4e5ff5b81f6bb54c9a6d171a1a5.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "4420b4e5-ff5b-813a-851d-f3597352f212",
       "title": "琴平町にワンちゃんと行ける英国カフェ「PENNY LANE(ペニーレイン)」が2026年12月26日(土)にプレオープン！テイクアウト中心で気軽に本格グルメ",
@@ -1763,6 +1828,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4440b4e5-ff5b-81cd-84a8-eafc637e7af8",
+      "title": "次の一歩は、思いがけない出会いから。～偶然を\"嗜む\"、大人の実験室～",
+      "url": "https://peatix.com/event/5333094",
+      "start": "2027-01-15T19:00",
+      "end": "2027-01-15T21:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "Side B",
+      "address": "〒766-0002 香川県仲多度郡琴平町221-2",
+      "image": "assets/thumbs/4440b4e5ff5b81cd84a8eafc637e7af8.webp",
+      "comment": "新しいアイデアや人生の転機は偶然から始まることに着目したイベント。たまたまの出会いや会話がもたらす気づきや転機をテーマとした企画。",
+      "fee": "2000",
+      "organizer": "",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "4370b4e5-ff5b-806e-91ff-feafd80e19f0",
       "title": "あなたにもできる AI体験会「琴平町のお話を、AIを使って4コマ漫画にしてみよう」",
       "url": "https://forms.gle/Kv5QqvWUvNZUTxpo7",
@@ -1816,6 +1900,25 @@ window.NOTION_DATA = {
       "organizer": "金刀比羅宮",
       "calendar": [
         "金刀比羅宮"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4440b4e5-ff5b-817f-a374-d32ec20d073c",
+      "title": "こんぴら十帖 2027年1月の10日限定メニュー",
+      "url": "https://www.instagram.com/p/DhXW559oUX7/",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "assets/thumbs/4440b4e5ff5b817fa374d32ec20d073c.webp",
+      "comment": "会場: こんぴら十帖加盟店各店舗 こんぴら十帖加盟店では、毎月10日に参詣者向けの限定メニューを提供しています。2027年1月も各店舗で10日限定メニューがお召し上がり・ご購入いただけます。",
+      "fee": "",
+      "organizer": "こんぴら十帖",
+      "calendar": [
+        "基本のイベント"
       ],
       "featured": false
     },
@@ -5631,6 +5734,13 @@ window.NOTION_DATA = {
       "address": "〒766-0001 香川県仲多度郡琴平町804",
       "note": "",
       "show": true,
+      "next": {
+        "image": "assets/thumbs/3d20b4e5ff5b800db1e9f657b94b8bb1next.webp",
+        "imageKey": "1c7e6335e098",
+        "month": "2027-01",
+        "sourcePost": "https://www.instagram.com/p/DhevKJ8O1oi/",
+        "updated": "2026-12-28"
+      },
       "updated": "2026-12-03"
     },
     {
@@ -5820,6 +5930,40 @@ window.NOTION_DATA = {
         "https://www.instagram.com/p/DYMQE3-DzrL/",
         "https://www.instagram.com/p/DYEUA11v2lO/",
         "https://www.instagram.com/p/DXsv40ej3Ra/"
+      ],
+      "x": [],
+      "items": []
+    },
+    {
+      "id": "4440b4e5-ff5b-808c-a4f2-c8b477c0d60d",
+      "name": "琴平デジタル町民",
+      "summary": "香川県琴平町と周辺の“今”をお届け📲人・観光・グルメ・イベント・地元ニュースを発信中❗️運営｜琴平バス株式会社＼ 登録・利用無料 ／▶︎公式LINEで季節のイベント情報・限定クーポンをGET🆓",
+      "show": true,
+      "links": {
+        "note": "",
+        "instagram": "https://www.instagram.com/kotohiradigitaltownresidents/",
+        "x": "https://x.com/kotohiradigital",
+        "website": "",
+        "youtube": "",
+        "ameblo": "",
+        "threads": "",
+        "facebook": ""
+      },
+      "instagram": [
+        "https://www.instagram.com/p/DhVtP_vR6hY/",
+        "https://www.instagram.com/p/DhEaoT-H7Xs/",
+        "https://www.instagram.com/p/Dg7oWwNy6wK/",
+        "https://www.instagram.com/p/Dg5-Z33R9Sn/",
+        "https://www.instagram.com/p/DgUGXAbBxiw/",
+        "https://www.instagram.com/p/Df9SM94n0i3/",
+        "https://www.instagram.com/p/Df3K0NBj04f/",
+        "https://www.instagram.com/p/DfzSqD2iTip/",
+        "https://www.instagram.com/p/DfyBNpqj7x1/",
+        "https://www.instagram.com/p/DfqSztijw-K/",
+        "https://www.instagram.com/p/DfikaaDnzmz/",
+        "https://www.instagram.com/p/DfhEwJWD-X6/",
+        "https://www.instagram.com/p/DfgzssNj6nr/",
+        "https://www.instagram.com/p/Dd8dobuTu8J/"
       ],
       "x": [],
       "items": []
@@ -6263,8 +6407,7 @@ window.NOTION_DATA = {
         "小売"
       ],
       "lat": 34.188214,
-      "lng": 133.82054,
-      "state": "開店前"
+      "lng": 133.82054
     },
     {
       "name": "StayLuck KOTOHIRA",
