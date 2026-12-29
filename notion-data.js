@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-29 06:03",
+  "fetched": "2026-12-30 05:56",
   "news": [
     {
       "id": "4440b4e5-ff5b-81c8-b6da-ccda0f7d185e",
@@ -1195,45 +1195,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "4070b4e5-ff5b-8151-ab73-eb3ffa171c28",
-      "title": "琴平町と善通寺市の観光協会が連携協定を締結",
-      "url": "https://news.ksb.co.jp/article/17000348",
-      "summary": "琴平町の「こんぴら観光まちづくり協会」と善通寺市観光協会が28日、観光振興を目的とした連携協定を結びました。共同で観光プロモーション情報の発信と、両地域の特産品を活用した新たな土産物の開発を行います。",
-      "org": "KSB瀬戸内海放送",
-      "media": "テレビ",
-      "date": "2026-10-28",
-      "thumbnail": "assets/thumbs/4070b4e5ff5b8151ab73eb3ffa171c28.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "4070b4e5-ff5b-8174-b58f-ff58d7620760",
-      "title": "1070形1073×1074号引退記念イベント",
-      "url": "https://www.kotoden.co.jp/publichtm/kotoden/new/2026/2026sayonara1073/index.html",
-      "summary": "琴平線で運行していた1070形1073×1074号の引退を記念し、11月14日の最終運用から11月23日までの期間、撮影会、乗車ツアー、記念イベントが開催される。",
-      "org": "琴電（高松琴平電気鉄道）",
-      "media": "Webメディア",
-      "date": "2026-10-28",
-      "thumbnail": "assets/thumbs/4070b4e5ff5b8174b58fff58d7620760.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "4070b4e5-ff5b-8135-920c-f269b1983969",
-      "title": "寝台特急「サンライズ瀬戸」2026年秋冬の琴平延長運転",
-      "url": "https://news.livedoor.com/article/detail/32674188/",
-      "summary": "寝台特急「サンライズ瀬戸」が2026年秋（10月30日～11月28日発の12本）と冬期（12月～2027年2月の30本）に琴平駅まで延長運転される。東京駅21時26分発で翌朝8時39分に琴平着となり、金刀比羅宮参拝や讃岐うどんが楽しめる。",
-      "org": "ライブドアニュース",
-      "media": "Webメディア",
-      "date": "2026-10-28",
-      "thumbnail": "assets/thumbs/4070b4e5ff5b8135920cf269b1983969.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2175,7 +2136,7 @@ window.NOTION_DATA = {
       "url": "https://discord.com/events/1303754853855793263/1424607096531320913",
       "start": "2026-12-29T20:00",
       "end": "2026-12-29T21:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "オンライン",
       "place": "",
       "address": "",
@@ -2194,7 +2155,7 @@ window.NOTION_DATA = {
       "url": "https://www.instagram.com/p/Dg5-Z33R9Sn/",
       "start": "2026-12-29T13:30",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "松尾寺",
       "address": "〒766-0001 香川県仲多度郡琴平町川西973",
@@ -2213,7 +2174,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-29",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -5307,63 +5268,6 @@ window.NOTION_DATA = {
       "organizer": "全国空き家アドバイザー協議会琴平支部・まんのう支部",
       "calendar": [
         "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "4040b4e5-ff5b-8150-806d-cf14daab6de3",
-      "title": "果桜軒 秋のワイン会",
-      "url": "https://www.instagram.com/p/De068n9MT3j/",
-      "start": "2026-10-30T18:30",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "ことひら 果桜軒",
-      "address": "〒766-0002 香川県 仲多度郡琴平町266",
-      "image": "assets/thumbs/4040b4e5ff5b8150806dcf14daab6de3.webp",
-      "comment": "会場: 黒桜軒（KAOHKEN） 黒桜軒で開催される秋のワイン会。美味しい料理とワイン4種類、ソフトドリンク飲み放題でお楽しみいただけます。",
-      "fee": "8800",
-      "organizer": "黒桜軒",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3f40b4e5-ff5b-80e3-af30-f76bfc7db50d",
-      "title": "ご飯ついでに、国際交流～みんなでカレーを囲みながら世界の人たちと気軽に交流",
-      "url": "https://www.instagram.com/p/DeQj2igEdrF/",
-      "start": "2026-10-30T18:30",
-      "end": "2026-10-30T21:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "コトリ コワーキング＆ホステル 琴平",
-      "address": "香川県仲多度郡琴平町720−15",
-      "image": "assets/thumbs/3f40b4e5ff5b80e3af30f76bfc7db50d.webp",
-      "comment": "参加者が持ち寄った具材やトッピングで「世界にひとつだけのカレー」を作り、国際色豊かな雰囲気の中で食事と交流を楽しむイベント。予約制で、お惣菜一品持参は500円、持参なしは800円。",
-      "fee": "500",
-      "organizer": "Kotori Coworking & Hostel Kotohira",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-811e-bdfb-c8c2f7a92b6d",
-      "title": "戦没者追悼式",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-10-30T14:00",
-      "end": "",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: 総合センター / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年10月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
       ],
       "featured": false
     }
