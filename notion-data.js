@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-30 05:56",
+  "fetched": "2026-12-30 18:45",
   "news": [
     {
       "id": "4440b4e5-ff5b-81c8-b6da-ccda0f7d185e",
@@ -1541,6 +1541,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4460b4e5-ff5b-806e-8cee-e1494b3fc39a",
+      "title": "【第３回】人に話したくなる琴平学 第2期 - 瀬戸内暮らしの大学【全３回】",
+      "url": "https://kurashinodaigaku.jp/class-detail/class-detail-492/",
+      "start": "2027-02-13T10:00",
+      "end": "2027-02-13T16:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "旧金毘羅大芝居(金丸座)",
+      "address": "〒766-0001 香川県仲多度郡琴平町乙1241",
+      "image": "assets/thumbs/4460b4e5ff5b806e8ceee1494b3fc39a.webp",
+      "comment": "会場: 瀬戸内・暮らしの大学 みとよキャンパス（現地・オンライン併用、最終回は現地のみ） 香川県琴平町の歴史と金丸座（日本最古の芝居小屋の一つ）について学ぶ全3回の講座。琴平町の歴史、こんぴら歌舞伎の魅力、金丸座の舞台裏見学を通じて、2027年春の歌舞伎公演をより深く楽しむための知識を習得します。",
+      "fee": "15000",
+      "organizer": "瀬戸内ワークス株式会社",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "4180b4e5-ff5b-811c-8d37-f09900564b4b",
       "title": "紀元祭",
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
@@ -1653,6 +1672,25 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": true
+    },
+    {
+      "id": "4460b4e5-ff5b-8036-8a8e-d0f6ae4278c8",
+      "title": "【第２回】人に話したくなる琴平学 第2期 - 瀬戸内暮らしの大学【全３回】",
+      "url": "https://kurashinodaigaku.jp/class-detail/class-detail-492/",
+      "start": "2027-01-27T19:00",
+      "end": "2027-01-27T20:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "assets/thumbs/4460b4e5ff5b80368a8ed0f6ae4278c8.webp",
+      "comment": "会場: 瀬戸内・暮らしの大学 みとよキャンパス（現地・オンライン併用、最終回は現地のみ） 香川県琴平町の歴史と金丸座（日本最古の芝居小屋の一つ）について学ぶ全3回の講座。琴平町の歴史、こんぴら歌舞伎の魅力、金丸座の舞台裏見学を通じて、2027年春の歌舞伎公演をより深く楽しむための知識を習得します。",
+      "fee": "15000",
+      "organizer": "瀬戸内ワークス株式会社",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
     },
     {
       "id": "4370b4e5-ff5b-8048-a712-c84f5c0e7ad4",
@@ -1808,6 +1846,25 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4460b4e5-ff5b-8147-bc7b-cb6bab017f99",
+      "title": "【第１回】人に話したくなる琴平学 第2期 - 瀬戸内暮らしの大学【全３回】",
+      "url": "https://kurashinodaigaku.jp/class-detail/class-detail-492/",
+      "start": "2027-01-12T19:00",
+      "end": "2027-01-12T20:30",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "",
+      "address": "",
+      "image": "assets/thumbs/4460b4e5ff5b8147bc7bcb6bab017f99.webp",
+      "comment": "会場: 瀬戸内・暮らしの大学 みとよキャンパス（現地・オンライン併用、最終回は現地のみ） 香川県琴平町の歴史と金丸座（日本最古の芝居小屋の一つ）について学ぶ全3回の講座。琴平町の歴史、こんぴら歌舞伎の魅力、金丸座の舞台裏見学を通じて、2027年春の歌舞伎公演をより深く楽しむための知識を習得します。",
+      "fee": "15000",
+      "organizer": "瀬戸内ワークス株式会社",
+      "calendar": [
+        "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
       "id": "4370b4e5-ff5b-806e-91ff-feafd80e19f0",
       "title": "あなたにもできる AI体験会「琴平町のお話を、AIを使って4コマ漫画にしてみよう」",
       "url": "https://forms.gle/Kv5QqvWUvNZUTxpo7",
@@ -1842,6 +1899,25 @@ window.NOTION_DATA = {
       "organizer": "",
       "calendar": [
         "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4460b4e5-ff5b-81fa-94a0-d49cc10355d1",
+      "title": "新しい年、本とひと息。『日日是好日』を囲む読書会",
+      "url": "https://www.instagram.com/p/DhhpLpcxdyZ/",
+      "start": "2027-01-10T15:00",
+      "end": "2027-01-10T17:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "Side B",
+      "address": "〒766-0002 香川県仲多度郡琴平町221-2",
+      "image": "assets/thumbs/4460b4e5ff5b81fa94a0d49cc10355d1.webp",
+      "comment": "会場: Side B（香川県仲多度郡琴平町川東221-2） Side Bスタッフなほが企画した読書会。課題図書は森下典子『日日是好日』。読んできた人も、これから読む人も参加可能。新しい年の「ひと息」をSide Bで共有する催事。",
+      "fee": "1100",
+      "organizer": "Side B",
+      "calendar": [
+        "基本のイベント"
       ],
       "featured": false
     },
@@ -5671,6 +5747,12 @@ window.NOTION_DATA = {
         "facebook": ""
       },
       "instagram": [
+        "https://www.instagram.com/p/DhiCvA7qEXd/",
+        "https://www.instagram.com/p/Dhfez8zqgWg/",
+        "https://www.instagram.com/p/Dhc7FRjqhjc/",
+        "https://www.instagram.com/p/DhJpDaCKRJ8/",
+        "https://www.instagram.com/p/DhEvPIDkfJB/",
+        "https://www.instagram.com/p/DhC6e2pxR-X/",
         "https://www.instagram.com/p/DhAVp3sGHi-/",
         "https://www.instagram.com/reel/Dg9w6yqxulw/",
         "https://www.instagram.com/p/Dg1PDMlxueE/",
