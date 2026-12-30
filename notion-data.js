@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-30 18:45",
+  "fetched": "2026-12-31 06:47",
   "news": [
     {
       "id": "4440b4e5-ff5b-81c8-b6da-ccda0f7d185e",
@@ -2174,7 +2174,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/articles_2026/20260225_annual-events/article.html",
       "start": "2026-12-31T17:00",
       "end": "2026-12-31T19:00",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "金刀比羅宮（御本宮）",
       "address": "香川県仲多度郡琴平町892-1（石段785段目）",
@@ -2193,7 +2193,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-31",
       "end": "",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -5308,44 +5308,6 @@ window.NOTION_DATA = {
         "基本のイベント"
       ],
       "featured": false
-    },
-    {
-      "id": "40f0b4e5-ff5b-812f-8431-d8206944052f",
-      "title": "町民体育祭",
-      "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
-      "start": "2026-11-01T08:30",
-      "end": "2026-11-01T12:30",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "",
-      "address": "",
-      "image": "",
-      "comment": "場所: ヴィスポことひら メインアリーナ / 区分: その他（誌面の色分けから推定） / 出典: 広報ことひら 2026年11月号 こんぴらカレンダー",
-      "fee": "",
-      "organizer": "",
-      "calendar": [
-        "こんぴらカレンダー"
-      ],
-      "featured": false
-    },
-    {
-      "id": "3e20b4e5-ff5b-8138-901d-d098e2cb7a38",
-      "title": "防災・住教育フェス in 一之橋公園",
-      "url": "https://www.instagram.com/p/DdivoGryVr0/",
-      "start": "2026-10-31T10:00",
-      "end": "2026-10-31T15:00",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "一之橋公園",
-      "address": "〒766-0001 香川県仲多度郡琴平町722",
-      "image": "assets/thumbs/3e20b4e5ff5b8138901dd098e2cb7a38.webp",
-      "comment": "琴平町の一之橋公園で防災と住教育を学べるファミリア向けイベント。輪投げやスーパーボールすくい、パトカー展示、空き家相談会、ハンディライト作り体験などが行われる。入場無料。",
-      "fee": "0",
-      "organizer": "全国空き家アドバイザー協議会琴平支部・まんのう支部",
-      "calendar": [
-        "基本のイベント"
-      ],
-      "featured": false
     }
   ],
   "campaigns": [
@@ -5431,23 +5393,6 @@ window.NOTION_DATA = {
       "comment": "会場: 香川県琴平町・徳島県鳴門市・岡山県倉敷市（複数箇所） 香川県琴平町、徳島県鳴門市、岡山県倉敷市の3つのエリアを巡るドライブスタンプラリーが2027年2月末まで開催中。スマートフォンで6カ所のスタンプスポットを巡りスタンプを集めると、現地特典や抽選で特産品が当たる。",
       "fee": "0",
       "organizer": "3つのまちの広域観光推進協議会",
-      "calendar": [],
-      "featured": false
-    },
-    {
-      "id": "4040b4e5-ff5b-819b-959d-c7bd63cde01b",
-      "title": "Happy Halloween！ご宿泊のお客様へハロウィンお菓子プレゼント",
-      "url": "https://www.instagram.com/p/Detj4TWDwtL/?img_index=1",
-      "start": "2026-10-31",
-      "end": "2026-10-31",
-      "status": "終了",
-      "city": "琴平町",
-      "place": "UDON na HOTEL 琴平",
-      "address": "〒766-0001 香川県仲多度郡琴平町字川西 796-1",
-      "image": "assets/thumbs/4040b4e5ff5b819b959dc7bd63cde01b.webp",
-      "comment": "会場: UDON na HOTEL 琴平 UDON na HOTEL 琴平では館内をハロウィン装飾で飾り、10月31日にご宿泊のお客様へハロウィンのお菓子をプレゼントするキャンペーンを開催中。",
-      "fee": "",
-      "organizer": "UDON na HOTEL 琴平",
       "calendar": [],
       "featured": false
     },
