@@ -1,7 +1,46 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2026-12-31 06:47",
+  "fetched": "2027-01-01 03:03",
   "news": [
+    {
+      "id": "4470b4e5-ff5b-81be-8946-deb1957a48f2",
+      "title": "琴平町の新町商店街にあった「もぐもぐ」が閉店してるみたい。地元に愛された手作り惣菜・お弁当のお店",
+      "url": "https://www.marugame2.jp/stores/138228",
+      "summary": "琴平町の新町商店街にあった手作り惣菜・お弁当店「もぐもぐ」が閉店した。10月・11月頃までは営業していたが、12月24日時点で店内は空っぽになっており、移転先や再開の公式案内は確認できていない。",
+      "org": "まるごと・中讃つーしん",
+      "media": "Webメディア",
+      "date": "2026-12-31",
+      "thumbnail": "assets/thumbs/4470b4e5ff5b81be8946deb1957a48f2.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4470b4e5-ff5b-814c-8b09-cfbc069bbb9f",
+      "title": "琴平の名所背景に、キャラになりきり　コスプレイベントに６０人｜四国新聞WEB朝刊 - 四国新聞",
+      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026123100000000800",
+      "summary": "琴平町を舞台にしたコスプレイベント「KOTOコス」が開催され、約60人の参加者がアニメやゲームのキャラクターになりきり、金刀比羅宮表参道や町内の歴史的建造物を背景に写真撮影を楽しんだ。地域活性化を目指しこんぴら観光まちづくり協会が企画した。",
+      "org": "四国新聞",
+      "media": "新聞",
+      "date": "2026-12-30",
+      "thumbnail": "assets/thumbs/4470b4e5ff5b814c8b09cfbc069bbb9f.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
+    {
+      "id": "4460b4e5-ff5b-8123-9889-c5a7b64d4b48",
+      "title": "師走かがわ＝初詣客の安全祈願　こんぴら観光協｜四国新聞WEB朝刊",
+      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026123000000000500",
+      "summary": "こんぴら観光まちづくり協会は12月28日、琴平町の金刀比羅宮で年末恒例の交通安全祈願を行い、県内外から訪れる初詣客の無事を祈った。協会のメンバーや片岡英樹町長、町議ら約20人が参加した。",
+      "org": "四国新聞",
+      "media": "新聞",
+      "date": "2026-12-30",
+      "thumbnail": "assets/thumbs/4460b4e5ff5b81239889c5a7b64d4b48.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "4440b4e5-ff5b-81c8-b6da-ccda0f7d185e",
       "title": "#1 【琴平のために】 利益１割の事業にリソースを割く地方バス会社は何を目指す？｜アタックNo.2",
@@ -1128,73 +1167,6 @@ window.NOTION_DATA = {
       "duplicate": false,
       "pickup": false,
       "show": true
-    },
-    {
-      "id": "4090b4e5-ff5b-818d-be7b-f75b90743e1f",
-      "title": "セレクトショップ「ビームスジャパン」四国初の常設店舗が琴平町にオープン",
-      "url": "https://newsdig.tbs.co.jp/articles/rsk/3051439",
-      "summary": "香川県琴平町の金刀比羅宮参道にセレクトショップ「ビームスジャパン」の四国初の常設店舗が10月31日にオープンします。同店は参道の石段46段目に位置し、琴平町の魅力を発信する拠点となります。",
-      "org": "RSK山陽放送",
-      "media": "テレビ",
-      "date": "2026-10-30",
-      "thumbnail": "assets/thumbs/4090b4e5ff5b818dbe7bf75b90743e1f.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "4090b4e5-ff5b-8140-864d-e5b3c4622ed2",
-      "title": "こんぴら温泉郷、地域飲食店への誘客促進　特典付きマップ配布",
-      "url": "https://www.ryoko-net.co.jp/?p=175107",
-      "summary": "香川県琴平町のこんぴら温泉旅館ホテル協同組合が、組合加盟旅館に宿泊した利用客を対象に、地域飲食店への誘客を促進するための特典付きマップを配布する。",
-      "org": "旅行業ニュース（ryoko-net.co.jp）",
-      "media": "Webメディア",
-      "date": "2026-10-30",
-      "thumbnail": "assets/thumbs/4090b4e5ff5b8140864de5b3c4622ed2.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "4090b4e5-ff5b-8111-95a3-c89ed0b559e7",
-      "title": "入札参加資格審査申請を電子化します",
-      "url": "https://www.town.kotohira.kagawa.jp/site/nyusatukeiyaku/12128.html",
-      "summary": "琴平町が令和9・10年度登録分から、入札参加資格審査申請を紙申請から電子申請へ変更する。申請受付期間は令和9年1月中旬から2月末までを予定し、詳細は12月中旬頃にホームページで公表予定。",
-      "org": "琴平町公式ホームページ",
-      "media": "行政",
-      "date": "2026-10-30",
-      "thumbnail": "assets/thumbs/4090b4e5ff5b811195a3c89ed0b559e7.png",
-      "duplicate": false,
-      "pickup": false,
-      "show": true,
-      "thumbGeneric": true
-    },
-    {
-      "id": "4090b4e5-ff5b-8169-875d-c7039052839f",
-      "title": "イノシシ出没注意！",
-      "url": "https://www.town.kotohira.kagawa.jp/soshiki/9/1068.html",
-      "summary": "琴平町内でイノシシの目撃・被害情報が増加しており、特に10月から12月の繁殖期前に市街地への出没が増える時期である。イノシシに遭遇した際の対応方法と、出会わないための予防策、被害防止策が説明されている。",
-      "org": "琴平町公式ホームページ",
-      "media": "行政",
-      "date": "2026-10-30",
-      "thumbnail": "assets/thumbs/4090b4e5ff5b8169875dc7039052839f.png",
-      "duplicate": false,
-      "pickup": false,
-      "show": true,
-      "thumbGeneric": true
-    },
-    {
-      "id": "4090b4e5-ff5b-8126-814b-ca4eb25aca7a",
-      "title": "台湾グルメ、二胡演奏満喫　琴平で夜市　地域おこし隊ら企画",
-      "url": "https://www.shikoku-np.co.jp/dg/amp/article.aspx?id=K2026103000000001300",
-      "summary": "台湾の食や文化を体験する「台湾夜市in琴平」が琴平町の金陵の郷で開催された。台湾グルメや伝統楽器の二胡演奏などが行われ、大勢の観光客が参加した。",
-      "org": "四国新聞",
-      "media": "新聞",
-      "date": "2026-10-30",
-      "thumbnail": "assets/thumbs/4090b4e5ff5b8126814bca4eb25aca7a.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2136,7 +2108,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
       "start": "2027-01-01T09:00",
       "end": "2027-01-01T09:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "金刀比羅宮（御本宮）",
       "address": "香川県仲多度郡琴平町892-1（石段785段目）",
@@ -2155,7 +2127,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
       "start": "2027-01-01T00:00",
       "end": "2027-01-01T00:30",
-      "status": "実施前",
+      "status": "実施中",
       "city": "琴平町",
       "place": "金刀比羅宮（御本宮）",
       "address": "香川県仲多度郡琴平町892-1（石段785段目）",
@@ -2174,7 +2146,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/articles_2026/20260225_annual-events/article.html",
       "start": "2026-12-31T17:00",
       "end": "2026-12-31T19:00",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "金刀比羅宮（御本宮）",
       "address": "香川県仲多度郡琴平町892-1（石段785段目）",
@@ -2193,7 +2165,7 @@ window.NOTION_DATA = {
       "url": "https://www.town.kotohira.kagawa.jp/site/kouhou/list18.html",
       "start": "2026-12-31",
       "end": "",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "",
       "address": "",
@@ -5443,26 +5415,19 @@ window.NOTION_DATA = {
         "🏷 その他"
       ],
       "image": "assets/thumbs/4260b4e5ff5b80029a8ad2e3845cc994.webp",
-      "imageKey": "2b0107136667",
-      "month": "2026-12",
+      "imageKey": "6951b8ca3a51",
+      "month": "2027-01",
       "instagram": "https://www.instagram.com/sideb_kotohira/",
       "x": "https://x.com/SideB_kotohira",
       "facebook": "",
       "threads": "",
       "hp": "https://sideb-booklounge.com/",
-      "sourcePost": "https://www.instagram.com/p/DgVD1iFD9VT/",
+      "sourcePost": "https://www.instagram.com/p/DhaCRcuD2_J/",
       "map": "https://maps.app.goo.gl/SziRfBVtF2nAYgmCA",
       "address": "〒766-0002 香川県仲多度郡琴平町220-1",
       "note": "https://note.com/sideb_kotohira",
       "show": true,
-      "next": {
-        "image": "assets/thumbs/4260b4e5ff5b80029a8ad2e3845cc994next.webp",
-        "imageKey": "874528d6fb3d",
-        "month": "2027-01",
-        "sourcePost": "https://www.instagram.com/p/DhaCRcuD2_J/",
-        "updated": "2026-12-27"
-      },
-      "updated": "2026-11-30"
+      "updated": "2026-12-27"
     },
     {
       "id": "3d10b4e5-ff5b-80fc-9815-f108c57c3bb4",
@@ -5513,26 +5478,19 @@ window.NOTION_DATA = {
         "🏷 その他"
       ],
       "image": "assets/thumbs/4ef0b4e5ff5b836a8eb2816c13b0f247.webp",
-      "imageKey": "c5c1f2fdd9c0",
-      "month": "2026-12",
+      "imageKey": "86e5a57fc0cf",
+      "month": "2027-01",
       "instagram": "https://www.instagram.com/kotori.kotohira/",
       "x": "https://x.com/kotori_kotohira",
       "facebook": "",
       "threads": "https://www.threads.com/@kotori.kotohira",
       "hp": "https://www.kotori-japan.com/",
-      "sourcePost": "https://www.instagram.com/p/Dgjw9LiN3gc/",
+      "sourcePost": "https://www.instagram.com/p/DhZ5WpZtdCE/",
       "map": "https://maps.app.goo.gl/ZYGeM7G3zC6kcck67",
       "address": "香川県仲多度郡琴平町720−15",
       "note": "",
       "show": true,
-      "next": {
-        "image": "assets/thumbs/4ef0b4e5ff5b836a8eb2816c13b0f247next.webp",
-        "imageKey": "921fbce03624",
-        "month": "2027-01",
-        "sourcePost": "https://www.instagram.com/p/DhZ5WpZtdCE/",
-        "updated": "2026-12-27"
-      },
-      "updated": "2026-12-07"
+      "updated": "2026-12-27"
     },
     {
       "id": "dff0b4e5-ff5b-8342-9f87-0151f43c31b6",
@@ -5541,26 +5499,19 @@ window.NOTION_DATA = {
         "🏷 その他"
       ],
       "image": "assets/thumbs/dff0b4e5ff5b83429f870151f43c31b6.webp",
-      "imageKey": "c18cc31b756b",
-      "month": "2026-12",
+      "imageKey": "d8c4b1e76bec",
+      "month": "2027-01",
       "instagram": "https://www.instagram.com/fujitaya__kimono/",
       "x": "",
       "facebook": "",
       "threads": "",
       "hp": "",
-      "sourcePost": "https://www.instagram.com/p/DgXzzr_gx3p/",
+      "sourcePost": "https://www.instagram.com/p/Dg5FuimGO7n/",
       "map": "https://maps.app.goo.gl/32zXZS6AWBCMoAw76",
       "address": "香川県仲多度郡琴平町806",
       "note": "",
       "show": true,
-      "next": {
-        "image": "assets/thumbs/dff0b4e5ff5b83429f870151f43c31b6next.webp",
-        "imageKey": "8ec28d8a8cd8",
-        "month": "2027-01",
-        "sourcePost": "https://www.instagram.com/p/Dg5FuimGO7n/",
-        "updated": "2026-12-16"
-      },
-      "updated": "2026-12-01"
+      "updated": "2026-12-16"
     },
     {
       "id": "3d10b4e5-ff5b-80ff-9bd0-e566a2a2a50c",
@@ -5611,26 +5562,19 @@ window.NOTION_DATA = {
         "🏷 その他"
       ],
       "image": "assets/thumbs/3d20b4e5ff5b800db1e9f657b94b8bb1.webp",
-      "imageKey": "7bba60b4dbad",
-      "month": "2026-12",
+      "imageKey": "d0e88bac3670",
+      "month": "2027-01",
       "instagram": "https://www.instagram.com/shateki__tomikuji/",
       "x": "",
       "facebook": "",
       "threads": "",
       "hp": "",
-      "sourcePost": "https://www.instagram.com/p/DgZHaJQNjX2/",
+      "sourcePost": "https://www.instagram.com/p/DhevKJ8O1oi/",
       "map": "https://maps.app.goo.gl/zPH7CqG3Y1Mnh8796",
       "address": "〒766-0001 香川県仲多度郡琴平町804",
       "note": "",
       "show": true,
-      "next": {
-        "image": "assets/thumbs/3d20b4e5ff5b800db1e9f657b94b8bb1next.webp",
-        "imageKey": "1c7e6335e098",
-        "month": "2027-01",
-        "sourcePost": "https://www.instagram.com/p/DhevKJ8O1oi/",
-        "updated": "2026-12-28"
-      },
-      "updated": "2026-12-03"
+      "updated": "2026-12-28"
     },
     {
       "id": "3d40b4e5-ff5b-80ad-88fb-c4c5a2882bfb",
