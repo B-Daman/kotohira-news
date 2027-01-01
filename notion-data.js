@@ -1,7 +1,20 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2027-01-01 03:03",
+  "fetched": "2027-01-01 19:06",
   "news": [
+    {
+      "id": "4480b4e5-ff5b-81ee-a464-fe647b617d2d",
+      "title": "金刀比羅宮で初詣　参拝客の今年の抱負は？　香川 | KSBニュース | KSB瀬戸内海放送",
+      "url": "https://news.ksb.co.jp/article/17174894",
+      "summary": "香川県琴平町の金刀比羅宮で元日に初詣が行われた。早朝から雨が降る中、多くの参拝客が訪れ、初日の出を見ようとしたが太陽は雲で隠れていた。参拝客らが願い事をして今年の抱負を述べた。",
+      "org": "KSB瀬戸内海放送",
+      "media": "テレビ",
+      "date": "2027-01-01",
+      "thumbnail": "assets/thumbs/4480b4e5ff5b81eea464fe647b617d2d.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "4470b4e5-ff5b-81be-8946-deb1957a48f2",
       "title": "琴平町の新町商店街にあった「もぐもぐ」が閉店してるみたい。地元に愛された手作り惣菜・お弁当のお店",
@@ -5881,6 +5894,14 @@ window.NOTION_DATA = {
       "x": [],
       "items": [
         {
+          "id": "note-77a3ab5d808a98896fdd86be",
+          "source": "note",
+          "title": "4年生の先輩方の引退と、これからの「またたび」の決意について✨✨",
+          "url": "https://note.com/matatabi_tour/n/n02ddec2862b5",
+          "date": "2027-01-01",
+          "thumbnail": "assets/thumbs/note77a3ab5d808a98896fdd86be.webp"
+        },
+        {
           "id": "note-5ed5a97006e547ffbba474dc",
           "source": "note",
           "title": "琴平の魅力と、神椿に込められた想いを國沢さんに聞いてみました！✨",
@@ -5951,14 +5972,6 @@ window.NOTION_DATA = {
           "url": "https://note.com/matatabi_tour/n/nb161eaa70bbd",
           "date": "2026-04-01",
           "thumbnail": "assets/thumbs/note154810c00f5283b6d08397b6.webp"
-        },
-        {
-          "id": "note-051017c28f1437d49174d7a0",
-          "source": "note",
-          "title": "琴平ビト探訪第9弾～参道をぬけたら、甘い香りがした～",
-          "url": "https://note.com/matatabi_tour/n/n7538f5451010",
-          "date": "2026-03-01",
-          "thumbnail": "assets/thumbs/note051017c28f1437d49174d7a0.webp"
         }
       ]
     }
