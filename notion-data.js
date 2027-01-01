@@ -1,6 +1,6 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2027-01-01 19:06",
+  "fetched": "2027-01-02 03:26",
   "news": [
     {
       "id": "4480b4e5-ff5b-81ee-a464-fe647b617d2d",
@@ -1141,45 +1141,6 @@ window.NOTION_DATA = {
       "pickup": false,
       "show": true,
       "thumbGeneric": true
-    },
-    {
-      "id": "40a0b4e5-ff5b-819b-adb7-dc7ddd0305ed",
-      "title": "金刀比羅宮例大祭で献馬式　熊沢元騎手が神馬を引く",
-      "url": "https://www.47news.jp/15164778.html",
-      "summary": "琴平町の金刀比羅宮例大祭で行われた献馬式に、JRA元騎手の熊沢重文さん（58）が神馬を引く「口取り」を務めた。大勢の見物客の注目を集めた。",
-      "org": "四国新聞",
-      "media": "新聞",
-      "date": "2026-10-31",
-      "thumbnail": "assets/thumbs/40a0b4e5ff5b819badb7dc7ddd0305ed.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "40a0b4e5-ff5b-81a1-847d-c17bb9065e76",
-      "title": "こんぴらさんの参道にビームス新店舗がオープン",
-      "url": "https://www.asahi.com/articles/ASVBZ4FXMVBZPLXB001M.html?iref=_area_area_list_n",
-      "summary": "金刀比羅宮の表参道沿いに「ビームスジャパン琴平」が10月31日にオープンする。ビームスが日本の魅力を発信するために立ち上げたブランドで、四国では初出店。県内特産の工芸品などを販売する。",
-      "org": "朝日新聞",
-      "media": "新聞",
-      "date": "2026-10-31",
-      "thumbnail": "assets/thumbs/40a0b4e5ff5b81a1847dc17bb9065e76.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
-    },
-    {
-      "id": "40a0b4e5-ff5b-81fd-aa58-c2a1a472996b",
-      "title": "ビームスジャパン琴平、参道沿いにオープン　県工芸品を発信",
-      "url": "https://www.yomiuri.co.jp/local/kagawa/news/20261030-GYTNT00165/",
-      "summary": "琴平町の金刀比羅宮参道に10月31日、セレクトショップ「ビームスジャパン琴平」がオープンする。約400種類の雑貨や工芸品を販売し、約50種類は香川県の伝統工芸品と連携した限定商品。四国初の常設店で、外国人観光客に日本の魅力と香川の文化を発信する。",
-      "org": "読売新聞",
-      "media": "新聞",
-      "date": "2026-10-31",
-      "thumbnail": "assets/thumbs/40a0b4e5ff5b81fdaa58c2a1a472996b.webp",
-      "duplicate": false,
-      "pickup": false,
-      "show": true
     }
   ],
   "events": [
@@ -2121,7 +2082,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
       "start": "2027-01-01T09:00",
       "end": "2027-01-01T09:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "金刀比羅宮（御本宮）",
       "address": "香川県仲多度郡琴平町892-1（石段785段目）",
@@ -2140,7 +2101,7 @@ window.NOTION_DATA = {
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
       "start": "2027-01-01T00:00",
       "end": "2027-01-01T00:30",
-      "status": "実施中",
+      "status": "終了",
       "city": "琴平町",
       "place": "金刀比羅宮（御本宮）",
       "address": "香川県仲多度郡琴平町892-1（石段785段目）",
