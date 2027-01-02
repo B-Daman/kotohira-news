@@ -1,7 +1,20 @@
 /* 自動生成: scripts/fetch_notion.py が再生成します。手編集しないでください */
 window.NOTION_DATA = {
-  "fetched": "2027-01-02 03:26",
+  "fetched": "2027-01-02 18:30",
   "news": [
+    {
+      "id": "4490b4e5-ff5b-8144-9a94-c35479ddca1a",
+      "title": "琴平町の新町商店街「フードショップむろやま」跡地にインド料理店がオープン予定。改装工事が進んでる",
+      "url": "https://www.marugame2.jp/stores/138220",
+      "summary": "琴平町新町商店街のフードショップむろやま跡地で改装工事が進行中。新しくインド料理店がオープン予定だが、店名や具体的なオープン日などの詳細はまだ未定。",
+      "org": "まるごと・中讃つーしん",
+      "media": "Webメディア",
+      "date": "2027-01-02",
+      "thumbnail": "assets/thumbs/4490b4e5ff5b81449a94c35479ddca1a.webp",
+      "duplicate": false,
+      "pickup": false,
+      "show": true
+    },
     {
       "id": "4480b4e5-ff5b-81ee-a464-fe647b617d2d",
       "title": "金刀比羅宮で初詣　参拝客の今年の抱負は？　香川 | KSBニュース | KSB瀬戸内海放送",
@@ -1925,6 +1938,26 @@ window.NOTION_DATA = {
       "featured": false
     },
     {
+      "id": "4490b4e5-ff5b-809f-a80c-f6b83428ade1",
+      "title": "ことひらEnglish Lesson",
+      "url": "https://www.instagram.com/p/DhpzCaEqtW8/",
+      "start": "2027-01-09T10:30",
+      "end": "2027-01-09T16:00",
+      "status": "実施前",
+      "city": "琴平町",
+      "place": "旧琴平町立南幼稚園",
+      "address": "〒766-0001 香川県仲多度郡琴平町102-1",
+      "image": "assets/thumbs/4490b4e5ff5b809fa80cf6b83428ade1.webp",
+      "comment": "会場: 旧琴平町立南幼稚園 琴平町で0歳からシニアまで全世代対応の英会話教室「ことひらEnglish Lesson」が開講。毎週土曜日に旧琴平町立南幼稚園で複数クラスを開催し、年齢・目的に合わせた英語学習が可能。",
+      "fee": "1000",
+      "organizer": "ALL KOTOHIRA ENGLISH PROJECT / リンク・インタラック広島支店",
+      "calendar": [
+        "基本のイベント",
+        "こんぴらカレンダー"
+      ],
+      "featured": false
+    },
+    {
       "id": "40f0b4e5-ff5b-819f-824f-d00ab4323372",
       "title": "斎籠神事 竟祭",
       "url": "https://www.konpira.or.jp/?stageID=hp_calendar&language=JAPANESE",
@@ -2302,6 +2335,26 @@ window.NOTION_DATA = {
       "calendar": [
         "こんぴらカレンダー",
         "基本のイベント"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4490b4e5-ff5b-819e-bf2c-f1bb50260990",
+      "title": "ことひらEnglish Lesson",
+      "url": "https://www.instagram.com/p/DhpzCaEqtW8/",
+      "start": "2026-12-26T10:30",
+      "end": "2026-12-26T16:00",
+      "status": "終了",
+      "city": "琴平町",
+      "place": "旧琴平町立南幼稚園",
+      "address": "〒766-0001 香川県仲多度郡琴平町102-1",
+      "image": "assets/thumbs/4490b4e5ff5b819ebf2cf1bb50260990.webp",
+      "comment": "会場: 旧琴平町立南幼稚園 琴平町で0歳からシニアまで全世代対応の英会話教室「ことひらEnglish Lesson」が開講。毎週土曜日に旧琴平町立南幼稚園で複数クラスを開催し、年齢・目的に合わせた英語学習が可能。",
+      "fee": "1000",
+      "organizer": "ALL KOTOHIRA ENGLISH PROJECT / リンク・インタラック広島支店",
+      "calendar": [
+        "基本のイベント",
+        "こんぴらカレンダー"
       ],
       "featured": false
     },
@@ -5368,19 +5421,19 @@ window.NOTION_DATA = {
         "🍽 食事処・居酒屋"
       ],
       "image": "assets/thumbs/3d10b4e5ff5b80e78ea2d2cd9638b921.webp",
-      "imageKey": "62d289392fea",
-      "month": "2026-12",
+      "imageKey": "50528c253b86",
+      "month": "2027-01",
       "instagram": "https://www.instagram.com/bar_dont_tell_mama/",
       "x": "",
       "facebook": "",
       "threads": "",
       "hp": "https://note.com/whisukej",
-      "sourcePost": "https://www.instagram.com/p/DgZQGickxPU/",
+      "sourcePost": "https://www.instagram.com/p/DhrYO65Iae5/",
       "map": "https://maps.app.goo.gl/U6Pc1nbkeoAWtD589",
       "address": "〒766-0002 香川県仲多度郡琴平町223-1",
       "note": "",
       "show": true,
-      "updated": "2026-12-03"
+      "updated": "2027-01-02"
     },
     {
       "id": "4260b4e5-ff5b-8002-9a8a-d2e3845cc994",
@@ -5410,19 +5463,19 @@ window.NOTION_DATA = {
         "☕ カフェ・喫茶"
       ],
       "image": "assets/thumbs/3d10b4e5ff5b80fc9815f108c57c3bb4.webp",
-      "imageKey": "574689127e80",
-      "month": "2026-12",
+      "imageKey": "5460dd0371d8",
+      "month": "2027-01",
       "instagram": "https://www.instagram.com/akaboshiworks/",
       "x": "https://x.com/1Mp29sjdkVVlCSW",
       "facebook": "",
       "threads": "",
       "hp": "",
-      "sourcePost": "https://www.instagram.com/p/DgaNup0I5HO/",
+      "sourcePost": "https://www.instagram.com/p/DhmVSMZIOLG/",
       "map": "https://maps.app.goo.gl/gR4wUF6GuRM5LUpt7",
       "address": "〒766-0001 香川県仲多度郡琴平町820-1",
       "note": "",
       "show": true,
-      "updated": "2026-12-03"
+      "updated": "2027-01-02"
     },
     {
       "id": "3d70b4e5-ff5b-808e-802d-d7cfed3af1fe",
@@ -5431,19 +5484,19 @@ window.NOTION_DATA = {
         "🍞 パン・スイーツ"
       ],
       "image": "assets/thumbs/3d70b4e5ff5b808e802dd7cfed3af1fe.webp",
-      "imageKey": "313258bbe7e4",
-      "month": "2026-12",
+      "imageKey": "2037d90c55c8",
+      "month": "2027-01",
       "instagram": "https://www.instagram.com/usagiiro_kagawa/",
       "x": "",
       "facebook": "",
       "threads": "https://www.threads.com/@usagiiro_kagawa",
       "hp": "https://www.kotohirakankou.jp/spot/buy/entry-313.html",
-      "sourcePost": "https://www.instagram.com/p/DgbwrOdk3Ps/",
+      "sourcePost": "https://www.instagram.com/p/DgcQIluE2Vj/",
       "map": "https://maps.app.goo.gl/cD2YpSbGz2fu7ctG6",
       "address": "香川県仲多度郡琴平町702",
       "note": "",
       "show": true,
-      "updated": "2026-12-03"
+      "updated": "2027-01-02"
     },
     {
       "id": "4ef0b4e5-ff5b-836a-8eb2-816c13b0f247",
@@ -5494,8 +5547,8 @@ window.NOTION_DATA = {
         "💇 美容・理容"
       ],
       "image": "assets/thumbs/3d10b4e5ff5b80ff9bd0e566a2a2a50c.webp",
-      "imageKey": "a3bd8c0df2ec",
-      "month": "2026-11",
+      "imageKey": "d6ce867173ad",
+      "month": "2027-01",
       "instagram": "",
       "x": "",
       "facebook": "https://www.facebook.com/saron.yamashita",
@@ -5506,7 +5559,7 @@ window.NOTION_DATA = {
       "address": "〒766-0004 香川県仲多度郡琴平町榎井600-10",
       "note": "",
       "show": true,
-      "updated": "2026-12-03"
+      "updated": "2027-01-02"
     },
     {
       "id": "3d10b4e5-ff5b-807a-a2f5-da01c65af235",
@@ -5515,19 +5568,19 @@ window.NOTION_DATA = {
         "🏷 その他"
       ],
       "image": "assets/thumbs/3d10b4e5ff5b807aa2f5da01c65af235.webp",
-      "imageKey": "82d1fd247b79",
-      "month": "2026-12",
+      "imageKey": "0f9d6efbc7ee",
+      "month": "2027-01",
       "instagram": "https://www.instagram.com/uenokouya_/",
       "x": "",
       "facebook": "https://www.facebook.com/konpi100/",
       "threads": "",
       "hp": "https://omoteya100.thebase.in/",
-      "sourcePost": "https://www.instagram.com/p/DgaJjbCS0Ag/",
+      "sourcePost": "https://www.instagram.com/p/DhlxWykSKIi/",
       "map": "https://maps.app.goo.gl/bx6SQLfrZsyS3Nf27",
       "address": "766-0001 香川県仲多度郡琴平町1018",
       "note": "",
       "show": true,
-      "updated": "2026-12-03"
+      "updated": "2027-01-02"
     },
     {
       "id": "3d20b4e5-ff5b-800d-b1e9-f657b94b8bb1",
@@ -5610,6 +5663,9 @@ window.NOTION_DATA = {
         "facebook": ""
       },
       "instagram": [
+        "https://www.instagram.com/p/DhogqTmP8Y5/",
+        "https://www.instagram.com/p/DhngwUCqAtQ/",
+        "https://www.instagram.com/p/DhmKcuqqvos/",
         "https://www.instagram.com/p/DhiCvA7qEXd/",
         "https://www.instagram.com/p/Dhfez8zqgWg/",
         "https://www.instagram.com/p/Dhc7FRjqhjc/",
@@ -5830,6 +5886,7 @@ window.NOTION_DATA = {
         "facebook": "https://www.facebook.com/MataTabi.kagawa/"
       },
       "instagram": [
+        "https://www.instagram.com/p/DhkuyzRyHa_/",
         "https://www.instagram.com/p/DhSKG45yl32/",
         "https://www.instagram.com/p/DguBvPLKdoP/",
         "https://www.instagram.com/p/Dgdrtw_kmNy/",
